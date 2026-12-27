@@ -1,0 +1,1687 @@
+{
+  "commit_recupero": "90f0528f095d10259ecfe018e60ef617445bd4d6",
+  "numero_file": 336,
+  "byte_totali": 103742365,
+  "file": [
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-ampliamenti-1440.png",
+      "byte": 1164488,
+      "sha256": "1a50403072035cfcc4caf5c00b0ef546d8390a0f288d4b5392d963ddeb540cb1"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-ampliamenti-390.png",
+      "byte": 810302,
+      "sha256": "222a5a0e4929e98908b3f8351c9451dc72e6c70f384572282acba422622adc15"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-ampliamenti-768.png",
+      "byte": 943689,
+      "sha256": "f2bc7caf0fd5d7230aec7dedf1327011c9405ad741b5960a88356671e052433d"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-contatti-1440.png",
+      "byte": 534332,
+      "sha256": "ab89bc0fb81a6e381a77c22e2206ce9430aea39188b3643cc16dac344f06d1a1"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-contatti-390.png",
+      "byte": 323901,
+      "sha256": "cb55b4d84b7c0e20a4b8fd83609349b8e647485ca0160e03a911f9885fc1ea0a"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-contatti-768.png",
+      "byte": 593111,
+      "sha256": "72481de8913102c4182645d1121ed56f1fa6bf5301a07c37fa7c92724193bc94"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-cookie-1440.png",
+      "byte": 259207,
+      "sha256": "ee68559c742425e8005b2df8e45f85279aa490559e10a724640e51a66b4123a0"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-cookie-390.png",
+      "byte": 227716,
+      "sha256": "5744e51862fa47a773888b55effadf17801810553dd5797eb1fd59d6292c8ca9"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-cookie-768.png",
+      "byte": 232505,
+      "sha256": "86f88aae022dba7dc4dc6e1099a7b772740096d19dd2e0cc55da51b38cd3ad2e"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-demo-1440.png",
+      "byte": 812776,
+      "sha256": "68d80c15c5fce75a1c6619d9b0ce0a0bac44a3e897e559b1255c222aabbf46b4"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-demo-390.png",
+      "byte": 668200,
+      "sha256": "0d21223f57ed4d5f27c85fade298e1bfd8689949fc86af09e33d66d4f28c0f62"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-demo-768.png",
+      "byte": 733250,
+      "sha256": "3b6e087f4c177676d72d38b7ddf77de0d405efd15b47d0e31eee6682ddf257df"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-home-1440.png",
+      "byte": 3108449,
+      "sha256": "cd4468d4e20c4c85f2a3b6bd2e4cfc6c47835f8bea7898881a879ab009b1eedb"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-home-390.png",
+      "byte": 2009186,
+      "sha256": "c59f3a998f6688a57062ce7bfbba6eca4edfeb4ed27dd5055b600a9c7782b8e1"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-home-768.png",
+      "byte": 3060522,
+      "sha256": "fb2f0d9ae8e4ea514eda36c8096c895d53a568a1a5615d1c802cc3a804faecaa"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-moduli-1440.png",
+      "byte": 1627562,
+      "sha256": "9c868fca447dd5f1fa982808673440959e92e0a059c57255a346ae630a0ba6ad"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-moduli-390.png",
+      "byte": 1500227,
+      "sha256": "36c74c7618c3ec1f80e202b46122128bb35e76756f32a37167e1d505f950888f"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-moduli-768.png",
+      "byte": 1606884,
+      "sha256": "6bcc039c53308c5057f15707646cff147a2736dcc9e139bda4d21a152333135e"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-note-legali-1440.png",
+      "byte": 189861,
+      "sha256": "7a71c6cef4ab5d58aa4036a7770dea573287e5d2eaecbc5801cce4da1886536b"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-note-legali-390.png",
+      "byte": 156613,
+      "sha256": "834f9e4e25dd687d4bd44fb5d83fcab173dc3dcb67e79faa330463b1139d05e6"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-note-legali-768.png",
+      "byte": 161680,
+      "sha256": "cb8b8a26d807413fb1b147bf51b28e64b88d7c6e47561022a6f4da22618bccbf"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-prezzi-1440.png",
+      "byte": 1162076,
+      "sha256": "64f3ad80db14d4b9cb46ab7ea71dc66bc4a727b24aae7f1c3690ac856b4c200a"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-prezzi-390.png",
+      "byte": 667451,
+      "sha256": "23ded3e8d9cb4b932805a047416040d8eaba6b8a61966b1913589572e6dbc161"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-prezzi-768.png",
+      "byte": 1215461,
+      "sha256": "2fade8bcacb54115816428e6fcd540e3224ab10291974681c006cf620ada2f3d"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-privacy-1440.png",
+      "byte": 503178,
+      "sha256": "b902b4f87492df2b521cffb6cb66d5a3e063307dd4362dcc05652fbe03ffe228"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-privacy-390.png",
+      "byte": 486547,
+      "sha256": "b195ada69c0b8902b354b497997fec0303306b567d0a1013985b18b59a59a884"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/finale/sito-privacy-768.png",
+      "byte": 473854,
+      "sha256": "141dcae65809c4ca42a036a936973b145035fc9f73fa864dffd684a039860e37"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-conferma-1440.png",
+      "byte": 111229,
+      "sha256": "14f5fc60998d140c91ce17af935e403bb826e525e7535d4cc98023107bb42b37"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-conferma-390.png",
+      "byte": 59388,
+      "sha256": "9c2f150b3a2d853096b6a52cfdcc198f702d148b79662b5ce74105b7b058f2ee"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-conferma-768.png",
+      "byte": 87725,
+      "sha256": "ae6da6b06a4eec1e924ab0583249ad505ec0b94df5187fe5960561280970696f"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-home-1440.png",
+      "byte": 3107282,
+      "sha256": "bd11086c6607d2b92733382ed5a6a889d280c0283b470a95bd01fe97611384b9"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-home-390.png",
+      "byte": 2010193,
+      "sha256": "cf8a6ea6944f0547037dbeb2367c848b12c33a6854eeaab991fec2dfcec44ca3"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-home-768.png",
+      "byte": 3061651,
+      "sha256": "f3bfab5aeec14aebfa8a5ef7045d4dc10b4450af4410f8af4e7218b55fba03a2"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-max-full-1440.png",
+      "byte": 390048,
+      "sha256": "b667455e766993b2d40903df228fe1fcb30d213bf52821d9f5a5eeb41d2a9314"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-max-full-390.png",
+      "byte": 171957,
+      "sha256": "def892193acf9d6c2343ea96844e4da7b7e2bc9701f8ed65bf5dff72f7295781"
+    },
+    {
+      "percorso": "docs/evidenze/sito-chiaro-2026-10-25/online/online-sito-max-full-768.png",
+      "byte": 381812,
+      "sha256": "d47dcda51fe0cc0fac71e8efb88fe55769816eda40ad7488503bf642d71a42f7"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/ampliamenti-caricate-1440.png",
+      "byte": 1345055,
+      "sha256": "95d16b5ec0a4e962a16d3c5ed89b919e9c66d2e15e5d957ea33c6f128905f9c7"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/ampliamenti-caricate-390.png",
+      "byte": 873752,
+      "sha256": "b253f68a79f98ed6877d87b22889443020499ce80f610a66fbf5b24fdc2164a0"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/ampliamenti-caricate-768.png",
+      "byte": 1276446,
+      "sha256": "cc33b76480b3934291b66d2a4f880f19d3f95f8cc7e1b718fd176141250f5634"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/ampliamenti-figura-2-1440.png",
+      "byte": 83302,
+      "sha256": "69cc4dec63b90e8b8065a9e1e34d3c341ddd5f4544ffc94d567c443c7288b173"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/ampliamenti-figura-2-390.png",
+      "byte": 19916,
+      "sha256": "d724e90fc8870e37a9c3ef2fa0ed2b925cad7d83b5c6a6c083ac6c551d7f4dc5"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/ampliamenti-figura-2-768.png",
+      "byte": 40988,
+      "sha256": "1d08d69e9176d37332684be11a490c837b3f7d6237508015965e301c2ab2f2b2"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-ampliamenti-1440.png",
+      "byte": 1346004,
+      "sha256": "17b3b50f1f01ae597774dbfb7893ac2306180f1c3b9a6eadf72033c4a1b55382"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-ampliamenti-390.png",
+      "byte": 875713,
+      "sha256": "4ba3bfc295fe8d520218118dacff7da260d3745e4238f2c5fe3862413dd502c3"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-ampliamenti-768.png",
+      "byte": 1277376,
+      "sha256": "8395bba1cfd1dce81762dbdf9f88ca90558227a9b2a7cb5c03acced20fb5a9fd"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-contatti-1440.png",
+      "byte": 222071,
+      "sha256": "0179195bea79cf73334e1250b0cdd6169ee96971aa754303593001aa0d0217f8"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-contatti-390.png",
+      "byte": 189173,
+      "sha256": "d6dcd66d7aa282ad61fbe6c4cdbc521f4f1a28fea961ffe5378acf5a76cbbdb8"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-contatti-768.png",
+      "byte": 196236,
+      "sha256": "1d863ecae52f3f594cbcd0d2a0a7b5ff877c7dffb85f5768fd86ca59eeae0c6e"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-cookie-1440.png",
+      "byte": 223880,
+      "sha256": "70760b35fbe8a605ce1b178df0f5a41080a079f5d70da64b09bdafb0220ca588"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-cookie-390.png",
+      "byte": 175576,
+      "sha256": "a8a3ebd2511cd74410c0eb64f60bba31675460cc4de0d1155fc30e96f0ae9a9f"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-cookie-768.png",
+      "byte": 198856,
+      "sha256": "b9674d0ffe0f02202e910eb63e00fdb16def07bb0d7fa562c9b34344e06c70fc"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-demo-1440.png",
+      "byte": 689857,
+      "sha256": "4d29368e1ee1e5e196dd5b736594631d45ccecc4afb811a8198260243c44df0e"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-demo-390.png",
+      "byte": 548620,
+      "sha256": "bc283e23b8b35d82c431bdbd8edbdc2611075f833c581eeab07f82d5d3ea19c7"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-demo-768.png",
+      "byte": 612003,
+      "sha256": "3e5ba7fce83855ad793b0d1a76d1566105e389ea48ceb5c6e316fa7080dea915"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-home-1440.png",
+      "byte": 3696319,
+      "sha256": "8ff1e0fa06ef0f0f7f8002980e33914aad6ec9327ff7aa864ab02653378460db"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-home-390.png",
+      "byte": 1391526,
+      "sha256": "f0554440f2a2cb2da5387145fbeb5210fb8e40ec19b18d8e268fb1cf7f21edfa"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-home-768.png",
+      "byte": 2630941,
+      "sha256": "c1c9c87b5403374f08c21405ebd89ffb3c6522d7720be7b26d5d5662cf19e99e"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-moduli-1440.png",
+      "byte": 1448783,
+      "sha256": "f6251c7d8ae6050ec78c860401b2380196229d60a7c0484e1a342ace22723fb8"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-moduli-390.png",
+      "byte": 1245345,
+      "sha256": "2aa5f383c0206bacdbef0bcb397df78d83b466d4e1fe6cd34c6cef32dc171ce5"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-moduli-768.png",
+      "byte": 1399892,
+      "sha256": "d911666a88bf56b19b466f1d5f2cdfa678d465ba69ef31a2c22e81f2ee4922ab"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-note-legali-1440.png",
+      "byte": 160744,
+      "sha256": "c0ba38e3b7c8b6558d5e754e11e2fecef04fee03064b252e2433d7fefb3e5f53"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-note-legali-390.png",
+      "byte": 125155,
+      "sha256": "949564c95a6ac924aedb347a1f2bfd9061d372b3e2b0183350ecb8897a0a5e2b"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-note-legali-768.png",
+      "byte": 137270,
+      "sha256": "2ca538c5e89055f8e9ab853a40a03378ea3ef218a90150406ae9188d1a34ce72"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-prezzi-1440.png",
+      "byte": 779699,
+      "sha256": "506fba8ffdce0b1193b40322a174cf4b4da416c1d14bb99099b395891c9821ef"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-prezzi-390.png",
+      "byte": 508677,
+      "sha256": "9e18672ae0cea58b07d61dd8c36d46428667f5622eb1fd4484440fdd4ee7a682"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-prezzi-768.png",
+      "byte": 790563,
+      "sha256": "5be29269bb27913e11b84ad1a0a3b320ea6aa34bfec1c0280400a799bd9665c2"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-privacy-1440.png",
+      "byte": 441797,
+      "sha256": "41549c69a9879f32fea5920145926b9c56f99ad00d97ec50eb9f25e3adab3a91"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-privacy-390.png",
+      "byte": 345036,
+      "sha256": "1de3810852852bb32b15bd5e07cb0abe307e2e55376b4feac70113b57066a24c"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/finale/sito-privacy-768.png",
+      "byte": 412771,
+      "sha256": "771bec2b9de4cbd53f6743f5371a0692934984419be031994a9b57e8e4084b57"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/sito-contatti-1440.png",
+      "byte": 219813,
+      "sha256": "21e65fc1840febf30a89c76cabcb2c3cf6abea3d965310ed086a97ef4c089d94"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/sito-contatti-390.png",
+      "byte": 185630,
+      "sha256": "d95b14a77e3e8301f87fdebccd78058a657cdf514ccbf07db4cc208faa7cf313"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/sito-contatti-768.png",
+      "byte": 194066,
+      "sha256": "e72e95c267878015053612894028dd3fcca27f0650f2cdef63a9f3c6faa8b773"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/sito-home-1440.png",
+      "byte": 3695390,
+      "sha256": "dd655ab9f8072a84632a67def862d854703d2c7e5ed4399b1a96430cf7127d95"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/sito-home-390.png",
+      "byte": 1389572,
+      "sha256": "1d206ca972e8c8af3697438effe26d710c7ad3969092fa8740898528918b20cf"
+    },
+    {
+      "percorso": "docs/evidenze/sito-integrale-2026-10-25/sito-home-768.png",
+      "byte": 2630010,
+      "sha256": "f5ef80b9fcefabce23d1e3c183395338d20d3bfebf7ae6ade74f9f3758df6b32"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/diagnostici/diagnostico-anteprima-390.png",
+      "byte": 207325,
+      "sha256": "90efd1e29486c8226ba881912ce08b2e00c30b5e70cbaa090e11041223d31fde"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/diagnostici/mobile-GEO-prima.png",
+      "byte": 212892,
+      "sha256": "899b8bd35a1ae82885d478bd71605968985bb96ca997918aa2fdcbcb254b274e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/diagnostici/palette-online-R1/errore-testi-palette.png",
+      "byte": 130945,
+      "sha256": "513c1dc853cfd2460f9f10e0342bfdd46e9b93ffdae0f4ac5cab083004213ac0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-04f3d--check-in-CAPO-GRUPPO-390px/dettaglio-390.png",
+      "byte": 124844,
+      "sha256": "9eddcddfe87db9c36c55bf3ed7481f4f80d79602a08868802568cb630c7aaa8a"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-04f3d--check-in-CAPO-GRUPPO-390px/email-390.png",
+      "byte": 51684,
+      "sha256": "9e848e22e3b0b1ff75532f3d6773e8873fd8c598c412d631aa5a183327455ece"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-04f3d--check-in-CAPO-GRUPPO-390px/errore-componente-390.png",
+      "byte": 192035,
+      "sha256": "0df05eed307bff47a778c6832daf92afb3a122fc5dbc71698ad250abf5c18fd7"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-04f3d--check-in-CAPO-GRUPPO-390px/modulo-390.png",
+      "byte": 148684,
+      "sha256": "d816a0079c923f24aec4ac616bc153c5aa3981f4e4d432715824449522366997"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-29980-stino-OSPITE-SINGOLO-1440px/storico-1440.png",
+      "byte": 174865,
+      "sha256": "1bd03e0c97426d152d95536d578cb088404097eeaa68a3777ba0cb466b23af5b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-6da98-Cestino-CAPO-FAMIGLIA-768px/storico-768.png",
+      "byte": 252531,
+      "sha256": "1ad9463866ef228ff67fb94bf98d1015dd95899698ba9c2952ccd92b49035458"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-6ebda-heck-in-CAPO-FAMIGLIA-768px/dettaglio-768.png",
+      "byte": 166782,
+      "sha256": "82c222377826055b2a5a00c3a1923bfe6a83e7867df5b4cbbca6bf76e453b4cb"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-6ebda-heck-in-CAPO-FAMIGLIA-768px/email-768.png",
+      "byte": 68854,
+      "sha256": "a9b1435a1e7aef56da055d67823a1275c0bb65a1b102b40515bee42e6e1f78bb"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-6ebda-heck-in-CAPO-FAMIGLIA-768px/errore-componente-768.png",
+      "byte": 199801,
+      "sha256": "3b172eccd81885c3c2ca0c65ac8469de7a090aa27a973f7f8cb52df43f3c4abe"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-6ebda-heck-in-CAPO-FAMIGLIA-768px/modulo-768.png",
+      "byte": 156523,
+      "sha256": "7b92d3d7b27a96af210a7495a1212c1fd6fbb463c4c501ecd54feaeb41bd99c5"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-86a55-e-Cestino-CAPO-GRUPPO-390px/storico-390.png",
+      "byte": 197404,
+      "sha256": "8e39ef6f494cb3b20766fd02038ff321075309e70fc0c80a03a40324d7f63304"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-fe57f-ck-in-OSPITE-SINGOLO-1440px/dettaglio-1440.png",
+      "byte": 129801,
+      "sha256": "25eddf552d3850b69b0bf6991d496763e02b2b79e91b8deafafab9c79bdf6950"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-fe57f-ck-in-OSPITE-SINGOLO-1440px/email-1440.png",
+      "byte": 55391,
+      "sha256": "9a1711824de2ecabeaeaafccd780aa01b422f9835c4df19bdb139c637767de4e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-circuito.playw-fe57f-ck-in-OSPITE-SINGOLO-1440px/modulo-1440.png",
+      "byte": 148367,
+      "sha256": "b6e99fb07f69dd8f42d498524cf8d2a114a50d1f0e7cd27367cc09cfad527c8e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-0c4af-guidato-CAPO-FAMIGLIA-768px/email-768.png",
+      "byte": 67828,
+      "sha256": "e62422756799628fe5882d9937dac38a5a4d2d284467bd70d057b3308bd04f8d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-0c4af-guidato-CAPO-FAMIGLIA-768px/errore-sezione-768.png",
+      "byte": 138699,
+      "sha256": "39edcf180084754db173540a287871a58d629b1a72485f1baef3888b1b5a3b63"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-0c4af-guidato-CAPO-FAMIGLIA-768px/modulo-768.png",
+      "byte": 148354,
+      "sha256": "12505edcd17818d10a33a44862f76aef97869884e6c4dcc244edb4469df49ca3"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-2a709-o-guidato-CAPO-GRUPPO-390px/email-390.png",
+      "byte": 51688,
+      "sha256": "77c4d910eda89ea9ea0b678077cc62f36261981b32d2a3b1ded803460503c69e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-2a709-o-guidato-CAPO-GRUPPO-390px/errore-sezione-390.png",
+      "byte": 126317,
+      "sha256": "567e588568012bb7a8e0bacf2cd3c7c2781329616d27bc0bef30ab1394ec2e0d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-2a709-o-guidato-CAPO-GRUPPO-390px/modulo-390.png",
+      "byte": 148288,
+      "sha256": "1fb54c624c5cfcde424b1ffd0a5d525894cf7ecaa225493aeefb94b5b3a588eb"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-cc3b1-idato-OSPITE-SINGOLO-1440px/email-1440.png",
+      "byte": 55165,
+      "sha256": "2f40f4041547ab4bf36d53603616238da6a386486f6f159d3011deea90e48380"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-cc3b1-idato-OSPITE-SINGOLO-1440px/errore-sezione-1440.png",
+      "byte": 148799,
+      "sha256": "8aff7a02bec9d903aa894cef706ff0b648dd9328568f90afca469e20ee290eae"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-html.playwrigh-cc3b1-idato-OSPITE-SINGOLO-1440px/modulo-1440.png",
+      "byte": 146348,
+      "sha256": "d0fb0bf5969325455d35f6fa9fa9c5dc7e48b1db1b40c1cde15d4de2e3fa1b21"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/anteprima-768.png",
+      "byte": 75644,
+      "sha256": "45b3db3ed31b6e84742894f533f63d20d81ddeb85d2cce2e8840aa07f2ee2288"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/cestino-768.png",
+      "byte": 81768,
+      "sha256": "8078c244d905219df53c0a74904e532892031cd8a65a1baa74d78457dafe2486"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/check-in-768.png",
+      "byte": 103258,
+      "sha256": "854b14cbe2f3228c307b613e394f6eef6f3b623ccf73cc63ccffc574271ed517"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/elenco-768.png",
+      "byte": 436335,
+      "sha256": "a7698b1621723e09d4c69308c00a9340c5b19eb2bca5b945f002613dfb953a92"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/link-768.png",
+      "byte": 89255,
+      "sha256": "88bc86bba4863b37bb269ad087e7b7245c4d6a4fb4c639f6c05a17bbdeb27168"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/modifica-768.png",
+      "byte": 96533,
+      "sha256": "de6ec894c38ee73097d289b33ab1c14a678da460c8052b5de08161a8d58403c4"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/modulo-ospite-768.png",
+      "byte": 119635,
+      "sha256": "1baf6665883d9ac5e79115291265f7df0e2641c9bc6e6e589766e8b40f5e2b67"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/ospiti-768.png",
+      "byte": 80477,
+      "sha256": "97573cd602bd28ce1ea3f3fd564d11d19283425913eed8528426af8b8de49384"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/prepara-768.png",
+      "byte": 179410,
+      "sha256": "0194bc68e3590199fc571a7d408370809d96511e2e98b0fc10333919a91630a0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/storico-768.png",
+      "byte": 83337,
+      "sha256": "5a6ba6477e7cee6065faf7cd6e3303932f8617074b0cefafa343a1aa5e9095f0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/anteprima-1440.png",
+      "byte": 106802,
+      "sha256": "bdb29dac4fec4453df9d2d6ba143d20c5457534b344dcf18621c3667458ef810"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/cestino-1440.png",
+      "byte": 86996,
+      "sha256": "3c804198aeedd726e4e9c154392ac5022b959ab56ddb7a6502a7e7dfb9033ca3"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/check-in-1440.png",
+      "byte": 107687,
+      "sha256": "1456c218b29107aa4889b3ff6c26da3c2d2dec393a8fdde1609ada9ccec5c078"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/elenco-1440.png",
+      "byte": 372895,
+      "sha256": "0d8044e0cee0df0420d9dfa4eb640605a35d8c479af7f23e0957ba8b108b8a3d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/link-1440.png",
+      "byte": 97120,
+      "sha256": "732f0bee6009c76d8417ff16166bc2db50d91aedf117edd5ed585c985e94da94"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/modifica-1440.png",
+      "byte": 104594,
+      "sha256": "f0b2b21e3510e5998f1a80ebcb026139375a381564ca0c14048b211ed25d538b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/modulo-ospite-1440.png",
+      "byte": 115943,
+      "sha256": "0a641813cf821edb889b22fd45c1e62009e5ff5b6a3b57cd8617996617c40416"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/ospiti-1440.png",
+      "byte": 89262,
+      "sha256": "daf672224eecd4bb45f268d990912492c6e0d4f9fb2fb7e15540797d71a39824"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/prepara-1440.png",
+      "byte": 178049,
+      "sha256": "00e2da28b9a95460b8bf165c7024a9af597c8d4084e43b58c7720411b257b820"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/storico-1440.png",
+      "byte": 90295,
+      "sha256": "b41ac0b0ff72d2da6ba1e248618968c493f15640cc7da50c5326a73363f9f4ea"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/anteprima-390.png",
+      "byte": 63830,
+      "sha256": "dee65ed8ddae8ee29d6b68e2314b550e16c575b6abbafe3f98d7060ea794f054"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/cestino-390.png",
+      "byte": 53910,
+      "sha256": "a9b4750365600b2f58ef17069c276c19a093de00c608f9d7e7e093251e7425f2"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/check-in-390.png",
+      "byte": 73467,
+      "sha256": "506ef77b02bfb5e619c004386534444cb9ad3cccbc2b874fbea6ea67c4a85030"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/elenco-390.png",
+      "byte": 378452,
+      "sha256": "f81bd53acc80bfcdb353a6a896a7f85e0e541666b9d124d2f48d88cfd209cb1f"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/link-390.png",
+      "byte": 60596,
+      "sha256": "7dc2bb32c9ba3458e9314800de0c235aac4ce56ef3918513140b8fb40913b618"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/modifica-390.png",
+      "byte": 73638,
+      "sha256": "58e385f1537791666df49f70de38d863793a66060266a3d4ad09518c16245c46"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/modulo-ospite-390.png",
+      "byte": 113059,
+      "sha256": "11d6183bb5d65b2d4ec6120a015e68124ee0f0250ef8c9c605c742357c5e98e5"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/ospiti-390.png",
+      "byte": 53584,
+      "sha256": "3ce8531c1735c2ac26bcaa22f59e4bdc7e225694db0752980afcbef0e40614bf"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/prepara-390.png",
+      "byte": 144925,
+      "sha256": "b8a207904ace4bc85a75b43e797883c2c78e52b999cb43fbffa7c055e36f875c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/storico-390.png",
+      "byte": 56540,
+      "sha256": "6f6a175f6b48fe6eec42e0809a317b801d4a0808a978c08d28abba718496cf8f"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-07ccb-ransizioni-e-componenti-390/geo-errore-390.png",
+      "byte": 178825,
+      "sha256": "bbddd0052d56f46a7c566bb5f45309972b9e5a4507f13838ad71a8db8fb86a74"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-07ccb-ransizioni-e-componenti-390/schedina-geo-390.png",
+      "byte": 152354,
+      "sha256": "6312ebe6d5c5f58276e11d18f46934f24abe5988c65abf0259605f91210f6916"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-30b22-ransizioni-e-componenti-768/geo-errore-768.png",
+      "byte": 174304,
+      "sha256": "1ee3a8314bd345c570b557d5518e3608fb07811c0cbda2c9dd94c5081ee845ea"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-30b22-ransizioni-e-componenti-768/schedina-geo-768.png",
+      "byte": 180967,
+      "sha256": "52de287cdc69e0f5b1360c041b74fb770452acf9f629ba3ff5d5c613e2c35203"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-6387f-ile-e-FormData-completo-768/editor-768.png",
+      "byte": 164077,
+      "sha256": "b5b65f019e03ce765b23a7037f68a5342294b447caaf272f7b479c292e407e19"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7b641-ile-e-FormData-completo-390/editor-390.png",
+      "byte": 149354,
+      "sha256": "756a8c9025c1719391e2b9b4ad65528d173b932a83577e523df447e9cf446a5a"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-calendario-768-123456.png",
+      "byte": 145206,
+      "sha256": "989cd923d2105537629cad0075ce683fd283b521ec33ac11e1ef2a7f52eaa4b3"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-calendario-768-ffffee.png",
+      "byte": 137124,
+      "sha256": "9cb2c8c44c053d1493f23be4e18a10b2cde4ca75454dd76d14cccd21b9e9a552"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-email-768-123456.png",
+      "byte": 69346,
+      "sha256": "1f12f15196e489cd68c925a7cdb125856bfa533d6be00e825d64e28c750971b8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-email-768-ffffee.png",
+      "byte": 68785,
+      "sha256": "4aa42a07c89372f1b9290160ecfafbef0743ae94ac53fafe6b6132bacba92b9c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-ricevuta-768-123456.png",
+      "byte": 73727,
+      "sha256": "da915b52ad72762a0e3757fa7e48f48d6971f350bc762023049310fbd42d7b6b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-ricevuta-768-ffffee.png",
+      "byte": 70443,
+      "sha256": "8201441f035c936f41dfe956ccfefa9b3aeb137c7b8bfcab7026b407eb6f7618"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-calendario-1440-123456.png",
+      "byte": 146375,
+      "sha256": "4c1c0bb98e35f20c0c40175305eb8c639d628bd7ab55cfbd28e089c4de1f8cb8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-calendario-1440-ffffee.png",
+      "byte": 138367,
+      "sha256": "a1f2427e54c0e186726b9d636aba5fd9101124c71ae004304dde587160905bd0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-email-1440-123456.png",
+      "byte": 58056,
+      "sha256": "2e8ba895ac5c82fb49859bf4569718f142b5ba50a0bbf92d4ae6273a33fd78e8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-email-1440-ffffee.png",
+      "byte": 57389,
+      "sha256": "a724aae32b95584a8080ab0f6f4e7c1d2d10d4f22296c07c6d15e562be9a4468"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-ricevuta-1440-123456.png",
+      "byte": 78628,
+      "sha256": "6c6188137a4a1741d687ac9f34139a40294574b9d584e8c9c5b9fa18eed203e3"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-ricevuta-1440-ffffee.png",
+      "byte": 75970,
+      "sha256": "2b9e7f4ce7f1982d811acc3a3f8c141a4a1d8ba15a21ed90391d75fdc90d9d62"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-a2a53-le-e-FormData-completo-1440/editor-1440.png",
+      "byte": 183750,
+      "sha256": "ea7c9f08bc90f181c7f59b17ac4440a369a4a6b7b3a03ef85b5e073a32d227ea"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-calendario-390-123456.png",
+      "byte": 136615,
+      "sha256": "38df83b2a2f83facfa8460097d17a8e5e2a2296c977b842e0a9f335120138700"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-calendario-390-ffffee.png",
+      "byte": 127809,
+      "sha256": "ea351df64ff0e431971e13d276db0d149cd7347e7b6961dfe86d34b1c5623be1"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-email-390-123456.png",
+      "byte": 53337,
+      "sha256": "cf6d9b09664b21de31819e17116a088eb417dd3066ffabc57678f6ac0a6b963e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-email-390-ffffee.png",
+      "byte": 53169,
+      "sha256": "37aeccd9cc51727e6cd29694de195ac02c9f340b1ff0c5b701f175105f596a66"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-ricevuta-390-123456.png",
+      "byte": 73646,
+      "sha256": "2be990fc6f13bece88a63ec8eeae213f4f8b687cfd0cd3ce63f01f2449cf04f6"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-ricevuta-390-ffffee.png",
+      "byte": 69966,
+      "sha256": "e1f73da413a8042f610c886b388fb653fdb4323dfb5dd5de5ca9ba12403866ad"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-fa9a7-ansizioni-e-componenti-1440/geo-errore-1440.png",
+      "byte": 172549,
+      "sha256": "21d2b2689521a2831f544652aba27ab82060f01174b999c499243350fa0e5425"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R10/web-testi-palette.playwrig-fa9a7-ansizioni-e-componenti-1440/schedina-geo-1440.png",
+      "byte": 179594,
+      "sha256": "58455bc58f841d228db3699b274f3e10e0b43753a8c588bcac656a34cd9d993e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-anteprima-interattiva.-483bc-rica-e-HTML-trasportato-768/email-colore-768.png",
+      "byte": 75624,
+      "sha256": "8c4067bf98dc4804107dad65766c140d495e4ef8cdebb86668476618defb0d7c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-anteprima-interattiva.-5be64-emporanea-selezionabile-768/anteprima-768.png",
+      "byte": 224289,
+      "sha256": "e62441cb683b3a8e936611cbca728f3c90634f89525167f434378a985c0c9505"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-anteprima-interattiva.-90498-mporanea-selezionabile-1440/anteprima-1440.png",
+      "byte": 216768,
+      "sha256": "2b340a757961f09a7da7fc8314a675f748b8c61add79b684d2ad12cc66ee16b5"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-anteprima-interattiva.-bb68d-ica-e-HTML-trasportato-1440/email-colore-1440.png",
+      "byte": 105882,
+      "sha256": "dbb0e7eab5e19c2ef79f4c0bbafeba411c6a55cd4ae4dd2d8c6965726a142001"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-anteprima-interattiva.-ca2a7-emporanea-selezionabile-390/anteprima-390.png",
+      "byte": 214218,
+      "sha256": "c672b3acdcac490d4ac1f18d3c9f6c35a8cc50d5a80a57c9e5727fadc5166aa0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-anteprima-interattiva.-e7370-rica-e-HTML-trasportato-390/email-colore-390.png",
+      "byte": 63701,
+      "sha256": "aea3030609cc1bf0c78d1756da96b1c7814b52fd48ccbbcb3dbbe089f5ffe11d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-39383--e-invio-intercettato-768px/azioni-768.png",
+      "byte": 469313,
+      "sha256": "e9a9ba353d79f5887ff58b71bb0ca811628c51c20404a61367d0fa03393f8ebe"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-39383--e-invio-intercettato-768px/email-desktop-768.png",
+      "byte": 84594,
+      "sha256": "9813eee541ec7243e03db8ed890263475151181dcf95bc7cfb6ea437c4e52a99"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-39383--e-invio-intercettato-768px/email-desktop-inizio-768.png",
+      "byte": 104489,
+      "sha256": "299cca47d9a1d9d3e4102932e62e1847b8bf7600d508ce9b3e9d5c6fa113a49a"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-39383--e-invio-intercettato-768px/email-mobile-768.png",
+      "byte": 81931,
+      "sha256": "491981ec3b95f5f9fab8bb21b8a27596e0173f34019e06e8f7cb7d0185a2b665"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-39383--e-invio-intercettato-768px/email-mobile-inizio-768.png",
+      "byte": 104501,
+      "sha256": "d60fa5430adc5d486df8308dffede9533557eac50f931b4e776f938cfd8b3a63"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-39383--e-invio-intercettato-768px/personalizza-768.png",
+      "byte": 168506,
+      "sha256": "82662d3b2e5c00f0dcdea98fd0c0b0f295274adcddb62990596c5b7d39c9d881"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-b256e--e-invio-intercettato-390px/azioni-390.png",
+      "byte": 406594,
+      "sha256": "96d6f19deecacd2a173a1f2ae68ab7a1a90aad5c09fdc745b55574c46217046f"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-b256e--e-invio-intercettato-390px/email-desktop-390.png",
+      "byte": 70461,
+      "sha256": "460f5b9e9c16255b2b3c603a68e86cf2823b28a082993f7ee7c17647312bed1f"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-b256e--e-invio-intercettato-390px/email-desktop-inizio-390.png",
+      "byte": 48276,
+      "sha256": "ab1cd0d083da477a315a16d4a981ce2ae30343ab277d91c9170379d43459a3da"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-b256e--e-invio-intercettato-390px/email-mobile-390.png",
+      "byte": 71317,
+      "sha256": "b86fa98a8c9650b346126fadef6059f2966a4a300ed644de742c2e569111bf2a"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-b256e--e-invio-intercettato-390px/email-mobile-inizio-390.png",
+      "byte": 65594,
+      "sha256": "ae3b19a74a3469e463418137ea8db4b488f433c118b7b842eea04acadfb72f09"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-b256e--e-invio-intercettato-390px/personalizza-390.png",
+      "byte": 129794,
+      "sha256": "1921c2dcadf09cb295dc1d2034d35e0994c42fde1d50d0a6855e09d257eececb"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/azioni-1440.png",
+      "byte": 388831,
+      "sha256": "4219224d8b8f5f72c9c68540ac527e0094258bea25bbdcfcd8755ccd80ef50ea"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/email-desktop-1440.png",
+      "byte": 114772,
+      "sha256": "8910d7b77e464346902710bd928683adb7ed5149dc280eb1dbcd0ff673c73d57"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/email-desktop-inizio-1440.png",
+      "byte": 135624,
+      "sha256": "207ad3deae4dfb1832f44541c3b86bfd7b3d4692ee84823943bcfeb449d90776"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/email-mobile-1440.png",
+      "byte": 112263,
+      "sha256": "f7e3f775f83df69e0e3d8b93d7cc9e56493c96d475e56f8fa6a267cd1b2dd53b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/email-mobile-inizio-1440.png",
+      "byte": 135609,
+      "sha256": "ce763e776d0a924027c450747ee2356a5ee5e69c1798850ae97e89df38e2fec0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R11/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/personalizza-1440.png",
+      "byte": 170173,
+      "sha256": "5046cd7a4ada139e8d8458e2821c50c19ea207e837a0e656688d1428919b8495"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-04f3d--check-in-CAPO-GRUPPO-390px/dettaglio-390.png",
+      "byte": 124844,
+      "sha256": "9eddcddfe87db9c36c55bf3ed7481f4f80d79602a08868802568cb630c7aaa8a"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-04f3d--check-in-CAPO-GRUPPO-390px/email-390.png",
+      "byte": 51684,
+      "sha256": "9e848e22e3b0b1ff75532f3d6773e8873fd8c598c412d631aa5a183327455ece"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-04f3d--check-in-CAPO-GRUPPO-390px/errore-componente-390.png",
+      "byte": 189870,
+      "sha256": "6c826aff225c4c132810990665e43741310a3eaf36783b3422923e9efcf05f3d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-04f3d--check-in-CAPO-GRUPPO-390px/modulo-390.png",
+      "byte": 149623,
+      "sha256": "9872cff4b55077b754aac29a603d67d514bf77b50401804d0da9816deea799ff"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-29980-stino-OSPITE-SINGOLO-1440px/storico-1440.png",
+      "byte": 174865,
+      "sha256": "1bd03e0c97426d152d95536d578cb088404097eeaa68a3777ba0cb466b23af5b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-6da98-Cestino-CAPO-FAMIGLIA-768px/storico-768.png",
+      "byte": 252441,
+      "sha256": "742813bddf902a9e1eccd65bf3c02714d19f012b4d1998a3fa98cd3af76a0c30"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-6ebda-heck-in-CAPO-FAMIGLIA-768px/dettaglio-768.png",
+      "byte": 166782,
+      "sha256": "82c222377826055b2a5a00c3a1923bfe6a83e7867df5b4cbbca6bf76e453b4cb"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-6ebda-heck-in-CAPO-FAMIGLIA-768px/email-768.png",
+      "byte": 68854,
+      "sha256": "a9b1435a1e7aef56da055d67823a1275c0bb65a1b102b40515bee42e6e1f78bb"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-6ebda-heck-in-CAPO-FAMIGLIA-768px/errore-componente-768.png",
+      "byte": 198870,
+      "sha256": "4f62223dc4b3bf35160d0f54823c95b66e1e1a94aa4bef85f224e38718574f4a"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-6ebda-heck-in-CAPO-FAMIGLIA-768px/modulo-768.png",
+      "byte": 156650,
+      "sha256": "70daf8113ae3f927d147c459ba4f772826c481a4fdd459251b45a9b2ead9a5bc"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-86a55-e-Cestino-CAPO-GRUPPO-390px/storico-390.png",
+      "byte": 197404,
+      "sha256": "8e39ef6f494cb3b20766fd02038ff321075309e70fc0c80a03a40324d7f63304"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-fe57f-ck-in-OSPITE-SINGOLO-1440px/dettaglio-1440.png",
+      "byte": 129801,
+      "sha256": "25eddf552d3850b69b0bf6991d496763e02b2b79e91b8deafafab9c79bdf6950"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-fe57f-ck-in-OSPITE-SINGOLO-1440px/email-1440.png",
+      "byte": 55391,
+      "sha256": "9a1711824de2ecabeaeaafccd780aa01b422f9835c4df19bdb139c637767de4e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-circuito.playw-fe57f-ck-in-OSPITE-SINGOLO-1440px/modulo-1440.png",
+      "byte": 147649,
+      "sha256": "2eb4ed1f15bd161c7bf360102f6033f01d8bcde25e51411c25986c6ba59483bd"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-0c4af-guidato-CAPO-FAMIGLIA-768px/email-768.png",
+      "byte": 67828,
+      "sha256": "e62422756799628fe5882d9937dac38a5a4d2d284467bd70d057b3308bd04f8d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-0c4af-guidato-CAPO-FAMIGLIA-768px/errore-sezione-768.png",
+      "byte": 134329,
+      "sha256": "5d8e26390f73abceed1b5126e5d31af85a51b10278da9567f3ce691b3ef109bd"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-0c4af-guidato-CAPO-FAMIGLIA-768px/modulo-768.png",
+      "byte": 148471,
+      "sha256": "5195287954cfa37a19a070fb7e592d1f68053691c30be3ede4b42d16fd646972"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-2a709-o-guidato-CAPO-GRUPPO-390px/email-390.png",
+      "byte": 66834,
+      "sha256": "7aacffb2d7b48a3bd871bfd9a9390ba68447975520d4499dac4d538f5ed3f923"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-2a709-o-guidato-CAPO-GRUPPO-390px/errore-sezione-390.png",
+      "byte": 135240,
+      "sha256": "a56553ae37281d70f4d498caae953b73e588494339bd9660804f45bac3c3df10"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-2a709-o-guidato-CAPO-GRUPPO-390px/modulo-390.png",
+      "byte": 148730,
+      "sha256": "88784ffcdcbb5f148efe8271b6cb39d751c5602281e7eed6faebc08dbb0076e1"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-cc3b1-idato-OSPITE-SINGOLO-1440px/email-1440.png",
+      "byte": 55165,
+      "sha256": "2f40f4041547ab4bf36d53603616238da6a386486f6f159d3011deea90e48380"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-cc3b1-idato-OSPITE-SINGOLO-1440px/errore-sezione-1440.png",
+      "byte": 146384,
+      "sha256": "e674620212729f9eca7d43516ef4543206cb773bb9391d73ca4895008942f2ea"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-html.playwrigh-cc3b1-idato-OSPITE-SINGOLO-1440px/modulo-1440.png",
+      "byte": 148032,
+      "sha256": "6d30945ec09e44c43b545408903e84e04eb4c0da4b4f4360406ead8824810be3"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/anteprima-768.png",
+      "byte": 75644,
+      "sha256": "45b3db3ed31b6e84742894f533f63d20d81ddeb85d2cce2e8840aa07f2ee2288"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/cestino-768.png",
+      "byte": 81768,
+      "sha256": "8078c244d905219df53c0a74904e532892031cd8a65a1baa74d78457dafe2486"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/check-in-768.png",
+      "byte": 103258,
+      "sha256": "854b14cbe2f3228c307b613e394f6eef6f3b623ccf73cc63ccffc574271ed517"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/elenco-768.png",
+      "byte": 435394,
+      "sha256": "671a72c768fa30ffc560845fcad64bd22843afe07319e57cea676e825fa10fb8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/link-768.png",
+      "byte": 90108,
+      "sha256": "7f4a20ed8547820c418e7d0a27997477027e3857947a045b7ae3f14c6b6918c0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/modifica-768.png",
+      "byte": 96533,
+      "sha256": "de6ec894c38ee73097d289b33ab1c14a678da460c8052b5de08161a8d58403c4"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/modulo-ospite-768.png",
+      "byte": 119635,
+      "sha256": "1baf6665883d9ac5e79115291265f7df0e2641c9bc6e6e589766e8b40f5e2b67"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/ospiti-768.png",
+      "byte": 80477,
+      "sha256": "97573cd602bd28ce1ea3f3fd564d11d19283425913eed8528426af8b8de49384"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/prepara-768.png",
+      "byte": 179410,
+      "sha256": "0194bc68e3590199fc571a7d408370809d96511e2e98b0fc10333919a91630a0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-075a4-parati-Web-Check-in-a-768px/storico-768.png",
+      "byte": 83558,
+      "sha256": "5df437478a3c21f7845887286339aa95ba396ad90a97bf6a7153cf4f8cc20ec1"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/anteprima-1440.png",
+      "byte": 106802,
+      "sha256": "bdb29dac4fec4453df9d2d6ba143d20c5457534b344dcf18621c3667458ef810"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/cestino-1440.png",
+      "byte": 86996,
+      "sha256": "3c804198aeedd726e4e9c154392ac5022b959ab56ddb7a6502a7e7dfb9033ca3"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/check-in-1440.png",
+      "byte": 107687,
+      "sha256": "1456c218b29107aa4889b3ff6c26da3c2d2dec393a8fdde1609ada9ccec5c078"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/elenco-1440.png",
+      "byte": 371593,
+      "sha256": "c5e3fd0213a434b4556d28fd92013f6c7d1852f73aa32ccbd05b5389eb7d223c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/link-1440.png",
+      "byte": 97286,
+      "sha256": "87d815650851c33dc7e361d7891698077affe5fc74cfe90c0e20909a2d33e1f6"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/modifica-1440.png",
+      "byte": 104594,
+      "sha256": "f0b2b21e3510e5998f1a80ebcb026139375a381564ca0c14048b211ed25d538b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/modulo-ospite-1440.png",
+      "byte": 115943,
+      "sha256": "0a641813cf821edb889b22fd45c1e62009e5ff5b6a3b57cd8617996617c40416"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/ospiti-1440.png",
+      "byte": 89262,
+      "sha256": "daf672224eecd4bb45f268d990912492c6e0d4f9fb2fb7e15540797d71a39824"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/prepara-1440.png",
+      "byte": 178049,
+      "sha256": "00e2da28b9a95460b8bf165c7024a9af597c8d4084e43b58c7720411b257b820"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-14aa7-arati-Web-Check-in-a-1440px/storico-1440.png",
+      "byte": 90583,
+      "sha256": "b6311d2c3bad511085fcbdf3c27bca949604c9153c4418ab78a4ec6474b19c81"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/anteprima-390.png",
+      "byte": 63830,
+      "sha256": "dee65ed8ddae8ee29d6b68e2314b550e16c575b6abbafe3f98d7060ea794f054"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/cestino-390.png",
+      "byte": 53910,
+      "sha256": "a9b4750365600b2f58ef17069c276c19a093de00c608f9d7e7e093251e7425f2"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/check-in-390.png",
+      "byte": 73467,
+      "sha256": "506ef77b02bfb5e619c004386534444cb9ad3cccbc2b874fbea6ea67c4a85030"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/elenco-390.png",
+      "byte": 377707,
+      "sha256": "16f7ccfd8ebd069075376b5cbc25716d6c14b4971fc4e1951621711d5065d706"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/link-390.png",
+      "byte": 60860,
+      "sha256": "f1a3fc953472b97b3ca801db232ed43f421bc75c1c04198411ad7373a962ba34"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/modifica-390.png",
+      "byte": 73638,
+      "sha256": "58e385f1537791666df49f70de38d863793a66060266a3d4ad09518c16245c46"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/modulo-ospite-390.png",
+      "byte": 113059,
+      "sha256": "11d6183bb5d65b2d4ec6120a015e68124ee0f0250ef8c9c605c742357c5e98e5"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/ospiti-390.png",
+      "byte": 53584,
+      "sha256": "3ce8531c1735c2ac26bcaa22f59e4bdc7e225694db0752980afcbef0e40614bf"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/prepara-390.png",
+      "byte": 144925,
+      "sha256": "b8a207904ace4bc85a75b43e797883c2c78e52b999cb43fbffa7c055e36f875c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-checkin-interfaccia.pl-9a7b9-parati-Web-Check-in-a-390px/storico-390.png",
+      "byte": 56636,
+      "sha256": "0b082759ab3b8fab5aa8e9f997af83f133f293f417a252b14580b8190f7cd6e1"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-07ccb-ransizioni-e-componenti-390/geo-errore-390.png",
+      "byte": 177321,
+      "sha256": "b87f64aa1b4133f2d348dfbe4e7ba04d27d87f985ac8dcfcd7f6e999f89b03b6"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-07ccb-ransizioni-e-componenti-390/schedina-geo-390.png",
+      "byte": 152400,
+      "sha256": "5f30d40b3a33f6461a8edf6fb657a4104f2158b9aebae385ec7c9c2d075db21d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-30b22-ransizioni-e-componenti-768/geo-errore-768.png",
+      "byte": 174311,
+      "sha256": "63c18ff1deb1cc2b43aa879376cf09b06b6804b746f9b6597986de831917e089"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-30b22-ransizioni-e-componenti-768/schedina-geo-768.png",
+      "byte": 174015,
+      "sha256": "88566cacdc4e12e75ae329136fc8c253a88c879aba5f1e679bb49e149180513f"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-6387f-ile-e-FormData-completo-768/editor-768.png",
+      "byte": 164077,
+      "sha256": "b5b65f019e03ce765b23a7037f68a5342294b447caaf272f7b479c292e407e19"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7b641-ile-e-FormData-completo-390/editor-390.png",
+      "byte": 149354,
+      "sha256": "756a8c9025c1719391e2b9b4ad65528d173b932a83577e523df447e9cf446a5a"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-calendario-768-123456.png",
+      "byte": 145539,
+      "sha256": "ae13c6fdaca72e24ac74b4bf4803ef9091b55757ed6043d2b933ecc33141fa0c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-calendario-768-ffffee.png",
+      "byte": 137157,
+      "sha256": "c840880497284a483423173b148f2dfddfda0198a30ef57e3271bfea30e2f7c7"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-email-768-123456.png",
+      "byte": 69346,
+      "sha256": "1f12f15196e489cd68c925a7cdb125856bfa533d6be00e825d64e28c750971b8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-email-768-ffffee.png",
+      "byte": 68785,
+      "sha256": "4aa42a07c89372f1b9290160ecfafbef0743ae94ac53fafe6b6132bacba92b9c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-ricevuta-768-123456.png",
+      "byte": 73727,
+      "sha256": "da915b52ad72762a0e3757fa7e48f48d6971f350bc762023049310fbd42d7b6b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7b880-chiara-e-scura-completa-768/palette-ricevuta-768-ffffee.png",
+      "byte": 70443,
+      "sha256": "8201441f035c936f41dfe956ccfefa9b3aeb137c7b8bfcab7026b407eb6f7618"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-calendario-1440-123456.png",
+      "byte": 146375,
+      "sha256": "4c1c0bb98e35f20c0c40175305eb8c639d628bd7ab55cfbd28e089c4de1f8cb8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-calendario-1440-ffffee.png",
+      "byte": 137840,
+      "sha256": "9ed5d4e8fca9dd81d1f02bab2a47318f3ca93025e726fd72d70f36cd8935b935"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-email-1440-123456.png",
+      "byte": 58056,
+      "sha256": "2e8ba895ac5c82fb49859bf4569718f142b5ba50a0bbf92d4ae6273a33fd78e8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-email-1440-ffffee.png",
+      "byte": 57389,
+      "sha256": "a724aae32b95584a8080ab0f6f4e7c1d2d10d4f22296c07c6d15e562be9a4468"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-ricevuta-1440-123456.png",
+      "byte": 78916,
+      "sha256": "e1f55986664995c6fb89e57b94874e5b8423b64da5db11750e83548d670817d6"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-7e982-hiara-e-scura-completa-1440/palette-ricevuta-1440-ffffee.png",
+      "byte": 75696,
+      "sha256": "711757695893dbd4d57bcf91c70c89a3d08ed6257a399bb4fa2552fe54bab717"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-a2a53-le-e-FormData-completo-1440/editor-1440.png",
+      "byte": 183753,
+      "sha256": "be976aeb81ff3c3a761dbab1917065cde588dc62966a087c56c109a85510342e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-calendario-390-123456.png",
+      "byte": 136437,
+      "sha256": "b625118b5f3469cf00c2869132d1d0d8d6d60f1ec2a20b72c4aef39245cfb15b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-calendario-390-ffffee.png",
+      "byte": 128066,
+      "sha256": "e457221e8cda41c6e2846a6500aff8d537e3626f4ba1bbe9943aa16634c7614e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-email-390-123456.png",
+      "byte": 53337,
+      "sha256": "cf6d9b09664b21de31819e17116a088eb417dd3066ffabc57678f6ac0a6b963e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-email-390-ffffee.png",
+      "byte": 53169,
+      "sha256": "37aeccd9cc51727e6cd29694de195ac02c9f340b1ff0c5b701f175105f596a66"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-ricevuta-390-123456.png",
+      "byte": 73646,
+      "sha256": "2be990fc6f13bece88a63ec8eeae213f4f8b687cfd0cd3ce63f01f2449cf04f6"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-d16c8-chiara-e-scura-completa-390/palette-ricevuta-390-ffffee.png",
+      "byte": 69966,
+      "sha256": "e1f73da413a8042f610c886b388fb653fdb4323dfb5dd5de5ca9ba12403866ad"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-fa9a7-ansizioni-e-componenti-1440/geo-errore-1440.png",
+      "byte": 168728,
+      "sha256": "3bdfc21f3ded4bcaea2d4c9ec8da9a2764b66673f57abd16e393793b582506c0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R12/web-testi-palette.playwrig-fa9a7-ansizioni-e-componenti-1440/schedina-geo-1440.png",
+      "byte": 180725,
+      "sha256": "2c2b8d839385fb12c81cbb65fb348156c1ffd59025b497255641561043403c22"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-anteprima-interattiva.-483bc-rica-e-HTML-trasportato-768/email-colore-768.png",
+      "byte": 90969,
+      "sha256": "7b0ea83c5e4dc1bdbdb09eb4bc521bf29a6737638f41a1a59cc83a98bd5581b6"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-anteprima-interattiva.-5be64-emporanea-selezionabile-768/anteprima-768.png",
+      "byte": 220263,
+      "sha256": "4cabeb310d2180c861c639d7864a3200836f25dca7f10e833d2c19a72336b260"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-anteprima-interattiva.-90498-mporanea-selezionabile-1440/anteprima-1440.png",
+      "byte": 214922,
+      "sha256": "2a4c4eada66910cd0b8d36d01bea6ddba82deb5e8c93731b68b9c16f66a18a13"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-anteprima-interattiva.-bb68d-ica-e-HTML-trasportato-1440/email-colore-1440.png",
+      "byte": 105882,
+      "sha256": "dbb0e7eab5e19c2ef79f4c0bbafeba411c6a55cd4ae4dd2d8c6965726a142001"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-anteprima-interattiva.-ca2a7-emporanea-selezionabile-390/anteprima-390.png",
+      "byte": 213330,
+      "sha256": "be0f8ca0eb48b855b6ad33fff925e63898b81fd114f753db699ed922a484eb10"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-anteprima-interattiva.-e7370-rica-e-HTML-trasportato-390/email-colore-390.png",
+      "byte": 76577,
+      "sha256": "e88f714a6cd7f1cda50965109ffdf4e1a2235098f746f27e889eef0e97d89e87"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-39383--e-invio-intercettato-768px/azioni-768.png",
+      "byte": 470948,
+      "sha256": "1ba5202a585e838db832157f22b659921bad7903c9e5c85422f750656a14e80c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-39383--e-invio-intercettato-768px/email-desktop-768.png",
+      "byte": 84637,
+      "sha256": "e297e925a33040a280ac3878dd25baa815d2ec35b8fe1abca732021b55877f10"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-39383--e-invio-intercettato-768px/email-desktop-inizio-768.png",
+      "byte": 104476,
+      "sha256": "c87c60994daf5db7aa0addbe44fada4e5cf332ebc91c6c24d818243a28bef968"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-39383--e-invio-intercettato-768px/email-mobile-768.png",
+      "byte": 82080,
+      "sha256": "422a0a4fbd56720815ee66dbb4bd12a42186e81326b6d1ba4ad3cccbbde1c3ec"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-39383--e-invio-intercettato-768px/email-mobile-inizio-768.png",
+      "byte": 104475,
+      "sha256": "00c6c82a111794215354c46aac6b9bb64ff9c0bf60bfce722433051473cbea6d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-39383--e-invio-intercettato-768px/personalizza-768.png",
+      "byte": 168415,
+      "sha256": "9ea390cb23d84c9bade1f2448719a6beeffb7b0497277b0b05a5058c2cb0b3e8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-b256e--e-invio-intercettato-390px/azioni-390.png",
+      "byte": 406333,
+      "sha256": "81f5bc56807209718308556740d2942597050b83c673780753ddc0f9068aca01"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-b256e--e-invio-intercettato-390px/email-desktop-390.png",
+      "byte": 70513,
+      "sha256": "6762efb2decb7050ab20f4216e85b8cbcec2792d6716028655dc23646407ed3f"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-b256e--e-invio-intercettato-390px/email-desktop-inizio-390.png",
+      "byte": 47714,
+      "sha256": "eb2d988b935356bdfa02d0e2ef488af08d2cda8ec4df8ba87c7e087495726069"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-b256e--e-invio-intercettato-390px/email-mobile-390.png",
+      "byte": 71320,
+      "sha256": "6e2dafa6f3fe52ba7b158f3e3abd67c5a7d990a7be062b7896ce149171b67b4a"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-b256e--e-invio-intercettato-390px/email-mobile-inizio-390.png",
+      "byte": 65595,
+      "sha256": "1bd1319a69e92341314ea68442baa1946afb0a03525b971bde9611aeefad680d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-b256e--e-invio-intercettato-390px/personalizza-390.png",
+      "byte": 129695,
+      "sha256": "c395dda802b931f673f3aaa1f631fbb0e83e45236dce6496a40a6eb04c0d3811"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/azioni-1440.png",
+      "byte": 391947,
+      "sha256": "232a463776f10c6c162d173ca0bbaa4a5d751e3b999d1ec398d4f06d5ae77546"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/email-desktop-1440.png",
+      "byte": 114772,
+      "sha256": "8910d7b77e464346902710bd928683adb7ed5149dc280eb1dbcd0ff673c73d57"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/email-desktop-inizio-1440.png",
+      "byte": 135624,
+      "sha256": "207ad3deae4dfb1832f44541c3b86bfd7b3d4692ee84823943bcfeb449d90776"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/email-mobile-1440.png",
+      "byte": 112200,
+      "sha256": "4a353d28cd9fd94c001b2883c50defd5ce2730c1a17da17d9116b16c8e6b4d35"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/email-mobile-inizio-1440.png",
+      "byte": 135609,
+      "sha256": "ce763e776d0a924027c450747ee2356a5ee5e69c1798850ae97e89df38e2fec0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate/R9/web-email-modal.playwright-d549b-e-invio-intercettato-1440px/personalizza-1440.png",
+      "byte": 171890,
+      "sha256": "fa9e74fd4978a97742ed23f75211194fb3b4e9d06eef66e8753121e9bc37d01d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/anteprima-1440.png",
+      "byte": 210764,
+      "sha256": "44b7d42258ce7e481bf8bc903285d8a310fb117c946daa5bb91be571e32c0c58"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/anteprima-390.png",
+      "byte": 208134,
+      "sha256": "e69af69bbf0049f1ae72187bfa5d1bf9812711638211a8f73cb7f4eacb757b93"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/anteprima-768.png",
+      "byte": 217568,
+      "sha256": "597abf1730a8787bb6f537db2ea54826cf4f1741f1408b97a2f7ad680acb1b77"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/dettaglio-1440.png",
+      "byte": 142727,
+      "sha256": "5cfed1f5fb3ad16b860520c0592f510b253087233accd32c95cdc17825149fcd"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/dettaglio-390.png",
+      "byte": 132211,
+      "sha256": "bd7d19560158ff84d7fed379824628b7b068922b36c5ca8a6090e09902b1aa5b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/dettaglio-768.png",
+      "byte": 182083,
+      "sha256": "07234e2d4bca5258fbc9c47b4cf017565c9944931fdf3801e7b31cec3d23cb4e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/diagnostico-anteprima-1440.png",
+      "byte": 210764,
+      "sha256": "44b7d42258ce7e481bf8bc903285d8a310fb117c946daa5bb91be571e32c0c58"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/diagnostico-anteprima-390.png",
+      "byte": 208134,
+      "sha256": "e69af69bbf0049f1ae72187bfa5d1bf9812711638211a8f73cb7f4eacb757b93"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/diagnostico-anteprima-768.png",
+      "byte": 217568,
+      "sha256": "597abf1730a8787bb6f537db2ea54826cf4f1741f1408b97a2f7ad680acb1b77"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/editor-1440.png",
+      "byte": 175013,
+      "sha256": "c84617420af48c1067ac1fb05db0fb6c752ec1c811ff2101f67203ebdb253db5"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/editor-390.png",
+      "byte": 134916,
+      "sha256": "02ecd715aa8f3a7f97e42597e0f0265a723345fde7e2cc2292bb5b1cbcae46ac"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/editor-768.png",
+      "byte": 151837,
+      "sha256": "fa2ce2c95df241a8e7ff82ffbb403b5d2023e0e21748b04d857631f543d526b7"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/email-1440.png",
+      "byte": 55154,
+      "sha256": "8647f2a7ecb5e26d84116f29dbe0babb112430f22fbb057185443b5b2cb5d152"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/email-390.png",
+      "byte": 49699,
+      "sha256": "84cf67cadd5df104cda2da66112b5246f186f3d289758618fb463f7c87d588f3"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/email-768.png",
+      "byte": 67026,
+      "sha256": "dc446f40a146220da77333e08661ca763a135c1dad4bf93093323d2413ae1a8e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/errore-componente-390.png",
+      "byte": 191169,
+      "sha256": "f4d1f66eb3b2347468b1eb927857e3db4753dfa0aeb04222f012046cc26907a7"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/errore-componente-768.png",
+      "byte": 205221,
+      "sha256": "608797b530cb7a4c5c40b97655d8e7d5b87253e2ce16384cb2c8d3031bd150d7"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/errore-sezione-1440.png",
+      "byte": 145566,
+      "sha256": "125cf71e43ed6f6e04c95c371f71c4773fe18c5e290787386494f64a643f5faa"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/errore-sezione-390.png",
+      "byte": 124151,
+      "sha256": "46e8c77568a21aa4b7066fa428c800b2ce10f5b133f65af35058db44054e00ee"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/errore-sezione-768.png",
+      "byte": 132783,
+      "sha256": "5538533536ea73701f0fa300cd56ee0ca7a3dab64a8db082d70d324f6fa6de8d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/geo-errore-1440.png",
+      "byte": 164163,
+      "sha256": "ff11a8be12d27f49c3c1363ea66476ffe2ef5b28949f99aaffbb160ac2d67592"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/geo-errore-390.png",
+      "byte": 162910,
+      "sha256": "8fac0548b4f975d3007150ee25635d1ae0284eeef2fcaaf6f6d72c466c628467"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/geo-errore-768.png",
+      "byte": 169809,
+      "sha256": "7e2baa86cf322fe484e7e7987b5bc76a9fd8d06323a8149de40235e102663993"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/modulo-1440.png",
+      "byte": 150564,
+      "sha256": "b72ec5407e9347dcf80bd2d04516103b873b6ffa513f958f31d55d1542f5552c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/modulo-390.png",
+      "byte": 151442,
+      "sha256": "c9da50553184bbd36762d47ca00838815cd8ff7d01d9977f311c74bbfa1f0474"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/modulo-768.png",
+      "byte": 150737,
+      "sha256": "db1c8529246c4a89e690807271fccba473903204a6f882457353b362b30bb76c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-calendario-1440-123456.png",
+      "byte": 140441,
+      "sha256": "dc578ad5c3e994939482855c483d23037a1183f2b9c99f31391e2261e6a2b64e"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-calendario-1440-ffffee.png",
+      "byte": 133094,
+      "sha256": "2bbea0b01bc3c0251689130a1c9aef8fbd0117f2b09d98a294e327d05ef036e5"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-calendario-390-123456.png",
+      "byte": 130077,
+      "sha256": "b6f4bfa5c8105f9f90888a7f961a9e50fb15478238dcf4afdc3c3e79dc32486b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-calendario-390-ffffee.png",
+      "byte": 122161,
+      "sha256": "ae5a50c0df570317798d38db368d913080726b3219dfc6aabddfd9b7e9cb4241"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-calendario-768-123456.png",
+      "byte": 137962,
+      "sha256": "8909c1c877dd0bdcca32f82b9e19fe772ac28bad015fd394dfe3a84edd8235c4"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-calendario-768-ffffee.png",
+      "byte": 130120,
+      "sha256": "62799d97813394f789985aa06dccbd3e89e159161071d9532ad2499b314e8ef8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-email-1440-123456.png",
+      "byte": 56141,
+      "sha256": "f14246d9890501bd3f256bdc1b1cc25f767003d7e8598636a324fb4c88211e3d"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-email-1440-ffffee.png",
+      "byte": 55435,
+      "sha256": "632e3a8e37ffc273e92d8f7a20a2b24ef69f346440dfc4aa410b0f04db52d093"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-email-390-123456.png",
+      "byte": 49287,
+      "sha256": "d88f15fcb05c7a1c646dcc0d0d3075d34dc5bbdcc325b937b2f70de37fb7cbb7"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-email-390-ffffee.png",
+      "byte": 49170,
+      "sha256": "71cea4bfed2c6b2b60260e26e149375aaaf28a97c52fe32524dd3fbe09d5510c"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-email-768-123456.png",
+      "byte": 66862,
+      "sha256": "e918a725c7ca18dd689c8ec85c95d94af640971231502febb165cc3db897c3a8"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-email-768-ffffee.png",
+      "byte": 66157,
+      "sha256": "be949b5258392baa969ff642ad2d46d295d8e315e834265c78106d0811fb25d0"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-ricevuta-1440-123456.png",
+      "byte": 83789,
+      "sha256": "408a7a751408a9151a7c299b02bcc5a8a6f42aa8eeee90a8be71cfbac3f6014b"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-ricevuta-1440-ffffee.png",
+      "byte": 80369,
+      "sha256": "f033601fdeddaa16749158687f405811cb02488912213d414f80c30ca2a84c01"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-ricevuta-390-123456.png",
+      "byte": 78009,
+      "sha256": "6fe69a0b3b1b5ea06322bd60b54d77f980ca86ea68511d9ebec7e5f804b68202"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-ricevuta-390-ffffee.png",
+      "byte": 74184,
+      "sha256": "d9cf82a6b0085f2ed90b18b4cb0368dd0a5cf023e479e78ac1b589aba97b4dd4"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-ricevuta-768-123456.png",
+      "byte": 77750,
+      "sha256": "7bfdc2a3305378de7653857e7824ea27f6ceefe0905284aaed11f6bcc30dfb03"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/palette-ricevuta-768-ffffee.png",
+      "byte": 74462,
+      "sha256": "2839eed8da7d474f3718e12485ddc8f9642dced814d07b1b69cacf1b22cc6f80"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/schedina-geo-1440.png",
+      "byte": 190198,
+      "sha256": "b3e6253ac86b1130c58df92d59cceafb066f736a34421b1dd55621b30c8d5990"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/schedina-geo-390.png",
+      "byte": 150836,
+      "sha256": "0bc8016de8e906866242adc1284951303837ae184670e4ac1f48cd01fa7d300f"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/schedina-geo-768.png",
+      "byte": 183234,
+      "sha256": "7324f34e0c9c0edeeaea91aac51341fded56eef9ed725c55dade5eb3cc9fe5d3"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/storico-1440.png",
+      "byte": 193104,
+      "sha256": "d43ea86e36e03c21f6ce42157c1aad57d3fd0930c71f4d50a27ae8c320f4f383"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/storico-390.png",
+      "byte": 211271,
+      "sha256": "170d28a5269967e09b0d82a1b30da9dd1f4f6b2ae37d1cfa8e53211e8de687a6"
+    },
+    {
+      "percorso": "docs/evidenze/web-anteprima-interattiva-2026-10-21/schermate-online/storico-768.png",
+      "byte": 276940,
+      "sha256": "472d9b0daf573215290f0dd657d498a430ae70a9fdc3ac18d2765c309cd68522"
+    }
+  ]
+}
