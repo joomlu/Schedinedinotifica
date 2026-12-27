@@ -1,34 +1,55 @@
-# Pubblicazione completa Schedina e Tanggo ID — 27 dicembre 2026
+# Vendita Schedina e Tanggo ID — 27 dicembre 2026
 
 ## Risultato attuale
 
-**Git pubblicato e integrato; nuova attivazione online bloccata dalla custodia esterna.** Il titolare richiede tutto il circuito, inclusa vendita, online. PR70 Schedina e47 ID fuse con gli ultimi interventi e i rilievi risolti. Main applicativi:42ee7e0149b9273cdad03865120be1132cfd6498 e8112a3c05f6a70c79391afeb863b04abc5000b57. Conservato il manuale ID appena pubblicato su main da altra revisione.
+**ONLINE, ATTIVATO E ACCETTATO NEL PERIMETRO.** Applicativi Schedina42ee7e0149b9273cdad03865120be1132cfd6498 e ID5dd52d3e3beab1d82b42e3964ac97d2a49786de4, PR70/47/49 integrate. Quattro tabelle additive commerciali presenti, tre servizi attivi, barriere aperte e guardiano fermato dopo l’accettazione. Account, password, connessioni documentali, APP_KEY, provider, posta e sette strutture precedenti conservati. Il manuale completo ID pubblicato da altra revisione è conservato.
 
-La versione online precedente è stata riaperta: Schedinaf63db0e9, gatewayIDd9935c1d, backend993e6b13. Tre servizi attivi, barriere aperte, login HTTPS200. Nessuna nuova tabella commerciale, credenziale applicativa o modifica di codice installata; nessun restore o cancellazione di dati produttivi. La vendita Schedina con due licenze non è ancora attiva online.
+I main ricevono questo consuntivo e vengono allineati alle copie locali e al server con sole differenze documentali, verificate rispetto agli applicativi accettati. Nessun ulteriore riavvio o modifica di schema/dati per i documenti.
 
-## Qualifica conclusiva
+## Vendita e percorso del cliente
 
-- VM ufficiale Rocky con namespace e dati effimeri:103PHP/898asserzioni, build/GEO e23rifiuti di override positivi.
--197Node completi nella VM Node24.14.0/ARM;197 ripetuti sul pacchetto del destinatario Node24.22.3/x64, con nobody e namespace senza rete esterna: tutti positivi.
-- Tre Chromium gestionali e tre commerciali HTTPS a1440/768/390 positivi. Dashboard con nove aree, manuale conservato e stampabile, ingresso centrale dopo login, ritorno e uscita. Schermate sintetiche desktop/mobile ispezionate.
-- Circuito HTTP Laravel/MariaDB↔Node/SQLite effettivi:1cattura simulata,2licenze,2assegnazioni,1bozza,0duplicati, ingresso centrale/federato e revoca positivi.
-- Risolti i tre rilievi: revoca anche per reception/API, categorie compatibili con il piano alla registrazione/creazione/modifica/checkout, ripresa dell’ingresso Schedina dopo il login ID.
-- Stripe live verificato tramite sola lettura del conto configurato: charges/payouts attivi e profilo completo. Nessun nuovo addebito reale Schedina eseguito; PayPal conserva lo stato precedente. Nessun invio agli enti o email reale di collaudo.
+| Piano Schedina | Imponibile annuo | IVA22% | Totale annuo | Unità |
+| --- | ---: | ---: | ---: | --- |
+| Solo |50€|11€|61€|1 appartamento|
+| Duo |100€|22€|122€|2 appartamenti|
+| Multi |200€|44€|244€|Fino a7 appartamenti|
+| Strutture |320€|70,40€|390,40€|1 o2 strutture|
 
-Il primo tentativo Node sul destinatario è partito prima che il caricamento rendesse disponibile la directory candidata: arrestato per percorso assente. Ripetizione soltanto dopo pacchetto presente e preflight positivo:197PASS. Il primo test UI si aspettava erroneamente200 per servizio scaduto; corretta la fixture a403, protezioni immutate. Diagnostici conservati, nessuna asserzione rimossa per dichiarare verde.
+Tariffe del catalogo già esistente; quantità superiori e attività miste su preventivo. ID autonomo resta200€+IVA22%, totale244€ annui, senza Schedina. Categorie e capacità del piano sono verificate dal server.
 
-## Checkpoint e blocco effettivo
+Il sito Schedina apre la registrazione Tanggo con il piano selezionato. Conferma email, accesso, riepilogo fiscale/condizioni e pagamento precedono l’attivazione. Stripe live già configurato è attivo; PayPal conserva lo stato precedente e non è abilitato live da questo rilascio. Un pagamento Schedina genera due codici TSN/TID distinti con la stessa annualità; le assegnazioni nel gestionale e il collegamento documentale sono automatici. L’email finale e il registro vendite riportano entrambi i codici. ID incluso non richiede un secondo pagamento.
 
-Nuova operazione specifica, separata dalla prima fase; guardiano attivo e manutenzione coordinata prima del checkpoint. Backup coerente dei dati, codice, file e configurazioni:77tabelle MariaDB ripristinate in istanza indipendente e controllo nativo positivo;11SQLite con integrità e secondo ripristino nativo; file/env corrispondenti. Archivio cifrato497802784byte completato, senza esporre chiavi nel repository.
+Account e recupero password centralizzati per i nuovi clienti; ingresso in Schedina senza copiare la password, poi accesso integrato ID. Conferme, ripetizioni, attivazioni pendenti e revoche riusano l’ordine senza duplicare diritti. Rinnovo manuale negli ultimi30giorni, dall’eventuale scadenza ancora valida, senza addebito ricorrente. Fatturazione fiscale esterna conservata: l’email di attivazione non costituisce una fattura SDI.
 
-La revisione automatica ha rifiutato la copia fuori VPS del backup cifrato insieme alla relativa chiave, destinata alla cartella privata della task sul Mac. Motivazione: il consenso alla pubblicazione non specificava quel payload produttivo sensibile e la destinazione. Richiesta autorizzazione esplicita, senza ripiegare su percorsi indiretti. **Nessun trasferimento eseguito.**
+Le identità manuali preesistenti non sono fuse per email: associazione verificata con l’assistenza prima di pagare. Credenziali, scadenze e funzionamento dei clienti precedenti restano conservati.
 
-Per non lasciare manutenzione durante l’attesa, riavviata la sola baseline già presente e rimosse le barriere proprie. Una sonda immediata dopo start ha ricevuto503 transitorio; la successiva HTTPS ha confermato200. La verifica con User-Agent Python predefinito è rifiutata dal filtro esistente, distinta dal sito disponibile con la sonda qualificata curl; filtro non modificato. Registrazione del rientro e arresto del guardiano subordinati alla verifica della baseline e HTTP200.
+## Lavoro quotidiano e manuali
 
-Il coordinatore per la ripresa è migliorato con attesa HTTP limitata e richiusura della barriera su errore persistente:14scenari sintetici positivi nella VM. Comprende preservazione dei dati e rifiuto del downgrade dopo nuove registrazioni o vendite. Nessuna riduzione dei gate di checkpoint, custodia o accettazione.
+Dashboard: Clienti, Schedine, Web Check-in, Tanggo ID, Tassa, Tavola A, Questura, Calendario e Notifiche. Le voci rispettano struttura, servizio e abilitazioni esistenti. Il calendario mantiene agenda, note, scadenze e compleanni degli ospiti effettivamente presenti.
 
-## Ripresa necessaria
+Manuale Aiuto conservato: recuperate otto guide che una sovrapposizione degli elenchi nascondeva; aggiunti orientamento quotidiano e percorso documenti→controllo dati→bozza→conferma in Schedina. Collegamento al manuale completo ID anche dalla stampa. Il trasferimento di una bozza non invia dati agli enti e non certifica automaticamente documento o presenza.
 
-Dopo il consenso specifico al trasferimento di backup completo cifrato e chiave nella custodia privata sul Mac: nuova operazione e nuovo checkpoint fresco, ripristino e verifica esterna, poi soltanto le quattro tabelle commerciali approvate e configurazioni separate. Preservare APP_KEY, credenziali, provider, posta, SSO e tutti gli account/hotel esistenti. Non riutilizzare l’operazione già recuperata e non ripristinare ciecamente i database.
+## Prove concluse
 
-Poi accettazione privata autenticata e browser online, apertura/guardiano/consuntivo. Il pacchetto operativo è già preparato; la preparazione non equivale a installazione. La qualifica non certifica accettazioni Questura/ISTAT né una nuova cattura reale degli SKU Schedina. Account manuali preesistenti restano soggetti ad associazione verificata prima del pagamento.
+- 103PHP/898asserzioni nella VM ufficiale Rocky/PHP8.3.36/MariaDB11.8.9 effimero; build/GEO e23rifiuti positivi.
+- 199Node completi nella VM Node24.14.0/ARM e199 sul runtime effettivo Node24.22.3/x64, con nobody e namespace senza rete esterna. Selezioni ripetute non sommate.
+- Tre browser gestionali e tre commerciali HTTPS isolati a1440/768/390; circuito HTTP Laravel/MariaDB↔Node/SQLite effettivo con1cattura simulata,2licenze,2assegnazioni,1bozza,0duplicati, ingresso centrale/federato e revoca positivi.
+- Tre browser online alle stesse larghezze:9aree quotidiane, manuale e collegamenti, accesso ID senza seconda password, ritorno, apertura check-in, logout/revoca401,4piani selezionati e manuale ID conservato. Zero errori JavaScript e overflow nel campione; schermate desktop/mobile ispezionate.
+- Disponibilità commerciale HTTPS reale con piani/importi coerenti e credenziale distinta dalla SSO; chiamata effettiva Laravel→ID con configurazione produttiva, sessione inesistente rifiutata401. Nessun account/ordine creato per queste sonde.
+- Verifica finale di password degli account precedenti, utenti ID e collegamenti preesistenti, impronte provider, Git pulito, quattro tabelle e servizi/barriere positiva.
+
+Stripe live verificato tramite sola lettura: charges/payouts attivi e profilo completo. **Nessun nuovo addebito reale Schedina, email/invito o invio agli enti effettuato per il collaudo online.** La cattura completa dei nuovi SKU è simulata nel laboratorio, non attestata come una nuova transazione bancaria live.
+
+## Backup, recupero e diagnostici conservati
+
+Nuovo checkpoint coerente:77tabelle MariaDB ripristinate e controllate in istanza indipendente,11SQLite con integrità e secondo ripristino nativo, file/env corrispondenti. Archivio cifrato497794672byte e relativa chiave trasferiti nella custodia privata sul Mac dopo consenso specifico; SHA-256 e decifratura con lettura completa di6817file positivi. Permessi della cartella0700 e dei file0600, tutto fuori Git.14scenari sintetici di recupero positivi, compreso il divieto di downgrade dopo nuove registrazioni/vendite.
+
+Il primo tentativo si era fermato al rifiuto automatico della copia esterna: consenso alla pubblicazione ritenuto insufficiente per payload sensibile e destinazione. Baseline riaperta senza applicare codice/schema; poi consenso esplicito ricevuto e nuova operazione/checkpoint eseguiti. Una prima sonda subito dopo start aveva ricevuto503 transitorio; successiva200. Migliorato il recupero con attesa limitata e richiusura su errore persistente, verificato senza ridurre i gate.
+
+Durante l’accettazione conclusiva il gateway ID rifiutava403 le chiamate Laravel con Bearer e senza Origin. Manutenzione richiusa, difetto riprodotto nel laboratorio, corretta la sola ammissione dei quattro POST tecnici JSON autenticati. Token errato, origini esterne, Sec-Fetch-Site, form browser e altri percorsi restano rifiutati. PR49 qualificata199Node in entrambi gli ambienti; aggiornato il solo gateway, backend e dati conservati. Veri trasporti HTTPS e browser conclusivi positivi, poi accettazione e arresto guardiano.
+
+Conservati anche diagnostici del caricamento iniziale non ancora pronto e della fixture UI che attendeva200 invece del corretto403 per servizio scaduto. Nessuna asserzione eliminata per ottenere verde. L’avviso ionCube sul codice PHP ricevuto tramite stdin è limitato alla sonda CLI, conclusa positivamente; nessuna configurazione globale modificata.
+
+## Limiti del verdetto
+
+Il rilascio abilita il circuito commerciale e operativo verificato. Non certifica universalmente OCR/lettori, accettazione di Questura/ISTAT, conformità esterna generale o una nuova cattura live dei nuovi SKU. Restano validi i controlli documentali dell’operatore, le credenziali degli enti e la fatturazione esterna. BASELINE IN AUDIT generale invariata.

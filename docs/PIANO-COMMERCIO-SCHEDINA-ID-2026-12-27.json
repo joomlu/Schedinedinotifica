@@ -1,5 +1,5 @@
 {
-  "stato": "GIT_INTEGRATO_ATTIVAZIONE_BLOCCATA_APPROVAZIONE_CUSTODIA_ESTERNA",
+  "stato": "ONLINE_ACCETTATO",
   "origine_richiesta": "Sviluppare tutto il circuito come Tanggo ID",
   "regola": "Schedina include Tanggo ID: due licenze annuali distinte. ID autonomo: soltanto ID.",
   "baseline_online": {
@@ -78,5 +78,14 @@
     "schedina": "42ee7e0149b9273cdad03865120be1132cfd6498",
     "id": "8112a3c05f6a70c79391afeb863b04abc5000b57"
   },
-  "blocco": "Revisione automatica: consenso specifico richiesto per backup completo cifrato e relativa chiave sul Mac. Nessun trasferimento eseguito, baseline riaperta; operazione nuova con checkpoint fresco dopo consenso."
+  "blocco_superato": "Revisione automatica: consenso specifico richiesto per backup completo cifrato e relativa chiave sul Mac. Nessun trasferimento eseguito, baseline riaperta; operazione nuova con checkpoint fresco dopo consenso.",
+  "autorizzazione_custodia": "Consenso esplicito del titolare al backup produttivo completo cifrato e relativa chiave nella cartella privata sul Mac, fuori Git; trasferimento e decifratura verificati.",
+  "rilascio_accettato": {
+    "source": "42ee7e0149b9273cdad03865120be1132cfd6498",
+    "id": "5dd52d3e3beab1d82b42e3964ac97d2a49786de4",
+    "correzione_gateway_pr": 49,
+    "quattro_tabelle_attive": true,
+    "stripe_live": true,
+    "pagamenti_reali_collaudo": 0
+  }
 }
