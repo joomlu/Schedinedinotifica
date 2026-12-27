@@ -1,6 +1,6 @@
 {
-  "stato": "CANDIDATO_NON_DISTRIBUITO",
-  "aggiornato_il": "2026-12-27T01:10:47.730995-03:00",
+  "stato": "PUBBLICATO_ONLINE_ACCETTATO",
+  "aggiornato_il": "2026-12-27T04:46:59.659191+00:00",
   "php": {
     "test": 100,
     "asserzioni": 1184,
@@ -11,7 +11,9 @@
     "suite_prima_delta_gateway": 166,
     "mirati_delta_gateway": 17,
     "esito": "PASS",
-    "linux": "Node24.14.0, namespace senza rete"
+    "linux": "Node24.14.0, namespace senza rete",
+    "suite_finale_linux": 167,
+    "runtime_finale": "Node24.22.3"
   },
   "browser": {
     "schedina_gestionale": 3,
@@ -34,15 +36,39 @@
     "logout": true
   },
   "produttivo": {
-    "schema_applicato": false,
-    "deploy": false,
+    "schema_applicato": true,
+    "deploy": true,
     "pagamenti": 0,
-    "email": 0
+    "email": 0,
+    "accettazione_browser": "PASS",
+    "larghezze": [
+      1440,
+      768,
+      390
+    ],
+    "hotel_demo": 94,
+    "account_password_precedenti": "immutati",
+    "provider_connessioni_precedenti": "immutati",
+    "servizi": "attivi",
+    "barriere": "aperte",
+    "checkout_git": "pulito"
   },
-  "approvazione_schema": "RICHIESTA_IN_ATTESA",
+  "approvazione_schema": "RICEVUTA_APPLICATA",
   "commit_applicativi": {
     "schedina": "c80afa323629fa129368fb70b61392b7661bd86a",
     "tanggo_id": "df30323c3ebeacd1bbb7d02caa22a082b6989755"
   },
-  "push": "RIFIUTATO_DALLA_REVISIONE_AUTOMATICA_AUTORIZZAZIONE_SPECIFICA_RICHIESTA"
+  "push": "COMPLETATO_SU_REPOSITORY_AUTORIZZATI",
+  "main_online": {
+    "schedina": "f63db0e9a84fcc4fa1c16b39ea898c8a10ff8087",
+    "tanggo_id": "993e6b1362915b0f22723974cc0638e0fd24bc0b"
+  },
+  "recupero": {
+    "prove_isolate": 10,
+    "rocky_bubblewrap": 6,
+    "tabelle_mariadb_ripristinate": 75,
+    "sqlite": "snapshot nativi ripristinati",
+    "custodia_esterna_cifrata": "verificata e decifrata",
+    "restore_produttivo": false
+  }
 }

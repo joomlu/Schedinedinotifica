@@ -1,5 +1,5 @@
 {
-  "stato": "APPROVATO_DAL_TITOLARE_PREPARAZIONE_RILASCIO",
+  "stato": "ESEGUITO_ACCETTATO_ONLINE",
   "fase": 1,
   "obiettivo": "Pubblicare Schedina con ingresso integrato Tanggo ID e correzioni di dicembre, conservando commercio ID corrente",
   "basi": {
@@ -36,7 +36,7 @@
   ],
   "condizioni": [
     "Approvazione specifica della migrazione secondo Maestro",
-    "Commit finali e revisione dei delta; conservare i nove HTML online già inclusi",
+    "Commit finali e revisione dei delta; conservare i nove HTML online gi\u00e0 inclusi",
     "Preflight aggiornato di runtime, spazio, baseline e servizi",
     "Checkpoint fresco cifrato e prova di ripristino indipendente; segreti e backup fuori Git",
     "Qualifica del recupero coordinato codice/configurazioni/cache per le due applicazioni",
@@ -44,7 +44,7 @@
     "Applicare soltanto la migrazione dichiarata; preservare APP_KEY e connessioni precedenti",
     "Preservare configurazioni Stripe/PayPal, account, password e documenti",
     "Accettazione privata e poi HTTPS/browser; riapertura solo dopo esiti attesi",
-    "Recupero senza cancellare nuove identità, bozze o dati accettati; nessun migrate:fresh/down o restore cieco"
+    "Recupero senza cancellare nuove identit\u00e0, bozze o dati accettati; nessun migrate:fresh/down o restore cieco"
   ],
   "fase_successiva": {
     "obiettivo": "Registrazione/acquisto Schedina e due licenze annuali collegate",
@@ -76,6 +76,14 @@
       "joomlu/Schedinedinotifica": "pubblico: codice/test/documentazione autorizzati",
       "joomlu/tanggo-access": "privato: codice/test/documentazione autorizzati"
     },
-    "fonte": "Conferma esplicita del titolare nella conversazione del 27 dicembre 2026"
+    "fonte": "Conferma esplicita del titolare nella conversazione del 27 dicembre 2026",
+    "merge": [
+      "Schedinedinotifica#69",
+      "tanggo-access#46"
+    ]
+  },
+  "main_online": {
+    "schedina": "f63db0e9a84fcc4fa1c16b39ea898c8a10ff8087",
+    "tanggo_id": "993e6b1362915b0f22723974cc0638e0fd24bc0b"
   }
 }

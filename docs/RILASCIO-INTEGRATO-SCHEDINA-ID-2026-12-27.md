@@ -1,51 +1,42 @@
 # Rilascio integrato Schedina e Tanggo ID — 27 dicembre 2026
 
-## Mandato e stato
+## Stato e perimetro
 
-Il titolare richiede prima la pubblicazione dell’ultima integrazione completa Schedina/Tanggo ID e delle correzioni di dicembre; successivamente registrazione, recupero password, pagamento e due licenze annuali automatiche per il pacchetto Schedina. Tanggo ID autonomo conserva soltanto la propria licenza. **CANDIDATI RICONCILIATI, PUBBLICAZIONE PENDENTE.** Nessuna modifica produttiva in questa preparazione.
+**PUBBLICATO ONLINE E ACCETTATO.** PR [69 Schedina](https://github.com/joomlu/Schedinedinotifica/pull/69) e [46 Tanggo ID](https://github.com/joomlu/tanggo-access/pull/46) fuse nei rispettivi main dopo l’autorizzazione esplicita del titolare. Schedina online `f63db0e9a84fcc4fa1c16b39ea898c8a10ff8087`; gateway e applicativo ID online `993e6b1362915b0f22723974cc0638e0fd24bc0b`. Servizi attivi, checkout produttivo Schedina pulito, barriere aperte e operazione accettata. **BASELINE IN AUDIT generale invariata.**
 
-## Modifiche preparate
+Pubblicata la prima fase richiesta: integrazione federata e correzioni UI del20–22dicembre, riconciliate con il Tanggo ID corrente. La fase commerciale con doppia licenza automatica resta distinta e da implementare. Regola confermata: **Schedina include ID e genera due licenze annuali distinte; ID autonomo genera soltanto ID.** Nessun pagamento di collaudo né doppia licenza commerciale generati da questo rilascio.
 
-Copie separate nella cartella della task: `source` su base Schedina `8fb01d85`, `tanggo-id` su base ID `c85b9601`, entrambe ramo `codex/schedina-id-rilascio-commercio`. Conservate integralmente le worktree originali del20–22dicembre e la copia operativa ID. Recuperati ingresso senza seconda password, autorizzazioni per hotel, revoche e comandi SuperAdmin, ritorno al gestionale/bozza, dialoghi, icone, intestazione compatta e apertura uniforme con clessidra.
+## Funzioni rilasciate
 
-Riconciliati i conflitti con gli sviluppi successivi Tanggo ID: email personale, recupero password, Ricordami, registrazione, pagamenti e registro vendite. Conservati il Cestino corrente e le quantità facoltative del soggiorno. Nel nuovo gateway ID abilitate le sole due rotte di ingresso federato; redirect della ricezione con azione check-in conservato e navigazione che mantiene `/ricezione`. Aggiornato il nome visibile a Tanggo ID. Sito Schedina: ID incluso nel piano con licenza distinta; nessuna variazione ai prezzi esistenti né promessa di doppia attivazione automatica già pubblicata.
+Ingresso da Schedina senza seconda password, autorizzazione per hotel, comandi globali/per struttura del SuperAdmin e registro delle variazioni; revoche, ritorno al gestionale/bozza e logout condiviso. Intestazione compatta, dialoghi/icone/menu e apertura uniforme con clessidra. Conservati Cestino, quantità facoltative del soggiorno, account/email, recupero password, Ricordami, registrazione e commercio ID già esistenti. Gateway del nuovo dominio: sole rotte federate previste, destinazione `/ricezione`, azione check-in preservata. Nome attuale Tanggo ID; prezzi del sito Schedina invariati e inclusione ID esplicitata.
 
-Le nove righe aggiunte agli HTML già online sono state acquisite in una patch privata e risultano tutte presenti nel candidato. Nessun reset del checkout produttivo.
+Tre sole tabelle additive approvate e applicate: `access_abilitazioni`, `access_abilitazioni_eventi`, `identita_schedina`. Attivazione generale e per strutture9/10/11/12/94/95/96, otto abilitazioni attive. Nessuna nuova scadenza commerciale assegnata agli hotel esistenti.
 
-## Prove e limiti
+## Qualifica
 
-- Node locale e Node24/Linux:166test positivi del candidato riconciliato. Nuova regressione gateway/sessioni:12test locali e17test mirati Linux positivi. Prove con provider simulati e dati sintetici, senza addebiti o email reali.
-- VM ufficiale con namespace senza rete, MariaDB effimero, build/GEO e23rifiuti di override:100test PHP/1.184asserzioni positivi;3browser del gestionale a1440/768/390positivi.
-- Browser Tanggo ID diretto:3larghezze positive, apertura uniforme, ingresso unico, ritorno, revoca, errore di avvio gestito, zero errori JavaScript/overflow. Schermate sintetiche raccolte e desktop ispezionato.
-- Circuito congiunto del ricevente con la versione ID riconciliata:2hotel,2check-in completi,2bozze,0duplicati, revoca locale/logout condiviso positivi. Il primo R3 usava ancora la copia ID storica indicata dalla fixture: non attribuito al nuovo ID; fixture corretta e circuito R5 sul candidato corrente positivo.
-- Verifica congiunta R5:6browser Schedina/sito pubblico positivi, a1440/768/390. Gateway ID finale R7:3browser positivi con ingresso, check-in, ritorno, logout/revoca, errore di apertura simulato e zero errori JavaScript/overflow. Le tre prove sul dominio compatibile restano distinte da quelle sul gateway ID; le ripetizioni non vengono sommate come casi nuovi.
+- VM ufficiale/namespace senza rete, MariaDB effimero:100PHP/1.184asserzioni, build/GEO e23rifiuti di override positivi.
+- Node:166prove del candidato prima dell’ultimo delta,17mirate gateway/sessioni; **167prove complete positive** del pacchetto finale su Node24.22.3/Linux, eseguite come utente non privilegiato con ambiente isolato. Nessun provider reale invocato dai test.
+- Browser sintetici: tre larghezze1440/768/390 per gestionale, sito, ID diretto e gateway; zero overflow/errori JavaScript nel campione. Circuito congiunto corrente:2hotel,2check-in,2bozze,0duplicati, revoca/logout positivi. Le ripetizioni non sono sommate come casi nuovi.
+- Sei accettazioni Rocky/Bubblewrap positive nel clone riservato di collaudo, separato dall’applicazione operativa. Nessuna suite Laravel sul database produttivo.
+- Dieci prove di recupero del coordinatore nella VM ufficiale positive: interruzioni, barriera estranea, HEAD inatteso, cifratura/decifratura, conservazione dati e ripristino nativo MariaDB/file.
+- Accettazione online con account demo preesistente: login, selezione hotel94, modulo, tre ingressi unici e ritorni a1440/768/390, apertura check-in e uscita. Revoca ID401, modulo Schedina non autenticato rinviato al login; zero overflow/errori JavaScript. Nessun documento salvato, invito creato, email richiesta, pagamento o invio agli enti.
 
-Fallimenti conservati in `output/rilascio-schedina-id`: socket Node rifiutato dal sandbox, schema sintetico mancante nella nuova copia VM, browser cache non indicata, aspettativa CRM sul vecchio nome, mancanza del pulsante Cestino nella riconciliazione e immagine lazy non portata in vista dalla prova mobile. Corrette rispettivamente condizioni d’esecuzione, copia dello schema di collaudo, percorso Chromium già installato, aspettative del nome, HTML/UI e adattatore browser. La prima prova gateway browser ha completato le tre larghezze ma puntava alla home commerciale per simulare un errore della ricezione: corretto il solo percorso della prova, R7positivo. Nessun controllo di autorizzazione o asserzione di business rimosso.
+## Operazione e preservazione
 
-Il laboratorio inizialmente restituiva errore I/O: arresto ordinato, scollegamento non forzato dell’immagine rimasta senza filesystem montato e riavvio con avviatore ufficiale, identità del volume verificata. Nessuna riparazione disco, eliminazione dati o modifica ai servizi produttivi.
+Preflight aggiornato, pacchetto immutabile ID e main esatti; nove modifiche HTML preesistenti archiviate privatamente e tutte già incluse nel nuovo codice, senza reset del checkout. Checkpoint fresco dei file, configurazioni, Git, MariaDB e directory SQLite, cifrato e custodito anche fuori server. Ripristino indipendente MariaDB:75tabelle, conteggi corrispondenti e controllo nativo positivo; snapshot SQLite con ripristini indipendenti. Copia esterna: impronta, decifratura e lettura integrale dell’archivio positive. Backup, chiavi, credenziali e schermate operative restano fuori Git.
 
-## Schema produttivo da approvare
+Barriera per i due prodotti, servizi fermati durante lo snapshot e guardiano indipendente. Il primo tentativo si è fermato **prima di qualsiasi mutazione** per la proprietà Git del percorso `.git`; baseline riaperta e verificata. Correzione limitata alla singola invocazione e ai due percorsi esatti, copia provata a servizi attivi; nessuna eccezione Git globale. Secondo tentativo distinto, nuovo checkpoint e recupero nuovamente qualificato. Finestra estesa una sola volta da10a20minuti per il trasferimento cifrato lento; guardiano sempre mantenuto, rilascio concluso entro il limite. Nessun restore produttivo o drop automatico.
 
-Unica migrazione Laravel: `database/migrations/2026_12_20_120000_create_access_abilitazioni_table.php`, crea `access_abilitazioni` e `access_abilitazioni_eventi`. Tanggo ID aggiunge `identita_schedina` nella directory SQLite. Nessuna rimozione o modifica di colonne gestionali esistenti. Configurazioni riservate fra i due servizi; preservare APP_KEY, account, password, configurazione pagamenti e connessioni documentali precedenti.
+Applicata soltanto la migrazione approvata; aggiunta configurazione federata riservata, preservati APP_KEY e valori precedenti. Dopo l’installazione: password Schedina, account ID nativi, connessioni documentali precedenti e impronte delle configurazioni dei provider invariati. Dopo il browser: stessi invarianti positivi, una nuova identità federata attesa per il demo, nessuna cancellazione dei dati accettati. Siti riaperti solo dopo accettazione privata; accettazione finale registrata dopo browser, poi fermato il timer del guardiano.
 
-Ricognizione corrente in transazione READ ONLY: strutture9/10/11/12/94/95/96 attive e scadenze esistenti conservate; nuove tabelle Laravel assenti. Attivazione generale e per i sette hotel secondo richiesta già registrata. Il Maestro prescrive «migrazioni solo esplicitamente approvate»: prima dell’applicazione produttiva è necessaria l’approvazione specifica di questo schema. Il mandato di pubblicazione e sviluppo è ricevuto; non viene richiesto nuovamente.
+## Diagnostici conservati
 
-[Piano concreto](PIANO-RILASCIO-SCHEDINA-ID-2026-12-27.json): prima della finestra servono commit finali, preflight e checkpoint fresco cifrato con recupero indipendente qualificato, guardiano e accettazione coordinata dei due prodotti. Nessun riuso di vecchi piani o restore cieco dopo nuove scritture.
+Evidenze private in `output/rilascio-schedina-id`, comprese tutte le prove non positive: condizioni iniziali del sandbox/VM/schema/cache browser, aspettative sul vecchio nome, Cestino mancante poi reintegrato, immagine lazy portata in vista, sonda errore gateway corretta. Il laboratorio è stato riavviato con la procedura ufficiale dopo errore I/O, senza force, riparazioni o eliminazioni.
 
-## Circuito commerciale successivo
+Accettazione online iniziale: la sonda attendeva una conferma login della fixture non presente online; il login era già riuscito. Successiva sonda attendeva il titolo mentre la conferma effettiva di selezione hotel rendeva inerte la pagina. Corrette esclusivamente le interazioni della sonda; controllo finale completo positivo, nessuna asserzione sui diritti o sul funzionamento eliminata.
 
-Da implementare dopo la pubblicazione della prima fase, come richiesto: SKU/piani Schedina dal catalogo esistente, registrazione e associazione del cliente, conferma pagamento, provisioning dei diritti dei due prodotti e due licenze annuali coerenti, notifiche, recupero e revoca/rinnovo con tentativi ripetuti senza duplicati. Il circuito ID corrente viene riutilizzato; prezzo e licenza ID autonoma non determinano automaticamente tariffa o diritti Schedina.
+## Autorizzazioni e prosecuzione
 
-## Consuntivo provvisorio
+Ricevuti separatamente: pubblicazione richiesta, approvazione delle tre tabelle e dei sette hotel, push di codice/test/documentazione al repository pubblico Schedina e privato ID, quindi consenso esplicito ai merge69/46 e rilascio. I precedenti rifiuti della revisione automatica sono stati rispettati e superati soltanto dopo tali consensi.
 
-Codice/test/documentazione/configurazione di esempio modificati: SÌ, soltanto nei candidati. Schema e dati sintetici dei test: SÌ. Commit applicativi locali: SÌ (`c80afa3` Schedina, `df30323` Tanggo ID); successivo consuntivo soltanto documentale. Configurazioni/schema/dati produttivi, push/deploy e invii email/enti/pagamenti: NO. SSH e HTTP osservazionali già autorizzati eseguiti. Stato generale BASELINE IN AUDIT invariato.
-
-## Impedimenti autorizzativi alla consegna
-
-Il push sui rami dedicati di `joomlu/Schedinedinotifica` (pubblico) e `joomlu/tanggo-access` (privato) è stato rifiutato dalla revisione automatica: l’esportazione di codice/test/documentazione richiede autorizzazione esplicita a quei destinatari, in particolare per la visibilità pubblica. Comando non eseguito; nessun tentativo alternativo o aggiramento. Autorizzazione specifica richiesta al titolare, distinta dall’approvazione delle tre tabelle produttive già richiesta secondo Maestro. Entrambe ancora in attesa al momento della consegna. Rischio dichiarato: visibilità pubblica dei nuovi sorgenti e documenti nel repository Schedina; database, segreti e documenti reali esclusi.
-
-Ultimo R6 sito pubblico:3browser positivi e circuito congiunto corrente positivo. Ultimo R7 gateway ID:3browser positivi. Tutti i runtime di prova conclusi e risorse effimere rimosse dai runner; VM ufficiale conservata attiva. La fase commerciale successiva non è stata anticipata alla pubblicazione, rispettando l’ordine richiesto dal titolare.
-
-## Autorizzazione ricevuta e ripresa
-
-Il titolare ha approvato esplicitamente le tre tabelle, l’attivazione delle sette strutture e il push di codice/test/documentazione nei due repository nominati, riconoscendo la visibilità pubblica di Schedina. Pubblicati i rami dedicati soltanto dopo tale consenso. Gli impedimenti autorizzativi precedenti sono superati; restano tutti i gate tecnici di checkpoint/recupero/accettazione prima della pubblicazione online. Nessuna nuova autorizzazione richiesta per gli stessi interventi.
+Fase successiva: riuso del circuito ID per catalogo Schedina, registrazione/conferma email, associazione cliente, password/recupero, pagamento verificato, due licenze annuali e attivazione coerente dei due prodotti, notifiche, revoca/rinnovo e ripetizioni senza duplicati. I prezzi del catalogo Schedina restano quelli pubblicati; nessuna equivalenza automatica con il prezzo ID autonomo. Questa fase non è attestata come operativa dal presente rilascio.
