@@ -38,4 +38,10 @@ Da implementare dopo la pubblicazione della prima fase, come richiesto: SKU/pian
 
 ## Consuntivo provvisorio
 
-Codice/test/documentazione/configurazione di esempio modificati: SÌ, soltanto nei candidati. Schema e dati sintetici dei test: SÌ. Configurazioni/schema/dati produttivi, commit/push/deploy e invii email/enti/pagamenti: NO. SSH e HTTP osservazionali già autorizzati eseguiti. Stato generale BASELINE IN AUDIT invariato.
+Codice/test/documentazione/configurazione di esempio modificati: SÌ, soltanto nei candidati. Schema e dati sintetici dei test: SÌ. Commit applicativi locali: SÌ (`c80afa3` Schedina, `df30323` Tanggo ID); successivo consuntivo soltanto documentale. Configurazioni/schema/dati produttivi, push/deploy e invii email/enti/pagamenti: NO. SSH e HTTP osservazionali già autorizzati eseguiti. Stato generale BASELINE IN AUDIT invariato.
+
+## Impedimenti autorizzativi alla consegna
+
+Il push sui rami dedicati di `joomlu/Schedinedinotifica` (pubblico) e `joomlu/tanggo-access` (privato) è stato rifiutato dalla revisione automatica: l’esportazione di codice/test/documentazione richiede autorizzazione esplicita a quei destinatari, in particolare per la visibilità pubblica. Comando non eseguito; nessun tentativo alternativo o aggiramento. Autorizzazione specifica richiesta al titolare, distinta dall’approvazione delle tre tabelle produttive già richiesta secondo Maestro. Entrambe ancora in attesa al momento della consegna. Rischio dichiarato: visibilità pubblica dei nuovi sorgenti e documenti nel repository Schedina; database, segreti e documenti reali esclusi.
+
+Ultimo R6 sito pubblico:3browser positivi e circuito congiunto corrente positivo. Ultimo R7 gateway ID:3browser positivi. Tutti i runtime di prova conclusi e risorse effimere rimosse dai runner; VM ufficiale conservata attiva. La fase commerciale successiva non è stata anticipata alla pubblicazione, rispettando l’ordine richiesto dal titolare.
