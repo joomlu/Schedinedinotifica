@@ -1,0 +1,74 @@
+{
+  "stato": "CANDIDATO_QUALIFICATO_APPROVAZIONE_SCHEMA_E_MERGE_PENDENTE",
+  "origine_richiesta": "Sviluppare tutto il circuito come Tanggo ID",
+  "regola": "Schedina include Tanggo ID: due licenze annuali distinte. ID autonomo: soltanto ID.",
+  "baseline_online": {
+    "schedina": "f63db0e9a84fcc4fa1c16b39ea898c8a10ff8087",
+    "tanggo_id": "993e6b1362915b0f22723974cc0638e0fd24bc0b"
+  },
+  "nuove_tabelle": {
+    "laravel": [
+      "tanggo_clienti",
+      "tanggo_licenze"
+    ],
+    "sqlite_id": [
+      "licenze_schedina",
+      "accessi_commerciali_schedina"
+    ]
+  },
+  "migrazione_laravel": "database/migrations/2026_12_27_060000_create_tanggo_commercio_tables.php",
+  "ddl_id": "selfie/pacchetto-schedina.mjs; eseguito solo con attivazione commerciale esplicita",
+  "piani": {
+    "TSN-SOLO-ANNUALE": {
+      "imponibile_centesimi": 5000,
+      "max_unita": 1
+    },
+    "TSN-DUO-ANNUALE": {
+      "imponibile_centesimi": 10000,
+      "max_unita": 2
+    },
+    "TSN-MULTI-ANNUALE": {
+      "imponibile_centesimi": 20000,
+      "max_unita": 7
+    },
+    "TSN-STRUTTURE-ANNUALE": {
+      "imponibile_centesimi": 32000,
+      "max_unita": 2
+    }
+  },
+  "id_autonomo": "TID-HOTEL-ANNUALE invariato",
+  "iva_bps": 2200,
+  "amministratore_commerciale_id": 2,
+  "origine_ref_admin": "Unico super_admin attivo nella ricognizione READ ONLY; nessuna modifica eseguita",
+  "configurazioni_schedina": [
+    "TANGGO_COMMERCE_ENABLED",
+    "TANGGO_COMMERCE_ORIGIN",
+    "TANGGO_COMMERCE_TOKEN",
+    "TANGGO_COMMERCE_ADMIN_ID"
+  ],
+  "configurazioni_id": [
+    "TANGGO_SCHEDINA_COMMERCE_ENABLED",
+    "TANGGO_SCHEDINA_COMMERCE_ORIGIN",
+    "TANGGO_SCHEDINA_COMMERCE_TOKEN"
+  ],
+  "segreti": "Nuova credenziale privata distinta dalla SSO; nessun valore reale nel piano o nel repository",
+  "gate_rilascio": [
+    "Approvazione esplicita delle quattro nuove tabelle e dei nuovi merge",
+    "Rilettura dei main e dei checkout online; commit finali approvati",
+    "Nuovo checkpoint fresco cifrato, ripristino indipendente e custodia fuori server",
+    "Operazione coordinata con barriera e guardiano qualificati per questo schema",
+    "Configurare referente, credenziale separata e origini; preservare APP_KEY e configurazioni Stripe/PayPal/posta/SSO esistenti",
+    "Applicare solo lo schema approvato, poi attivare i due lati",
+    "Accettazione privata e HTTPS/browser prima di registrare il rilascio",
+    "Dopo ordini o scritture valide: nessun restore o downgrade cieco; preservare codici, ordini, account e bozze"
+  ],
+  "compatibilita": [
+    "Sette hotel e credenziali preesistenti conservati",
+    "Nessuna attribuzione automatica di un account precedente per sola email",
+    "ID incluso non diventa ID autonomo se il collegamento commerciale viene disabilitato"
+  ],
+  "commit_applicativi": {
+    "source": "ccfbac683ec10a6d514c8287493288f5d6b9b80d",
+    "tanggo-id": "22500bc5d658e1575ad2cb559025b8fc1659d0da"
+  }
+}
