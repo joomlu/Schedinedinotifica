@@ -153,6 +153,10 @@ Route::middleware(['auth'])->group(function () {
 
     Route::get('/strutture/nuova', [\App\Http\Controllers\RegistrazioneStrutturaController::class, 'create'])->name('struttura.create');
     Route::post('/strutture', [\App\Http\Controllers\RegistrazioneStrutturaController::class, 'store'])->name('struttura.store');
+    Route::get('/tanggo-access', [\App\Http\Controllers\AccessPortaleController::class, 'index'])->name('access.index');
+    Route::get('/tanggo-access/avvia', [\App\Http\Controllers\AccessPortaleController::class, 'avvia'])->name('access.avvia');
+    Route::get('/tanggo-access/autorizza', [\App\Http\Controllers\AccessPortaleController::class, 'autorizza'])->middleware('throttle:20,1')->name('access.autorizza');
+    Route::get('/tanggo-access/ritorno', [\App\Http\Controllers\AccessPortaleController::class, 'ritorno'])->name('access.ritorno');
     Route::get('/struttura', [StrutturaController::class, 'edit'])->middleware(\App\Http\Middleware\RequireAuthorizedStruttura::class)->name('struttura.edit');
     Route::put('/struttura', [StrutturaController::class, 'update'])->middleware(\App\Http\Middleware\RequireAuthorizedStruttura::class)->name('struttura.update');
     Route::get('/struttura/zone-suggestions', [StrutturaController::class, 'zoneSuggestions'])->middleware(\App\Http\Middleware\RequireAuthorizedStruttura::class)->name('struttura.zone_suggestions');
@@ -173,6 +177,8 @@ Route::middleware(['auth'])->group(function () {
 
     // SuperAdmin area
     Route::prefix('superadmin')->middleware(['ruolo:super_admin'])->group(function () {
+        Route::get('/tanggo-access', [\App\Http\Controllers\Superadmin\AccessModuloController::class, 'index'])->name('superadmin.access.index');
+        Route::put('/tanggo-access', [\App\Http\Controllers\Superadmin\AccessModuloController::class, 'update'])->name('superadmin.access.update');
         Route::get('/tassa/configurazione', [\App\Http\Controllers\Superadmin\ConfigurazioneTassaController::class, 'index'])->name('superadmin.tassa.configurazione');
         Route::post('/tassa/configurazione/conferma', [\App\Http\Controllers\Superadmin\ConfigurazioneTassaController::class, 'conferma'])->name('superadmin.tassa.conferma');
         Route::post('/tassa/configurazione/verifica', [\App\Http\Controllers\Superadmin\ConfigurazioneTassaController::class, 'verifica'])->middleware('throttle:10,1')->name('superadmin.tassa.verifica');

@@ -1,0 +1,15 @@
+{
+  "prima_ms": [
+    1881,
+    2041,
+    2061
+  ],
+  "dopo_ms": [
+    1595,
+    1569,
+    1484
+  ],
+  "mediana_prima_ms": 2041,
+  "mediana_dopo_ms": 1569,
+  "riduzione_percentuale": 23.1
+}

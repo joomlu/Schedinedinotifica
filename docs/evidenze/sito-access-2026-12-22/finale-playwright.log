@@ -1,0 +1,8 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 tests/Feature/public-access-content.playwright.spec.js:3:2 › Tanggo Access nel sito, contenuti e contatti a 1440 (5.9s)
+  ✓  2 tests/Feature/public-access-content.playwright.spec.js:3:2 › Tanggo Access nel sito, contenuti e contatti a 768 (5.2s)
+  ✓  3 tests/Feature/public-access-content.playwright.spec.js:3:2 › Tanggo Access nel sito, contenuti e contatti a 390 (4.7s)
+
+  3 passed (17.5s)

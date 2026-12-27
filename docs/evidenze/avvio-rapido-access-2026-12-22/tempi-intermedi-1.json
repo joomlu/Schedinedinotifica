@@ -1,0 +1,269 @@
+[
+  {
+    "prova": 1,
+    "totale_ms": 1790,
+    "interfaccia_ms": 1746,
+    "contesto": [
+      {
+        "ms": 107,
+        "inizio": 1085
+      },
+      {
+        "ms": 133,
+        "inizio": 1193
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1433,
+        "fine": 1676,
+        "ms": 243
+      },
+      {
+        "url": "/geo/nazioni.mjs",
+        "inizio": 1393,
+        "fine": 1401,
+        "ms": 8
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 1336,
+        "fine": 1393,
+        "ms": 57
+      },
+      {
+        "url": "/geo/transport.mjs",
+        "inizio": 1338,
+        "fine": 1392,
+        "ms": 55
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 1331,
+        "fine": 1380,
+        "ms": 49
+      },
+      {
+        "url": "/ui/dialoghi.mjs",
+        "inizio": 1326,
+        "fine": 1372,
+        "ms": 45
+      },
+      {
+        "url": "/contatti-ospite.mjs",
+        "inizio": 1345,
+        "fine": 1347,
+        "ms": 2
+      },
+      {
+        "url": "/geo/once.mjs",
+        "inizio": 1338,
+        "fine": 1345,
+        "ms": 8
+      },
+      {
+        "url": "/portale-ricezione.mjs",
+        "inizio": 1335,
+        "fine": 1345,
+        "ms": 10
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 1332,
+        "fine": 1342,
+        "ms": 10
+      },
+      {
+        "url": "/document-ocr.mjs",
+        "inizio": 1332,
+        "fine": 1340,
+        "ms": 8
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1331,
+        "fine": 1340,
+        "ms": 9
+      }
+    ]
+  },
+  {
+    "prova": 2,
+    "totale_ms": 1882,
+    "interfaccia_ms": 1872,
+    "contesto": [
+      {
+        "ms": 105,
+        "inizio": 1344
+      },
+      {
+        "ms": 106,
+        "inizio": 1449
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1653,
+        "fine": 1757,
+        "ms": 105
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 1566,
+        "fine": 1626,
+        "ms": 59
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 1559,
+        "fine": 1615,
+        "ms": 56
+      },
+      {
+        "url": "/ui/dialoghi.mjs",
+        "inizio": 1555,
+        "fine": 1606,
+        "ms": 51
+      },
+      {
+        "url": "/geo/nazioni.mjs",
+        "inizio": 1578,
+        "fine": 1579,
+        "ms": 2
+      },
+      {
+        "url": "/geo/once.mjs",
+        "inizio": 1569,
+        "fine": 1578,
+        "ms": 9
+      },
+      {
+        "url": "/geo/transport.mjs",
+        "inizio": 1569,
+        "fine": 1577,
+        "ms": 8
+      },
+      {
+        "url": "/contatti-ospite.mjs",
+        "inizio": 1574,
+        "fine": 1577,
+        "ms": 3
+      },
+      {
+        "url": "/portale-ricezione.mjs",
+        "inizio": 1566,
+        "fine": 1573,
+        "ms": 7
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1560,
+        "fine": 1573,
+        "ms": 13
+      },
+      {
+        "url": "/document-ocr.mjs",
+        "inizio": 1559,
+        "fine": 1572,
+        "ms": 13
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 1560,
+        "fine": 1572,
+        "ms": 12
+      }
+    ]
+  },
+  {
+    "prova": 3,
+    "totale_ms": 1870,
+    "interfaccia_ms": 1850,
+    "contesto": [
+      {
+        "ms": 102,
+        "inizio": 1307
+      },
+      {
+        "ms": 108,
+        "inizio": 1409
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1616,
+        "fine": 1729,
+        "ms": 112
+      },
+      {
+        "url": "/contatti-ospite.mjs",
+        "inizio": 1536,
+        "fine": 1587,
+        "ms": 51
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 1532,
+        "fine": 1587,
+        "ms": 55
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1518,
+        "fine": 1568,
+        "ms": 49
+      },
+      {
+        "url": "/geo/nazioni.mjs",
+        "inizio": 1536,
+        "fine": 1538,
+        "ms": 2
+      },
+      {
+        "url": "/portale-ricezione.mjs",
+        "inizio": 1526,
+        "fine": 1536,
+        "ms": 10
+      },
+      {
+        "url": "/geo/once.mjs",
+        "inizio": 1531,
+        "fine": 1536,
+        "ms": 5
+      },
+      {
+        "url": "/geo/transport.mjs",
+        "inizio": 1531,
+        "fine": 1535,
+        "ms": 5
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 1525,
+        "fine": 1535,
+        "ms": 11
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 1523,
+        "fine": 1535,
+        "ms": 12
+      },
+      {
+        "url": "/document-ocr.mjs",
+        "inizio": 1523,
+        "fine": 1532,
+        "ms": 9
+      },
+      {
+        "url": "/ui/calendario.mjs",
+        "inizio": 1523,
+        "fine": 1532,
+        "ms": 9
+      }
+    ]
+  }
+]

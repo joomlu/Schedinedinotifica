@@ -1,0 +1,5 @@
+93db5b5538b23a67f3cbe72155127973d5e8630a24d071b29d27d1c908bb90ca  tanggo-access/dist/index.html
+e83641deeb526a150d1953fbd0422184eac179e44ec50a67be3b54042fae5d49  tanggo-access/dist/contesto-ricezione.mjs
+7a60949fd6beadf6b37bcb59eda89468e229bfee3c660c431698fbfccd405782  tanggo-access/dist/ui/vendor/reception-vendor.js
+d0f20a47e1b5a57203aade15116f167782fa0e62acd9d6f7017ea496ebe43b81  tanggo-access/scripts/build-reception-vendor.mjs
+d04c649084e9ae22bdd921dac09e2572a0eb95d49b9bfb042523969f17c40023  tanggo-access/tests/ui-schedina-integrazione.mjs

@@ -1,0 +1,281 @@
+[
+  {
+    "prova": 1,
+    "totale_ms": 1881,
+    "interfaccia_ms": 1829,
+    "contesto": [
+      {
+        "ms": 191,
+        "inizio": 959
+      },
+      {
+        "ms": 124,
+        "inizio": 1151
+      },
+      {
+        "ms": 102,
+        "inizio": 1275
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/soggiorni-ricezione.mjs",
+        "inizio": 1827,
+        "fine": 1829,
+        "ms": 2
+      },
+      {
+        "url": "/eccezioni-operatore.mjs",
+        "inizio": 1822,
+        "fine": 1826,
+        "ms": 4
+      },
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1599,
+        "fine": 1708,
+        "ms": 109
+      },
+      {
+        "url": "/geo/nazioni.mjs",
+        "inizio": 1533,
+        "fine": 1581,
+        "ms": 48
+      },
+      {
+        "url": "/geo/transport.mjs",
+        "inizio": 1484,
+        "fine": 1533,
+        "ms": 50
+      },
+      {
+        "url": "/geo/once.mjs",
+        "inizio": 1484,
+        "fine": 1533,
+        "ms": 50
+      },
+      {
+        "url": "/contatti-ospite.mjs",
+        "inizio": 1487,
+        "fine": 1489,
+        "ms": 1
+      },
+      {
+        "url": "/portale-ricezione.mjs",
+        "inizio": 1483,
+        "fine": 1487,
+        "ms": 4
+      },
+      {
+        "url": "/schedina-ricezione.mjs",
+        "inizio": 1482,
+        "fine": 1486,
+        "ms": 4
+      },
+      {
+        "url": "/geo/geo-italia.mjs",
+        "inizio": 1476,
+        "fine": 1483,
+        "ms": 7
+      },
+      {
+        "url": "/visual-review.mjs",
+        "inizio": 1476,
+        "fine": 1483,
+        "ms": 7
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 1480,
+        "fine": 1483,
+        "ms": 3
+      }
+    ]
+  },
+  {
+    "prova": 2,
+    "totale_ms": 2041,
+    "interfaccia_ms": 2027,
+    "contesto": [
+      {
+        "ms": 154,
+        "inizio": 1292
+      },
+      {
+        "ms": 112,
+        "inizio": 1446
+      },
+      {
+        "ms": 101,
+        "inizio": 1559
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/soggiorni-ricezione.mjs",
+        "inizio": 2023,
+        "fine": 2026,
+        "ms": 3
+      },
+      {
+        "url": "/eccezioni-operatore.mjs",
+        "inizio": 2020,
+        "fine": 2023,
+        "ms": 3
+      },
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1802,
+        "fine": 1907,
+        "ms": 105
+      },
+      {
+        "url": "/geo/nazioni.mjs",
+        "inizio": 1788,
+        "fine": 1789,
+        "ms": 2
+      },
+      {
+        "url": "/geo/once.mjs",
+        "inizio": 1785,
+        "fine": 1787,
+        "ms": 2
+      },
+      {
+        "url": "/geo/transport.mjs",
+        "inizio": 1785,
+        "fine": 1787,
+        "ms": 2
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 1738,
+        "fine": 1785,
+        "ms": 47
+      },
+      {
+        "url": "/geo/geo-italia.mjs",
+        "inizio": 1734,
+        "fine": 1785,
+        "ms": 50
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1734,
+        "fine": 1785,
+        "ms": 50
+      },
+      {
+        "url": "/contatti-ospite.mjs",
+        "inizio": 1743,
+        "fine": 1745,
+        "ms": 1
+      },
+      {
+        "url": "/portale-ricezione.mjs",
+        "inizio": 1741,
+        "fine": 1743,
+        "ms": 2
+      },
+      {
+        "url": "/schedina-ricezione.mjs",
+        "inizio": 1740,
+        "fine": 1743,
+        "ms": 2
+      }
+    ]
+  },
+  {
+    "prova": 3,
+    "totale_ms": 2061,
+    "interfaccia_ms": 2042,
+    "contesto": [
+      {
+        "ms": 187,
+        "inizio": 1212
+      },
+      {
+        "ms": 110,
+        "inizio": 1400
+      },
+      {
+        "ms": 101,
+        "inizio": 1510
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/soggiorni-ricezione.mjs",
+        "inizio": 2040,
+        "fine": 2042,
+        "ms": 2
+      },
+      {
+        "url": "/eccezioni-operatore.mjs",
+        "inizio": 2034,
+        "fine": 2039,
+        "ms": 5
+      },
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1808,
+        "fine": 1921,
+        "ms": 113
+      },
+      {
+        "url": "/geo/once.mjs",
+        "inizio": 1744,
+        "fine": 1794,
+        "ms": 50
+      },
+      {
+        "url": "/geo/nazioni.mjs",
+        "inizio": 1747,
+        "fine": 1748,
+        "ms": 1
+      },
+      {
+        "url": "/geo/transport.mjs",
+        "inizio": 1744,
+        "fine": 1746,
+        "ms": 2
+      },
+      {
+        "url": "/geo/geo-italia.mjs",
+        "inizio": 1692,
+        "fine": 1744,
+        "ms": 52
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 1696,
+        "fine": 1744,
+        "ms": 48
+      },
+      {
+        "url": "/contatti-ospite.mjs",
+        "inizio": 1702,
+        "fine": 1703,
+        "ms": 1
+      },
+      {
+        "url": "/portale-ricezione.mjs",
+        "inizio": 1699,
+        "fine": 1701,
+        "ms": 2
+      },
+      {
+        "url": "/schedina-ricezione.mjs",
+        "inizio": 1699,
+        "fine": 1701,
+        "ms": 2
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1692,
+        "fine": 1699,
+        "ms": 7
+      }
+    ]
+  }
+]

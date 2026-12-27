@@ -1,0 +1,48 @@
+{
+  "stato": "CANDIDATO_NON_DISTRIBUITO",
+  "aggiornato_il": "2026-12-27T01:10:47.730995-03:00",
+  "php": {
+    "test": 100,
+    "asserzioni": 1184,
+    "esito": "PASS",
+    "runtime": "VM ufficiale, PHP8.3.36, MariaDB11.8.9 effimero"
+  },
+  "node": {
+    "suite_prima_delta_gateway": 166,
+    "mirati_delta_gateway": 17,
+    "esito": "PASS",
+    "linux": "Node24.14.0, namespace senza rete"
+  },
+  "browser": {
+    "schedina_gestionale": 3,
+    "schedina_sito": 3,
+    "id_compatibile": 3,
+    "id_gateway": 3,
+    "larghezze": [
+      1440,
+      768,
+      390
+    ],
+    "esito": "PASS"
+  },
+  "congiunto": {
+    "hotel": 2,
+    "checkin": 2,
+    "bozze": 2,
+    "duplicati": 0,
+    "revoca": true,
+    "logout": true
+  },
+  "produttivo": {
+    "schema_applicato": false,
+    "deploy": false,
+    "pagamenti": 0,
+    "email": 0
+  },
+  "approvazione_schema": "RICHIESTA_IN_ATTESA",
+  "commit_applicativi": {
+    "schedina": "c80afa323629fa129368fb70b61392b7661bd86a",
+    "tanggo_id": "df30323c3ebeacd1bbb7d02caa22a082b6989755"
+  },
+  "push": "RIFIUTATO_DALLA_REVISIONE_AUTOMATICA_AUTORIZZAZIONE_SPECIFICA_RICHIESTA"
+}

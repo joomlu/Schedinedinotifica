@@ -44,6 +44,7 @@
                                 <li class="nav-item"><a href="{{ route('superadmin.tassa.configurazione') }}" class="nav-link {{ $isRoute('superadmin.tassa.*') ? 'active' : '' }}">Configurazione Tassa di soggiorno</a></li>
                                 <li class="nav-item"><a href="{{ route('superadmin.amministratori.index') }}" class="nav-link {{ $isRoute('superadmin.amministratori.*') ? 'active' : '' }}">Amministratori</a></li>
                                 <li class="nav-item"><a href="{{ route('superadmin.proprietari.index') }}" class="nav-link {{ $isRoute('superadmin.proprietari.*') ? 'active' : '' }}">Proprietari</a></li>
+                                <li class="nav-item"><a href="{{ route('superadmin.access.index') }}" class="nav-link {{ $isRoute('superadmin.access.*') ? 'active' : '' }}">Abilitazioni Tanggo ID</a></li>
                                 <li class="nav-item"><a href="{{ route('superadmin.strutture.index') }}" class="nav-link {{ $isRoute('superadmin.strutture.*') ? 'active' : '' }}">Strutture</a></li>
                                 <li class="nav-item"><a href="{{ route('superadmin.proforme.index') }}" class="nav-link {{ $isRoute('superadmin.proforme.*') ? 'active' : '' }}">Proforme</a></li>
                                 <li class="nav-item"><a href="{{ route('superadmin.articoli.index') }}" class="nav-link {{ $isRoute('superadmin.articoli.*') ? 'active' : '' }}">Articoli</a></li>
@@ -113,6 +114,15 @@
                             </ul>
                         </div>
                     </li>
+
+                    @php
+                        $accessSid = \App\Support\StrutturaCorrente::getId();
+                        $accessVisibile = $accessSid && \App\Support\StrutturaAccess::query($utenteSidebar, true)->whereKey($accessSid)->exists()
+                            && app(\App\Services\AccessModulo::class)->stato($accessSid)['abilitato'];
+                    @endphp
+                    @if($accessVisibile)
+                    <li class="nav-item"><a class="nav-link menu-link {{ $isRoute('access.*') ? 'active' : '' }}" href="{{ route('access.index') }}"><i data-feather="file-text" class="icon-dual"></i> <span>Tanggo ID</span></a></li>
+                    @endif
 
                     <li class="nav-item">
                         <a class="nav-link menu-link {{ $openClienti ? '' : 'collapsed' }}" href="#sidebarCustomers" data-bs-toggle="collapse" role="button" aria-expanded="{{ $openClienti ? 'true' : 'false' }}" aria-controls="sidebarCustomers">

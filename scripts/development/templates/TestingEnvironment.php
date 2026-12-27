@@ -207,7 +207,7 @@ final class TestingEnvironment
             $config->set('database.default', 'mysql');
             $config->set('database.connections', ['mysql' => $connection]);
             $config->set('database.redis', []);
-            $config->set('cache.default', 'array');
+            $config->set('cache.default', getenv('ACCESS_PORTAL_ENABLED') === 'true' && PHP_SAPI !== 'cli' ? 'file' : 'array');
             $config->set('session.driver', PHP_SAPI === 'cli' ? 'array' : 'file');
             $config->set('session.files', $app->storagePath('framework/sessions'));
             $config->set('session.domain', null);

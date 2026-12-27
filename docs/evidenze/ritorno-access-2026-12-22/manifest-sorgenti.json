@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-22",
+  "base_access": "9e99a64ede5afbe3fef61f106faf6e23bc4304be",
+  "stato": "qualificato solo in parallelo",
+  "sorgenti": {
+    "dist/contesto-ricezione.mjs": "6ad8f0d4321a2a6d4f04a6a0202922fea587eeaa8663d55d23b64c6dd94c262f",
+    "dist/documento-bozza.mjs": "859d53965b239a35886d092bf618f8ffbdb51ccdaa20ef6a084d0f67d2accc7d",
+    "dist/schedina-ricezione.mjs": "4b3e4d3249262f71c7ad0ec9002b99477f61b0326c9bdc166ac02aa71ed1419b",
+    "selfie/directory-schema.sql": "48be9db664c9650a43cf35e8cd980181dde18ea3841c963aea48789c643ae44e",
+    "selfie/directory.mjs": "d09dd83bd71e1b48d2c317913086663c147bab119bf6527a710102b289d15714",
+    "selfie/inizializzazione-proprietario.mjs": "39242946365e45701afa4c5ff639d271a47fc5a148db3b0197e2586dc54eb5e7",
+    "selfie/multitenant.mjs": "f794714a192d07ccd709e67731303265334ece5c3bd0e5281606d152537aad5e",
+    "selfie/pilot.mjs": "2e37c6cb9e07af5e1990a89fbd3e7c496c676c2f2430203a450a1eba0f27003d",
+    "selfie/schedina-accesso.mjs": "efb6195f096eecfd1eaaaae1cb2e4009b999492f946c7512b68a144d5c5a3067",
+    "selfie/schedina.mjs": "529ff710c97c08ee896c28c2c58a6cfeda10f4c40050a9b3f67db0287973c8da",
+    "selfie/server-multitenant.mjs": "469cb7c81df4e3bbda89a963eecaac004cdcf26b7495f7abd6f7e707b1d26a2a",
+    "selfie/session.mjs": "db91de19b4b95b3711a8691f653204c7d1eaad8d8ae886f2c133ec578e93482f",
+    "tests/schedina-accesso.test.mjs": "bce1adabe6c034fb62b6ecf717866cc7c10226573beb425f0b742e79ea508d4a",
+    "tests/ui-schedina-integrazione.mjs": "c0a7e57b8d5ae0036bf799eec52117d33b923763817fea9ebd1fc8079b051d61"
+  }
+}

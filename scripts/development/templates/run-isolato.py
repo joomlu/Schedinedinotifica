@@ -41,7 +41,13 @@ def main():
     parser.add_argument('--fixtures', help='Script PHP di fixture esplicitamente selezionato sotto tests/')
     parser.add_argument('--include', nargs='*', default=[], help='File sorgente nuovi esplicitamente inclusi, senza staging')
     parser.add_argument('--customer-sharing', action='store_true', help='Abilita la funzione clienti nel solo ambiente effimero di collaudo')
+    parser.add_argument('--access-portal', action='store_true', help='Abilita il solo collegamento sintetico Access nella rete isolata')
+    parser.add_argument('--evidenze', help='Directory relativa sotto output per soli log, JUnit e schermate sintetiche')
     args = parser.parse_args()
+    if args.evidenze:
+        evidence = Path(args.evidenze)
+        if evidence.is_absolute() or '..' in evidence.parts or not args.evidenze.startswith('output/') or any(p.is_symlink() for p in [ROOT/evidence, *(ROOT/evidence).parents]):
+            parser.error('Destinazione evidenze relativa sotto output, senza symlink richiesta')
     if args.phpunit_global and args.phpunit:
         parser.error('Selezionare la suite globale oppure file PHPUnit espliciti')
     if (args.phpunit_repeat != 1 or args.phpunit_discovery or args.phpunit_random_seed is not None) and not (args.phpunit_global or args.phpunit):
@@ -97,6 +103,8 @@ def main():
            'ISOLATED_BROKER': str(run/'broker.sock'), 'ISOLATED_TOKEN': secrets.token_hex(32),
            'ISOLATED_ROOT': str(run), 'ISOLATED_RUN_ID': identity,
            'BCRYPT_ROUNDS': '4', 'SESSION_SECURE_COOKIE': 'false'}
+    if args.access_portal:
+        env.update({'ACCESS_PORTAL_ENABLED': 'true', 'ACCESS_PORTAL_ORIGIN': 'https://access.example.test', 'ACCESS_PORTAL_ISSUER': 'https://schedina.example.test', 'ACCESS_PORTAL_TOKEN_HASH': __import__('hashlib').sha256(b's'*64).hexdigest()})
     env['CUSTOMER_SHARING_ENABLED'] = 'true' if args.customer_sharing else 'false'
     browsers = Path.home()/'Library/Caches/ms-playwright'
     if browsers.is_dir():
@@ -337,6 +345,14 @@ def main():
         for handle in files:
             handle.close()
         # Il percorso deriva solo da mkdtemp e non da argomenti o manifest esterni.
+        if args.evidenze:
+            destination = ROOT/args.evidenze/run.name
+            destination.mkdir(parents=True, mode=0o700)
+            for source in list(run.glob('*.log')) + list(checkout.glob('phpunit-*.xml')) + list((checkout/'test-results').rglob('*.png')) + list((checkout/'test-results').rglob('error-context.md')):
+                target = destination/source.relative_to(checkout if source.is_relative_to(checkout) else run)
+                target.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+                shutil.copy2(source, target); target.chmod(0o600)
+            print('Evidenze sintetiche conservate: '+str(destination), flush=True)
         shutil.rmtree(run)
         print('Risorse temporanee fermate e rimosse: '+str(run), flush=True)
     return exitcode
