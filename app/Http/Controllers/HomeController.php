@@ -319,6 +319,7 @@ class HomeController extends Controller
     public function updateProfile(Request $request, $id)
     {
         abort_unless((int) Auth::id() === (int) $id, 403);
+        abort_if(app(\App\Services\TanggoCommercio::class)->cliente($request->user()), 422, 'La password del tuo account si gestisce in Tanggo ID. Usa il recupero password del tuo account Tanggo.');
 
         $request->validate([
             'name' => ['required', 'string', 'max:255'],
@@ -362,6 +363,7 @@ class HomeController extends Controller
     public function updatePassword(Request $request, $id)
     {
         abort_unless((int) Auth::id() === (int) $id, 403);
+        abort_if(app(\App\Services\TanggoCommercio::class)->cliente($request->user()), 422, 'La password del tuo account si gestisce in Tanggo ID. Usa il recupero password del tuo account Tanggo.');
 
         $request->validate([
             'current_password' => ['required', 'string'],

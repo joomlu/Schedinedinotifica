@@ -342,6 +342,10 @@
                                 <p class="text-muted mb-0">La password personale identifica chi sta lavorando con il nome di accesso condiviso della struttura.</p>
                             </div>
                             <div class="card-body">
+                                @if(app(\App\Services\TanggoCommercio::class)->cliente(auth()->user()))
+                                <p>La password del tuo account è gestita da Tanggo ID.</p>
+                                <a class="btn btn-primary" href="{{ config('tanggo_commercio.origin') }}/password/forgot">Recupera o modifica la password Tanggo</a>
+                                @else
                                 <form method="POST" action="{{ route('gestione.operativa.profile.password') }}" class="row g-3">
                                     @csrf
                                     <div class="col-md-4">
@@ -360,6 +364,7 @@
                                         <button type="submit" class="btn btn-primary">Salva password personale</button>
                                     </div>
                                 </form>
+                                @endif
                             </div>
                         </div>
                     </div>

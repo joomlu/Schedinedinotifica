@@ -1,4 +1,8 @@
 @php
+    $accessQuotidiano = $dashboardStruttura->servizioAttivo()
+        && $dashboardStruttura->proprietario_id
+        && \App\Support\StrutturaAccess::query(auth()->user(), true)->whereKey($dashboardStruttura->id)->exists()
+        && app(\App\Services\AccessModulo::class)->stato($dashboardStruttura->id)['abilitato'];
     $operations = [
         ['key' => 'clienti', 'title' => 'Clienti', 'icon' => 'ri-user-line',
             'count' => ($dashboardData['clienti'] ?? 0).' in archivio',
@@ -47,7 +51,13 @@
         @endforeach
     </div>
     <div class="row g-3">
-        <div class="col-md-6"><a href="{{ route('calendario.index') }}" class="card h-100 border shadow-sm text-reset text-decoration-none mb-0" data-dashboard-area="calendario"><div class="card-body d-flex align-items-center gap-3"><i class="ri-calendar-event-line fs-24 text-primary" aria-hidden="true"></i><div class="flex-grow-1"><h5 class="mb-1">Calendario</h5><span class="text-muted">Agenda, avvisi e scadenze.</span></div><i class="ri-arrow-right-line text-primary" aria-hidden="true"></i></div></a></div>
-        <div class="col-md-6"><a href="{{ route('notifiche.index') }}" class="card h-100 border shadow-sm text-reset text-decoration-none mb-0" data-dashboard-area="notifiche"><div class="card-body d-flex align-items-center gap-3"><i class="ri-notification-3-line fs-24 text-primary" aria-hidden="true"></i><div class="flex-grow-1"><h5 class="mb-1">Notifiche</h5><span class="text-muted">Avvisi e comunicazioni da seguire.</span></div><span class="badge bg-primary">{{ $dashboardData['notifiche_non_lette'] ?? 0 }} da leggere</span></div></a></div>
+        @if($accessQuotidiano)
+        <div class="col-md-6 col-xl-4"><a href="{{ route('access.index') }}" class="card h-100 border shadow-sm text-reset text-decoration-none mb-0" data-dashboard-area="tanggo-id"><div class="card-body d-flex align-items-center gap-3"><i class="ri-file-text-line fs-24 text-primary" aria-hidden="true"></i><div class="flex-grow-1"><h5 class="mb-1">Tanggo ID</h5><span class="text-muted">Acquisisci documenti e prepara il check-in.</span></div><i class="ri-arrow-right-line text-primary" aria-hidden="true"></i></div></a></div>
+        @endif
+        <div class="col-md-6 col-xl-4"><a href="{{ route('tassa_di_soggiorno.rapporto') }}" class="card h-100 border shadow-sm text-reset text-decoration-none mb-0" data-dashboard-area="tassa"><div class="card-body d-flex align-items-center gap-3"><i class="ri-money-euro-circle-line fs-24 text-primary" aria-hidden="true"></i><div class="flex-grow-1"><h5 class="mb-1">Tassa di soggiorno</h5><span class="text-muted">Controlla il rapporto e le notti imponibili.</span></div><i class="ri-arrow-right-line text-primary" aria-hidden="true"></i></div></a></div>
+        <div class="col-md-6 col-xl-4"><a href="{{ route('istat.tabella_a.index') }}" class="card h-100 border shadow-sm text-reset text-decoration-none mb-0" data-dashboard-area="tavola-a"><div class="card-body d-flex align-items-center gap-3"><i class="ri-table-line fs-24 text-primary" aria-hidden="true"></i><div class="flex-grow-1"><h5 class="mb-1">Tavola A</h5><span class="text-muted">Controlla il periodo e i movimenti ISTAT.</span></div><i class="ri-arrow-right-line text-primary" aria-hidden="true"></i></div></a></div>
+        <div class="col-md-6 col-xl-4"><a href="{{ route('questura.index') }}" class="card h-100 border shadow-sm text-reset text-decoration-none mb-0" data-dashboard-area="questura"><div class="card-body d-flex align-items-center gap-3"><i class="ri-shield-check-line fs-24 text-primary" aria-hidden="true"></i><div class="flex-grow-1"><h5 class="mb-1">Questura</h5><span class="text-muted">Controlla le schedine, gli invii e le ricevute.</span></div><i class="ri-arrow-right-line text-primary" aria-hidden="true"></i></div></a></div>
+        <div class="col-md-6 col-xl-4"><a href="{{ route('calendario.index') }}" class="card h-100 border shadow-sm text-reset text-decoration-none mb-0" data-dashboard-area="calendario"><div class="card-body d-flex align-items-center gap-3"><i class="ri-calendar-event-line fs-24 text-primary" aria-hidden="true"></i><div class="flex-grow-1"><h5 class="mb-1">Calendario</h5><span class="text-muted">Agenda, compleanni degli ospiti presenti e scadenze.</span></div><i class="ri-arrow-right-line text-primary" aria-hidden="true"></i></div></a></div>
+        <div class="col-md-6 col-xl-4"><a href="{{ route('notifiche.index') }}" class="card h-100 border shadow-sm text-reset text-decoration-none mb-0" data-dashboard-area="notifiche"><div class="card-body d-flex align-items-center gap-3"><i class="ri-notification-3-line fs-24 text-primary" aria-hidden="true"></i><div class="flex-grow-1"><h5 class="mb-1">Notifiche</h5><span class="text-muted">Avvisi e comunicazioni da seguire.</span></div><span class="badge bg-primary">{{ $dashboardData['notifiche_non_lette'] ?? 0 }} da leggere</span></div></a></div>
     </div>
 </section>

@@ -771,6 +771,7 @@ class HelpCenterController extends Controller
             ],
         ];
 
+        $modulesPreesistenti = $modules;
         $modules = [
             [
                 'slug' => 'struttura',
@@ -1124,6 +1125,89 @@ class HelpCenterController extends Controller
                     'Ripristina',
                     'Elimina definitivamente',
                 ],
+            ],
+        ];
+
+        // Conserva anche le istruzioni dei moduli non ripetuti nel secondo elenco.
+        $slugsPresenti = array_column($modules, 'slug');
+        foreach ($modulesPreesistenti as $moduloPreesistente) {
+            if (!in_array($moduloPreesistente['slug'], $slugsPresenti, true)) {
+                $modules[] = $moduloPreesistente;
+            }
+        }
+
+        $modules[] = [
+            'slug' => 'operazioni-quotidiane',
+            'title' => 'Operazioni quotidiane',
+            'icon' => 'ri-dashboard-line',
+            'keywords' => 'home dashboard accessi rapidi tanggo id calendario notifiche tassa tavola questura',
+            'route' => 'root',
+            'cta' => 'Apri operazioni quotidiane',
+            'summary' => 'La pagina iniziale riunisce gli accessi al lavoro quotidiano della struttura selezionata.',
+            'when' => 'Aprila all’inizio del turno e ogni volta che vuoi raggiungere rapidamente una funzione operativa.',
+            'result' => 'Raggiungi i moduli esistenti senza cambiare le loro procedure di salvataggio o invio.',
+            'items' => ['Clienti', 'Schedine e arrivi', 'Web Check-in', 'Tanggo ID', 'Tassa di soggiorno', 'Tavola A', 'Questura', 'Calendario', 'Notifiche'],
+            'details' => [
+                'Controlla sempre il nome della struttura mostrato in alto prima di lavorare. I collegamenti si riferiscono al contesto corrente e rispettano i permessi del tuo account.',
+                'Tanggo ID compare per una struttura autorizzata, con proprietario, servizio attivo e modulo abilitato. Se il collegamento tecnico non è pronto, la pagina spiega che deve essere configurato dall’amministrazione.',
+                'Clienti apre le anagrafiche; Schedine apre il soggiorno; Web Check-in gestisce le richieste online. Tanggo ID serve ad acquisire documenti e preparare una bozza da controllare in Schedina.',
+                'Tassa di soggiorno apre il rapporto; Tavola A apre il controllo ISTAT; Questura apre il relativo pannello. Aprire un collegamento non invia dati, non liquida importi e non conferma una pratica.',
+            ],
+            'field_groups' => [
+                ['title' => 'Prima di iniziare il turno', 'items' => [
+                    'Apri Calendario per controllare agenda della struttura, note, scadenze e compleanni. I compleanni automatici riguardano clienti e componenti presenti nel giorno interessato, non tutte le anagrafiche in archivio.',
+                    'Usa data di riferimento, vista mese o giorno e filtro rapido per trovare gli impegni. Le note personali restano separate da quelle della struttura; i ruoli abilitati possono consultare il proprio perimetro aggregato.',
+                    'Apri Notifiche per leggere gli avvisi e seguire il collegamento alla pratica interessata. Il numero nella pagina iniziale indica gli avvisi non letti, non il numero di eventi del calendario.',
+                    'Consulta Utenti e consegne per le comunicazioni del turno precedente. Alla fine del turno lascia le consegne necessarie e usa Esci.',
+                ]],
+                ['title' => 'Dove trovare le istruzioni', 'items' => [
+                    'In Aiuto trovi il modulo Tanggo ID: documenti e check-in per il percorso completo di acquisizione e ritorno alla bozza.',
+                    'Le istruzioni Calendario, Invio telematico, Schedine e Utenti e consegne restano nel medesimo manuale. Puoi aprire il singolo modulo o stampare il manuale completo.',
+                ]],
+            ],
+        ];
+        $modules[] = [
+            'slug' => 'tanggo-id',
+            'title' => 'Tanggo ID: documenti e check-in',
+            'icon' => 'ri-file-text-line',
+            'keywords' => 'tanggo tango id access scanner scansione lettore documento ocr invito checkin bozza schedina',
+            'route' => 'access.index',
+            'cta' => 'Apri Tanggo ID',
+            'summary' => 'Spiega il lavoro della reception da Tanggo ID alla bozza e alla conferma del soggiorno in Schedina.',
+            'when' => 'Usalo quando acquisisci i documenti di un ospite o lo inviti a completare il check-in.',
+            'result' => 'I dati controllati arrivano in una bozza della struttura corretta; la reception completa e conferma la schedina.',
+            'items' => ['Ingresso dalla struttura corrente', 'Acquisizione e controllo documenti', 'Invito al check-in', 'Ospite principale e componenti', 'Invio e ritorno alla bozza', 'Conferma in Schedina'],
+            'details' => [
+                'Tanggo ID è il modulo documentale, precedentemente chiamato Tanggo Access. Schedina gestisce la pratica del soggiorno e gli adempimenti. La scansione non equivale a un check-in confermato.',
+                'Dal menu Tanggo ID o dal collegamento nelle Operazioni quotidiane apri la pagina della struttura corrente. Scegli Acquisisci documenti oppure Invita al check-in: si apre una nuova scheda senza richiedere una seconda password.',
+                'L’accesso integrato resta limitato alla struttura selezionata e ai tuoi permessi. Per un altro hotel torna in Schedina, selezionalo e riapri Tanggo ID; non usare una scheda rimasta sul vecchio contesto.',
+                'Il riconoscimento del documento può richiedere correzioni: confronta sempre dati estratti e immagini con il documento. Non sono garantiti tutti i lettori o tutti i documenti; usa solo le modalità di acquisizione disponibili nella tua postazione.',
+            ],
+            'field_groups' => [
+                ['title' => '1. Acquisire e controllare i documenti', 'items' => [
+                    'Apri Acquisisci documenti. Verifica il nome dell’hotel e la postazione o il lettore selezionati prima di iniziare; se il lettore non è disponibile, controlla configurazione e permessi della postazione.',
+                    'Acquisisci il documento con la modalità proposta dall’interfaccia. Verifica leggibilità delle immagini, nome, cognome, nascita, cittadinanza, tipo e numero documento, rilascio e scadenza; correggi gli errori e completa i dati mancanti.',
+                    'Controlla eventuali avvisi di documento scaduto. La lettura automatica non certifica l’identità, la validità del documento o la presenza dell’ospite.',
+                    'Prepara soggiorno e composizione della pratica: ospite principale, eventuali componenti, date, camere e letti. Controlla le persone una per una, senza aggiungere componenti o consensi inesistenti.',
+                ]],
+                ['title' => '2. Invitare l’ospite al check-in', 'items' => [
+                    'Apri Invita al check-in e prepara l’invito per la pratica e l’hotel corretti con i comandi disponibili. Controlla il collegamento prima di consegnarlo all’ospite.',
+                    'Segui lo stato della pratica in Tanggo ID. I dati o i documenti ricevuti dall’ospite devono essere verificati dalla reception prima della conferma.',
+                    'Documento, invito e successivo check-in della stessa pratica riusano il collegamento alla bozza esistente. Non creare una nuova pratica per ritentare un trasferimento della medesima pratica.',
+                ]],
+                ['title' => '3. Trasferire e completare in Schedina', 'items' => [
+                    'Usa il comando di invio della bozza al gestionale e attendi l’esito. Se compare un errore, controlla la connessione e la pratica già collegata prima di riprovare.',
+                    'Usa Apri bozza in Schedina oppure Torna a Schedine di Notifica. Dalla pagina Tanggo ID di Schedina puoi anche scegliere Apri le bozze.',
+                    'Apri la bozza ricevuta, verifica hotel, ospite principale, componenti, soggiorno, documento, residenza, camere e letti. Completa i campi richiesti e correggi gli eventuali avvisi.',
+                    'Conferma e salva la schedina con la normale procedura del gestionale. Una bozza o una pratica in Arrivi resta fuori dal circuito ufficiale finché non viene confermata come schedina.',
+                    'Tassa di soggiorno, Tavola A e Questura restano nei rispettivi moduli. Il trasferimento da Tanggo ID non effettua alcun invio automatico agli enti; controlla periodo, dati ed esiti con le istruzioni di Invio telematico.',
+                ]],
+                ['title' => '4. Errori, ritorno e uscita', 'items' => [
+                    'Modulo assente o non abilitato: chiedi all’amministrazione di verificare struttura, servizio e abilitazione. Collegamento da configurare: attendi l’intervento dell’amministrazione.',
+                    'Sessione scaduta o revocata: rientra da Schedina. Se manca l’autorizzazione non creare un altro account e non cambiare hotel per aggirare il blocco.',
+                    'Trasferimento già effettuato: riapri la bozza collegata. Se una modifica è incompatibile con quanto già ricevuto, riconcilia la pratica prima di procedere; non forzare sovrascritture.',
+                    'Torna a Schedine di Notifica mantiene il lavoro nel gestionale; Esci chiude la sessione. Il logout da Schedina revoca l’accesso integrato; gli accessi autonomi con altre credenziali restano distinti.',
+                ]],
             ],
         ];
 
@@ -1793,17 +1877,22 @@ class HelpCenterController extends Controller
     private function orderModules(array $modules): array
     {
         $order = [
+            'operazioni-quotidiane',
             'struttura',
             'configurazioni',
             'clienti',
+            'tanggo-id',
             'schedine',
             'arrivi',
             'web-checkin',
+            'invio-telematico',
             'questura',
             'tavola-a',
             'presenze',
             'tassa-soggiorno',
+            'calendario',
             'notifiche',
+            'statistica',
             'utenti-consegne',
             'supporto-online',
             'cestino',

@@ -61,6 +61,7 @@ class LicenzaAssegnazione extends Model
 
     public function getCodiceTrackingAttribute(): string
     {
+        if (preg_match('/^(TSN|TID)-[A-F0-9]{24}$/D', (string) $this->numero_licenza)) return $this->numero_licenza;
         $baseCode = $this->articolo?->codice ?: ($this->articolo?->accesso_key ?: 'LIC');
         $normalized = strtoupper(str_replace([' ', '/'], '-', $baseCode));
 

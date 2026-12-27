@@ -40,3 +40,10 @@ Route::prefix('access/v1/sessione')->withoutMiddleware('throttle:api')->middlewa
     Route::post('/scambia', [\App\Http\Controllers\AccessPortaleController::class, 'scambia']);
     Route::post('/verifica', [\App\Http\Controllers\AccessPortaleController::class, 'verifica']);
 });
+
+// Attivazione commerciale dedicata: disabilitata fino alla configurazione esplicita.
+Route::prefix('tanggo/v1')->withoutMiddleware('throttle:api')->middleware([\App\Http\Middleware\AutenticaTanggoCommercio::class, 'throttle:600,1'])->group(function () {
+    Route::post('/abbonamento', [\App\Http\Controllers\TanggoAbbonamentoController::class, 'store']);
+    Route::post('/verifica', [\App\Http\Controllers\TanggoAbbonamentoController::class, 'verifica']);
+    Route::post('/disponibilita', [\App\Http\Controllers\TanggoAbbonamentoController::class, 'disponibilita']);
+});

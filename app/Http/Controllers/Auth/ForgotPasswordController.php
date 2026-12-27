@@ -20,7 +20,18 @@ class ForgotPasswordController extends Controller
     |
     */
 
-    use SendsPasswordResetEmails;
+    use SendsPasswordResetEmails { sendResetLinkEmail as inviaRecuperoLocale; }
+
+    public function sendResetLinkEmail(Request $request)
+    {
+        $this->validateEmail($request);
+        $user = \App\Models\User::where('email', $request->input('email'))->first();
+        if (app(\App\Services\TanggoCommercio::class)->cliente($user)) {
+            app(\App\Services\TanggoCommercio::class)->remoto('recupero', ['email' => $user->email, 'ip' => $request->ip()]);
+            return $this->sendResetLinkResponse($request, Password::RESET_LINK_SENT);
+        }
+        return $this->inviaRecuperoLocale($request);
+    }
 
     protected function credentials(Request $request): array
     {

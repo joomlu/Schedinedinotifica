@@ -19,6 +19,14 @@ class PublicSiteController extends Controller
 
         $html = file_get_contents(base_path('web/'.$page.'.html'));
 
+        if (config('tanggo_commercio.enabled')) {
+            foreach (['solo', 'duo', 'multi', 'strutture'] as $plan) {
+                $html = str_replace('/contatti?piano='.$plan.'&amp;motivo=informazioni#demo', '/acquista/'.$plan, $html);
+            }
+            $html = preg_replace('~(href="/acquista/(?:solo|duo|multi|strutture)">)\s*Richiedi informazioni~', '$1Acquista online', $html);
+            $html = str_replace('La richiesta dal sito non attiva abbonamenti o pagamenti.', 'La richiesta di informazioni non attiva pagamenti. Per acquistare online, scegli il piano, registra l’account Tanggo e completa il checkout: SchedinaNotifica e Tanggo ID ricevono due licenze annuali distinte.', $html);
+        }
+
         return response()->make(app(PublicSiteRenderer::class)->render($html), 200, [
             'Content-Type' => 'text/html; charset=UTF-8',
             'Cache-Control' => 'no-cache',

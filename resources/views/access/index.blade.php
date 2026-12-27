@@ -11,6 +11,7 @@
 <div class="row"><div class="col-xl-9"><div class="card"><div class="card-body">
 <h1 class="h3">Tanggo ID</h1><p class="text-muted">Documenti e check-in · {{ $hotel->nome_struttura }}</p>
 <p>Acquisisci e controlla i documenti oppure invita l’ospite a completare il check-in. I dati verificati arrivano nelle bozze di Schedine di Notifica.</p>
+<p><a href="{{ route('help.module', ['slug' => 'tanggo-id']) }}">Guida operativa: dai documenti al check-in in Schedina</a> · <a href="https://id.tanggo.software/manuale" target="_blank" rel="noopener">Manuale completo Tanggo ID <span class="visually-hidden">(nuova scheda)</span></a></p>
 @if($pronto)
 <div class="access-integration-actions d-flex flex-wrap gap-3 my-4">
 <a class="btn btn-primary" href="{{ route('access.avvia', ['azione' => 'documenti']) }}" target="_blank" rel="noopener">Acquisisci documenti <span class="visually-hidden">(nuova scheda)</span></a>

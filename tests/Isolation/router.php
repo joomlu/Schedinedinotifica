@@ -38,6 +38,9 @@ $app = require __DIR__.'/../../bootstrap/app.php';
 if (is_file($info['checkout'].'/storage/framework/testing/questura-browser')) {
     require __DIR__.'/questura-browser.php';
 }
+if (is_file($info['checkout'].'/storage/framework/testing/commercio-browser.json')) {
+    require __DIR__.'/commercio-browser.php';
+}
 $kernel = $app->make(\Illuminate\Contracts\Http\Kernel::class);
 $response = $kernel->handle($request = \Illuminate\Http\Request::capture());
 $response->send();

@@ -22,7 +22,19 @@ class RegisterController extends Controller
     |
     */
 
-    use RegistersUsers;
+    use RegistersUsers { register as registraLocale; }
+
+    public function showRegistrationForm()
+    {
+        if (config('tanggo_commercio.enabled')) return redirect()->away(config('tanggo_commercio.origin').'/registrazione?sku=TSN-STRUTTURE-ANNUALE');
+        return view('auth.register');
+    }
+
+    public function register(\Illuminate\Http\Request $request)
+    {
+        if (config('tanggo_commercio.enabled')) return redirect()->away(config('tanggo_commercio.origin').'/registrazione?sku=TSN-STRUTTURE-ANNUALE', 303);
+        return $this->registraLocale($request);
+    }
 
     /**
      * Where to redirect users after registration.

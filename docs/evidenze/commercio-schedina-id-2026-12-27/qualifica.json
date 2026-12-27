@@ -1,0 +1,68 @@
+{
+  "stato": "CANDIDATO_QUALIFICATO_NON_PUBBLICATO",
+  "data": "2026-12-27T05:40:53.675001+00:00",
+  "php": {
+    "test": 81,
+    "asserzioni": 610,
+    "runtime": "VM ufficiale Rocky, PHP8.3.36, MariaDB11.8.9 effimero",
+    "esito": "PASS"
+  },
+  "node": {
+    "test": 191,
+    "runtime": "Node24.14.0/Linux ARM nella VM ufficiale, namespace senza rete",
+    "esito": "PASS"
+  },
+  "browser": {
+    "larghezze": [
+      1440,
+      768,
+      390
+    ],
+    "origine": "HTTPS sintetico, certificato privato effimero",
+    "registrazione_conferma_checkout_licenze_logout": true,
+    "errori_js": 0,
+    "overflow": false,
+    "provider": "simulati; scelta PayPal conservata con Stripe disponibile"
+  },
+  "congiunto": {
+    "pagamenti_simulati": 1,
+    "licenze_schedina": 1,
+    "licenze_id": 1,
+    "assegnazioni_gestionale": 2,
+    "ingresso_centrale": true,
+    "seconda_password": false,
+    "ingresso_federato": true,
+    "bozze_sintetiche": 1,
+    "duplicati": 0,
+    "revoca_centrale": true
+  },
+  "isolamento": {
+    "rifiuti_override": 23,
+    "build_geo": "PASS",
+    "dati": "soltanto sintetici",
+    "reti": "namespace con solo loopback"
+  },
+  "produzione": {
+    "schema_nuovo_applicato": false,
+    "circuito_schedina_attivato": false,
+    "pagamenti_eseguiti": 0,
+    "email_collaudo_inviate": 0,
+    "invii_enti": 0
+  },
+  "limiti": [
+    "Nessuna nuova prova con addebito reale o provider reale per SKU Schedina",
+    "Account manuali preesistenti: associazione verificata prima del pagamento, nessuna fusione automatica per email",
+    "Riduzione piano o cambio categoria: passaggio concordato con assistenza",
+    "Quattro nuove tabelle non comprese nelle tre già approvate per la prima fase"
+  ],
+  "log_sha256": {
+    "php-congiunto-finale.log": "b255a3c3c8fba15b161cc79fa4e2a9f4a22fb0b842f6e3e05c1511df8ff4da22",
+    "node-linux-consegna.log": "b57f012e93d5b74fd6009709d34482112f8ccd266266c60195f0af19040e8f2d",
+    "congiunto-consegna.log": "5069e0b16aaa426bb1210e8dfac1cc0a3398ddf3465f95d1f70eda031e100ee7",
+    "browser-id-r6.log": "2dddb32c5872328069d0e31bec91461819148898fc300ca1b7aabf976fca5120"
+  },
+  "commit_applicativi": {
+    "source": "ccfbac683ec10a6d514c8287493288f5d6b9b80d",
+    "tanggo-id": "22500bc5d658e1575ad2cb559025b8fc1659d0da"
+  }
+}

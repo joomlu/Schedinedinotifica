@@ -14,6 +14,8 @@ class Struttura extends Model
 
     protected static function booted(): void
     {
+        static::creating(fn (self $structure) => app(\App\Services\TanggoCommercio::class)->verificaCreazione($structure));
+        static::restoring(fn (self $structure) => app(\App\Services\TanggoCommercio::class)->verificaCreazione($structure));
         $guardSharing = function (self $struttura) {
             if ($struttura->exists && app(\App\Services\CustomerSharing::class)->available()
                 && \Illuminate\Support\Facades\DB::table('customer_sharing_memberships')->where('struttura_id', $struttura->id)->exists()) {
@@ -21,6 +23,13 @@ class Struttura extends Model
             }
         };
         static::updating(function (self $struttura) use ($guardSharing) {
+            if ($struttura->isDirty(['tipologia_generale', 'tipologia_struttura', 'tipologia_generale_id', 'tipologia_struttura_id'])) {
+                app(\App\Services\TanggoCommercio::class)->verificaCategoria($struttura);
+            }
+            if ($struttura->isDirty('proprietario_id') && config('tanggo_commercio.enabled') && \Schema::hasTable('tanggo_clienti')
+                && \DB::table('tanggo_clienti')->whereIn('proprietario_id', [$struttura->getOriginal('proprietario_id'), $struttura->proprietario_id])->exists()) {
+                throw \Illuminate\Validation\ValidationException::withMessages(['proprietario_id' => 'Associazione commerciale vincolata: verifica prima licenze e account con l’assistenza.']);
+            }
             if ($struttura->isDirty(['proprietario_id', 'attiva'])) $guardSharing($struttura);
         });
         static::deleting($guardSharing);
@@ -155,7 +164,8 @@ class Struttura extends Model
             return false;
         }
 
-        return now()->toDateString() <= $this->scadenza_servizio;
+        return now()->toDateString() <= $this->scadenza_servizio
+            && app(\App\Services\TanggoCommercio::class)->dirittoStruttura($this);
     }
 
     public function getCittaAttribute($value)

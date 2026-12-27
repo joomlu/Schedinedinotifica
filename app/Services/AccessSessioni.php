@@ -16,6 +16,7 @@ final class AccessSessioni
         $marker = Cache::get($sessionKey) ?? Str::random(64);
         Cache::put($sessionKey, $marker, $until);
         Cache::put('access:code:'.hash('sha256', $code), [
+            'centrale_sessione' => app(TanggoCommercio::class)->cliente($user) ? request()->session()->get('tanggo_sessione') : null,
             'utente_id' => (int) $user->id, 'utente_versione' => Cache::get('access:utente:'.$user->id, 'iniziale'), 'struttura_id' => (int) $hotel->id,
             'state' => $state, 'login' => $sessionKey, 'marker' => $marker,
             'password' => $user->getAuthPassword(), 'modulo' => app(AccessModulo::class)->stato($hotel->id)['versione'],
@@ -49,6 +50,12 @@ final class AccessSessioni
             && Cache::get('access:utente:'.$grant['utente_id'], 'iniziale') === $grant['utente_versione'], 401);
         $user = User::find($grant['utente_id']);
         abort_unless($user && $user->attivo && hash_equals($grant['password'], $user->getAuthPassword()), 401);
+        $central = app(TanggoCommercio::class)->cliente($user);
+        if ($central) {
+            abort_unless(is_string($grant['centrale_sessione'] ?? null) && app(TanggoCommercio::class)->attiva($central->id), 401);
+            $verified = app(TanggoCommercio::class)->remoto('verifica', ['sessione' => $grant['centrale_sessione']]);
+            abort_unless(($verified['cliente_id'] ?? null) === $central->id && ($verified['attivo'] ?? null) === true, 401);
+        }
         $hotel = StrutturaAccess::query($user, true)->whereKey($grant['struttura_id'])->first();
         abort_unless($hotel && $hotel->servizioAttivo() && $hotel->proprietario?->attivo && (int) $hotel->proprietario_id > 0, 403);
         $module = app(AccessModulo::class)->stato($hotel->id);
