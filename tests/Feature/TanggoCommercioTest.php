@@ -128,11 +128,12 @@ final class TanggoCommercioTest extends TestCase
     {
         $r = $this->invia(['sku' => 'TSN-DUO-ANNUALE', 'imponibile' => 10000, 'max_strutture' => 2])->assertOk();
         $owner = Proprietario::findOrFail($r['proprietario_id']);
-        $next = DB::transaction(fn () => $this->structureFor($owner));
+        $crea = fn () => Struttura::forceCreate($this->payload['profilo_struttura'] + ['proprietario_id' => $owner->id, 'nome_struttura' => 'Secondo appartamento sintetico', 'nazione' => 'Italia', 'email' => 'secondo@example.test', 'attiva' => true, 'scadenza_servizio' => now()->addYear()]);
+        $next = DB::transaction($crea);
         $this->assertTrue($next->servizioAttivo());
         $this->assertSame(true, app(TanggoCommercio::class)->servizioNuovaStruttura($owner->id)['attiva']);
         try {
-            DB::transaction(fn () => $this->structureFor($owner));
+            DB::transaction($crea);
             $this->fail('Quota superata senza rifiuto');
         } catch (\Symfony\Component\HttpKernel\Exception\HttpException $e) {
             $this->assertSame(422, $e->getStatusCode());
@@ -261,6 +262,46 @@ final class TanggoCommercioTest extends TestCase
             $this->assertSame('2028-01-01', $license->data_scadenza->toDateString());
         }
         $this->assertSame('2028-01-01', Struttura::find($r['strutture'][0])->scadenza_servizio->toDateString());
+    }
+
+    public function test_revoca_blocca_anche_reception_api_e_servizio_senza_toccare_altri_clienti(): void
+    {
+        $r = $this->invia()->assertOk();
+        $hotel = Struttura::findOrFail($r['strutture'][0]);
+        $reception = $this->actor('struttura_user', $r['proprietario_id'], $hotel->id);
+        $other = $this->structureFor($this->ownerFor($this->actor('admin')));
+        $this->flushHeaders();
+        $this->actingAs($reception)->withSession(['struttura_corrente_id' => $hotel->id])->get('/clienti')->assertOk();
+        $this->invia(['revocata' => true])->assertOk();
+        $this->assertFalse($hotel->fresh()->servizioAttivo());
+        $this->assertTrue($other->servizioAttivo());
+        $this->flushHeaders();
+        $this->get('/clienti')->assertForbidden();
+        $this->withHeaders(['Authorization' => 'Bearer '.str_repeat('S', 64), 'X-Access-Connessione' => 'portale-'.$hotel->id, 'X-Access-Proprietario' => (string) $r['proprietario_id']])
+            ->postJson('/api/access/v1/profilo', [])->assertForbidden();
+    }
+
+    public function test_piano_appartamenti_rifiuta_hotel_sia_prima_attivazione_sia_su_unita_aggiuntiva(): void
+    {
+        $profilo = array_replace($this->payload['profilo_struttura'], ['tipologia_generale' => 'Alberghiera', 'tipologia_struttura' => 'Albergo']);
+        $this->invia(['profilo_struttura' => $profilo])->assertUnprocessable();
+        $this->assertDatabaseCount('tanggo_clienti', 0);
+        $r = $this->invia(['sku' => 'TSN-DUO-ANNUALE', 'imponibile' => 10000, 'max_strutture' => 2])->assertOk();
+        try {
+            DB::transaction(fn () => $this->structureFor(Proprietario::findOrFail($r['proprietario_id'])));
+            $this->fail('Hotel ammesso nel piano appartamenti');
+        } catch (\Symfony\Component\HttpKernel\Exception\HttpException $e) {
+            $this->assertSame(422, $e->getStatusCode());
+        }
+        $hotel = Struttura::findOrFail($r['strutture'][0]);
+        try {
+            $hotel->update(['tipologia_generale' => 'Alberghiera', 'tipologia_struttura' => 'Albergo']);
+            $this->fail('Categoria cambiata senza verifica del piano');
+        } catch (\Symfony\Component\HttpKernel\Exception\HttpException $e) {
+            $this->assertSame(422, $e->getStatusCode());
+        }
+        $this->assertSame('Appartamento', $hotel->fresh()->tipologia_struttura);
+        $this->assertSame(1, Struttura::where('proprietario_id', $r['proprietario_id'])->count());
     }
 
 }

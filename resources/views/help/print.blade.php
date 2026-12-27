@@ -162,6 +162,7 @@
             <div class="card">
                 <h3>{{ $module['title'] }}</h3>
                 <p class="muted">{{ $module['summary'] }}</p>
+                @if($module['slug'] === 'tanggo-id')<p>Manuale completo Tanggo ID: <a href="https://id.tanggo.software/manuale">https://id.tanggo.software/manuale</a></p>@endif
                 <p><strong>Quando lo usi:</strong> {{ $module['when'] }}</p>
                 <ul>
                     @foreach($module['items'] as $point)

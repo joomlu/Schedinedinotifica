@@ -23,6 +23,9 @@ class Struttura extends Model
             }
         };
         static::updating(function (self $struttura) use ($guardSharing) {
+            if ($struttura->isDirty(['tipologia_generale', 'tipologia_struttura', 'tipologia_generale_id', 'tipologia_struttura_id'])) {
+                app(\App\Services\TanggoCommercio::class)->verificaCategoria($struttura);
+            }
             if ($struttura->isDirty('proprietario_id') && config('tanggo_commercio.enabled') && \Schema::hasTable('tanggo_clienti')
                 && \DB::table('tanggo_clienti')->whereIn('proprietario_id', [$struttura->getOriginal('proprietario_id'), $struttura->proprietario_id])->exists()) {
                 throw \Illuminate\Validation\ValidationException::withMessages(['proprietario_id' => 'Associazione commerciale vincolata: verifica prima licenze e account con l’assistenza.']);
@@ -161,7 +164,8 @@ class Struttura extends Model
             return false;
         }
 
-        return now()->toDateString() <= $this->scadenza_servizio;
+        return now()->toDateString() <= $this->scadenza_servizio
+            && app(\App\Services\TanggoCommercio::class)->dirittoStruttura($this);
     }
 
     public function getCittaAttribute($value)

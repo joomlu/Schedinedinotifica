@@ -1,5 +1,5 @@
 {
-  "stato": "CANDIDATO_QUALIFICATO_APPROVAZIONE_SCHEMA_E_MERGE_PENDENTE",
+  "stato": "RILASCIO_COMPLETO_AUTORIZZATO_IN_PREPARAZIONE",
   "origine_richiesta": "Sviluppare tutto il circuito come Tanggo ID",
   "regola": "Schedina include Tanggo ID: due licenze annuali distinte. ID autonomo: soltanto ID.",
   "baseline_online": {
@@ -70,5 +70,8 @@
   "commit_applicativi": {
     "source": "ccfbac683ec10a6d514c8287493288f5d6b9b80d",
     "tanggo-id": "22500bc5d658e1575ad2cb559025b8fc1659d0da"
-  }
+  },
+  "autorizzazione_successiva": "Il titolare richiede completamento, push Git e pubblicazione online di tutto il circuito, inclusa la vendita, dopo esposizione delle quattro tabelle e delle PR70/47.",
+  "baseline_gateway_id_corrente": "d9935c1d4f85f44f15fc801f62f6492c9b203d9b",
+  "baseline_backend_id_corrente": "993e6b1362915b0f22723974cc0638e0fd24bc0b"
 }

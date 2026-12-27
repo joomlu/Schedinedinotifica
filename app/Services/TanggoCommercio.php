@@ -34,6 +34,37 @@ final class TanggoCommercio
         return DB::table('tanggo_clienti')->where('user_id', $user->id)->first();
     }
 
+    public function dirittoStruttura(Struttura $struttura): bool
+    {
+        if (! Schema::hasTable('tanggo_clienti')) return true;
+        $cliente = DB::table('tanggo_clienti')->where('proprietario_id', $struttura->proprietario_id)->first();
+        if (! $cliente) return true;
+        $utente = User::find($cliente->user_id);
+        $licenza = $this->attiva($cliente->id);
+        return config('tanggo_commercio.enabled') === true && $utente && $utente->attivo
+            && $utente->proprietario?->attivo && $licenza
+            && self::categoriaCompatibile($licenza->unita, $struttura);
+    }
+
+    private static function categoriaCompatibile(string $unita, Struttura $struttura): bool
+    {
+        return $unita === 'strutture' || ($struttura->tipologia_generale === 'Extra-alberghiera'
+            && in_array(mb_strtolower(trim((string) $struttura->tipologia_struttura)), [
+                'appartamento', 'appartamenti', 'appartamenti turistici',
+                'case e appartamenti per vacanze (cav)', 'locazione turistica', 'locazioni turistiche',
+            ], true));
+    }
+
+    public function verificaCategoria(Struttura $struttura): void
+    {
+        if (! Schema::hasTable('tanggo_clienti')) return;
+        $cliente = DB::table('tanggo_clienti')->where('proprietario_id', $struttura->proprietario_id)->first();
+        if (! $cliente) return;
+        $licenza = $this->attiva($cliente->id);
+        abort_unless($licenza && self::categoriaCompatibile($licenza->unita, $struttura), 422,
+            'La categoria della struttura non è compresa nel piano acquistato. Contatta l’assistenza.');
+    }
+
     public function attiva(string $cliente): ?object
     {
         return $this->licenzaAttiva($cliente);
@@ -173,6 +204,7 @@ final class TanggoCommercio
                 ->where('inizio_il', '<=', now()->getTimestampMs())->where('scade_il', '>', now()->getTimestampMs())->first();
         }
         abort_unless($license, 403, 'Abbonamento Schedina non attivo.');
+        abort_unless(self::categoriaCompatibile($license->unita, $structure), 422, 'La categoria della struttura non è compresa nel piano acquistato.');
         $count = Struttura::where('proprietario_id', $client->proprietario_id)->when($structure->exists, fn ($q) => $q->where('id', '<>', $structure->id))->count();
         abort_if($count >= $license->max_strutture, 422, 'Hai raggiunto il numero di unità previsto dal piano.');
     }

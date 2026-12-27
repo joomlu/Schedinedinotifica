@@ -1,0 +1,52 @@
+{
+  "stato": "QUALIFICATO_RILASCIO_AUTORIZZATO_IN_PREPARAZIONE",
+  "data": "2026-12-27T18:49:13.432016+00:00",
+  "php": {
+    "test": 103,
+    "asserzioni": 898,
+    "esito": "PASS"
+  },
+  "node": {
+    "test": 197,
+    "esito": "PASS"
+  },
+  "browser_gestionale": [
+    1440,
+    768,
+    390
+  ],
+  "browser_commerciale_https": [
+    1440,
+    768,
+    390
+  ],
+  "circuito_congiunto": {
+    "pagamenti_simulati": 1,
+    "licenze": 2,
+    "assegnazioni": 2,
+    "bozze": 1,
+    "duplicati": 0,
+    "revoca": "PASS"
+  },
+  "recuperi_sintetici": 12,
+  "schema_autorizzato": [
+    "tanggo_clienti",
+    "tanggo_licenze",
+    "licenze_schedina",
+    "accessi_commerciali_schedina"
+  ],
+  "stripe": {
+    "modalita": "live",
+    "charges_enabled": true,
+    "payouts_enabled": true,
+    "verifica": "sola lettura"
+  },
+  "pagamenti_reali_collaudo": 0,
+  "limite": "Nessuna nuova cattura reale per SKU Schedina; enti non contattati.",
+  "impronte_log": {
+    "php": "220353fab3649be91d864465e8d8d2b55a265016edd4672c510818dd358c6762",
+    "node": "5c494062df950b883f109cbc3a39d5d847831a2bfbdde31ce02d92b0a4856e8b",
+    "browser_id": "2356ec9bc22f57804a9ebc7b25134868511e75fec0ab1bd578db9f465e2427f1",
+    "recupero": "8d053dbdb0c114ad5134738773aaca35ff01f7e6f739b85dc7acfc6f04081763"
+  }
+}

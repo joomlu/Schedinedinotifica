@@ -18,6 +18,9 @@
             <div class="d-flex flex-wrap gap-2">
                 <a href="{{ route('help.general') }}" class="btn btn-light">Torna al centro assistenza</a>
                 <a href="{{ route('help.print', ['section' => 'modules', 'module' => $module['slug']]) }}" target="_blank" class="btn btn-primary">Stampa questo modulo</a>
+                @if($module['slug'] === 'tanggo-id')
+                    <a href="https://id.tanggo.software/manuale" target="_blank" rel="noopener" class="btn btn-light">Manuale completo Tanggo ID <span class="visually-hidden">(nuova scheda)</span></a>
+                @endif
                 @if(!empty($module['route']) && \Illuminate\Support\Facades\Route::has($module['route']))
                     <a href="{{ route($module['route']) }}" class="btn btn-light">{{ $module['cta'] ?? 'Apri modulo' }}</a>
                 @endif
