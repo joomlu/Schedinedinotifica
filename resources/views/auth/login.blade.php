@@ -28,7 +28,11 @@
                 <p class="sn-login-eyebrow">La tua area di lavoro</p>
                 <h1 id="sn-login-title">SchedinaNotifica</h1>
                 <p class="sn-login-intro">Accedi a SchedinaNotifica e riprendi la gestione della tua struttura.</p>
-                <form id="accesso" action="{{ route('login') }}" method="POST" tabindex="-1">
+                @if(config('tanggo_commercio.enabled'))
+                                    <p><a class="btn btn-outline-primary w-100" href="{{ route('cliente-tanggo.entra') }}">Accedi con il tuo account Tanggo</a></p>
+                                    <p class="text-muted">Per gli acquisti online Schedina con Tanggo ID incluso: stessa identità e recupero password nel tuo account Tanggo.</p>
+                                    @endif
+                                    <form id="accesso" action="{{ route('login') }}" method="POST" tabindex="-1">
                     @csrf
                     <div class="sn-login-field">
                         <label for="login">Nome di accesso o email <span aria-hidden="true">*</span></label>

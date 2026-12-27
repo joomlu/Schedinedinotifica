@@ -39,9 +39,9 @@ class RegistrazioneStrutturaController extends Controller
                 $payload['logo'] = 'storage/'.$request->file('logo')->store('uploads/loghi', 'public');
             }
 
-            return Struttura::create($payload + ['proprietario_id' => $owner->id, 'attiva' => false]);
+            return Struttura::create($payload + ['proprietario_id' => $owner->id] + app(\App\Services\TanggoCommercio::class)->servizioNuovaStruttura($owner->id));
         });
 
-        return redirect()->route('struttura.edit', ['sid' => $s->id])->with('success', 'Struttura registrata. Attivazione del servizio riservata all’amministrazione.');
+        return redirect()->route('struttura.edit', ['sid' => $s->id])->with('success', $s->attiva ? 'Struttura registrata e attivata nel tuo abbonamento.' : 'Struttura registrata. Attivazione del servizio riservata all’amministrazione.');
     }
 }

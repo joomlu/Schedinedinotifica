@@ -112,6 +112,7 @@ class GestioneOperativaController extends Controller
     public function updateMyPassword(Request $request)
     {
         $user = $request->user();
+        if (app(\App\Services\TanggoCommercio::class)->cliente($user)) return redirect()->away(config('tanggo_commercio.origin').'/password/forgot');
         $data = $request->validate([
             'current_password' => ['required', 'string'],
             'password' => ['required', 'string', 'min:8', 'confirmed'],

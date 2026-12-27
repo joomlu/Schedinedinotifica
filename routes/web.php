@@ -54,6 +54,10 @@ use Illuminate\Support\Facades\Route;
 
 Auth::routes();
 
+Route::get('/acquista/{piano}', [\App\Http\Controllers\ClienteTanggoController::class, 'acquista'])->name('site.acquista');
+Route::get('/cliente-tanggo/entra', [\App\Http\Controllers\ClienteTanggoController::class, 'entra'])->name('cliente-tanggo.entra');
+Route::get('/cliente-tanggo/ritorno', [\App\Http\Controllers\ClienteTanggoController::class, 'ritorno'])->name('cliente-tanggo.ritorno');
+
 Route::get('/', [PublicSiteController::class, 'home'])->name('site.home');
 Route::get('/moduli', fn () => app(PublicSiteController::class)->page('moduli'))->name('site.moduli');
 Route::get('/ampliamenti', fn () => app(PublicSiteController::class)->page('ampliamenti'))->name('site.ampliamenti');

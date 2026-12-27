@@ -103,6 +103,10 @@ class LoginController extends Controller
 
     public function logout(Request $request)
     {
+        if ($request->session()->has('tanggo_sessione')) {
+            try { app(\App\Services\TanggoCommercio::class)->remoto('esci', ['sessione' => $request->session()->get('tanggo_sessione')]); }
+            catch (\Throwable $e) { /* Il logout locale deve restare disponibile durante un guasto remoto. */ }
+        }
         app(AccessoOperativoService::class)->close($request->user(), $request);
 
         return $this->performLogout($request);
