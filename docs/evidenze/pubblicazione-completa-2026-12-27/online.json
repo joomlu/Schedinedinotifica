@@ -1,0 +1,94 @@
+{
+  "stato": "ONLINE_ACCETTATO",
+  "data": "2026-12-27T20:00:24.099024+00:00",
+  "applicativi": {
+    "schedina": "42ee7e0149b9273cdad03865120be1132cfd6498",
+    "tanggo_id": "5dd52d3e3beab1d82b42e3964ac97d2a49786de4"
+  },
+  "prove": {
+    "php": 103,
+    "asserzioni": 898,
+    "node_vm": 199,
+    "node_runtime_destinatario": 199,
+    "browser_online": [
+      1440,
+      768,
+      390
+    ],
+    "browser_isolati": 6,
+    "recuperi": 14
+  },
+  "backup": {
+    "mariadb_tabelle": 77,
+    "sqlite": 11,
+    "archivio_cifrato_byte": 497794672,
+    "file_letti_decifratura": 6817,
+    "custodia_esterna": "verificata dopo consenso esplicito"
+  },
+  "online": {
+    "vendita_pubblica_quattro_piani": true,
+    "manuale_id_conservato": true,
+    "esito": "PASS",
+    "login": "account demo esistente",
+    "checks": [
+      {
+        "width": 1440,
+        "dashboard_accessi": 9,
+        "manuale_integrato": true,
+        "ingresso_unico": true,
+        "hotel": 94,
+        "ritorno": true,
+        "overflow": false
+      },
+      {
+        "width": 768,
+        "dashboard_accessi": 9,
+        "manuale_integrato": true,
+        "ingresso_unico": true,
+        "hotel": 94,
+        "ritorno": true,
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "dashboard_accessi": 9,
+        "manuale_integrato": true,
+        "ingresso_unico": true,
+        "hotel": 94,
+        "ritorno": true,
+        "overflow": false
+      }
+    ],
+    "checkin_aperto": true,
+    "logout_condiviso": true,
+    "sessione_id_revocata": true,
+    "errori_js": 0,
+    "password_modificate": false,
+    "inviti_creati": 0,
+    "pagamenti": 0
+  },
+  "collegamento": {
+    "esito": "PASS",
+    "piani": [
+      "TSN-SOLO-ANNUALE",
+      "TSN-DUO-ANNUALE",
+      "TSN-MULTI-ANNUALE",
+      "TSN-STRUTTURE-ANNUALE"
+    ],
+    "preflight_https_reale": true,
+    "credenziale_coerente_e_separata": true,
+    "sessione_inesistente_rifiutata": true,
+    "scritture": 0,
+    "pagamenti": 0
+  },
+  "pagamenti_reali_collaudo": 0,
+  "credenziali_precedenti": "conservate",
+  "servizi": "tre attivi",
+  "barriere": "aperte",
+  "impronte_log": {
+    "node_vm": "b86875a3cf79bb6430a2caa587ae2ffaf7fe3054637af5046c26084d0bbab60f",
+    "node_destinatario": "7f8e059e44be5ad41eaacdf6ae15dd233e7494af27db7246eca4cb16e74e5028",
+    "browser": "bb114e7485b6856eaae1d2ee5d8a714a336806b797afa126d5b5c2db144623fe",
+    "accettazione": "5ff176fca1fb9832420a6e50184db6a488e7448e5c1970cf0d75d7ad5548fd79"
+  }
+}
