@@ -1,0 +1,295 @@
+[
+  {
+    "prova": 1,
+    "totale_ms": 1852,
+    "interfaccia_ms": 1804,
+    "contesto": [
+      {
+        "ms": 106,
+        "inizio": 1250
+      },
+      {
+        "ms": 115,
+        "inizio": 1357
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/style.css",
+        "inizio": 444,
+        "fine": 449,
+        "ms": 6
+      },
+      {
+        "url": "/ui/schedina-theme.css",
+        "inizio": 444,
+        "fine": 453,
+        "ms": 9
+      },
+      {
+        "url": "/ui/fonts/open-sans-latin.woff2",
+        "inizio": 444,
+        "fine": 454,
+        "ms": 10
+      },
+      {
+        "url": "/contesto-ricezione.mjs",
+        "inizio": 444,
+        "fine": 454,
+        "ms": 10
+      },
+      {
+        "url": "/documento-bozza.mjs",
+        "inizio": 444,
+        "fine": 455,
+        "ms": 12
+      },
+      {
+        "url": "/eccezioni-operatore.mjs",
+        "inizio": 444,
+        "fine": 455,
+        "ms": 11
+      },
+      {
+        "url": "/app.mjs",
+        "inizio": 444,
+        "fine": 457,
+        "ms": 13
+      },
+      {
+        "url": "/soggiorni-ricezione.mjs",
+        "inizio": 444,
+        "fine": 459,
+        "ms": 15
+      },
+      {
+        "url": "/logo-tanggo-icon.png",
+        "inizio": 444,
+        "fine": 623,
+        "ms": 179
+      },
+      {
+        "url": "/ui/vendor/flatpickr.min.css",
+        "inizio": 444,
+        "fine": 459,
+        "ms": 15
+      },
+      {
+        "url": "/ui/vendor/flatpickr-it.js",
+        "inizio": 444,
+        "fine": 702,
+        "ms": 258
+      },
+      {
+        "url": "/ui/vendor/flatpickr.min.js",
+        "inizio": 444,
+        "fine": 807,
+        "ms": 363
+      },
+      {
+        "url": "/ocr/tesseract.min.js",
+        "inizio": 444,
+        "fine": 908,
+        "ms": 464
+      },
+      {
+        "url": "/geo/jquery.min.js",
+        "inizio": 444,
+        "fine": 1156,
+        "ms": 712
+      },
+      {
+        "url": "/geo/select2.full.min.js",
+        "inizio": 444,
+        "fine": 1247,
+        "ms": 803
+      },
+      {
+        "url": "/ui/avvio.mjs",
+        "inizio": 487,
+        "fine": 626,
+        "ms": 139
+      },
+      {
+        "url": "/ui/schedina-shell.mjs",
+        "inizio": 487,
+        "fine": 672,
+        "ms": 185
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1250,
+        "fine": 1356,
+        "ms": 106
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1357,
+        "fine": 1472,
+        "ms": 115
+      },
+      {
+        "url": "/gruppo-ospite-client.mjs",
+        "inizio": 1473,
+        "fine": 1478,
+        "ms": 6
+      },
+      {
+        "url": "/ui/dialoghi.mjs",
+        "inizio": 1473,
+        "fine": 1481,
+        "ms": 9
+      },
+      {
+        "url": "/document-save.mjs",
+        "inizio": 1473,
+        "fine": 1478,
+        "ms": 6
+      },
+      {
+        "url": "/checkin-gruppo-ricezione.mjs",
+        "inizio": 1473,
+        "fine": 1479,
+        "ms": 6
+      },
+      {
+        "url": "/archive-client.mjs",
+        "inizio": 1473,
+        "fine": 1481,
+        "ms": 8
+      },
+      {
+        "url": "/scheda-italiana.mjs",
+        "inizio": 1473,
+        "fine": 1481,
+        "ms": 8
+      },
+      {
+        "url": "/session-guard.mjs",
+        "inizio": 1473,
+        "fine": 1531,
+        "ms": 58
+      },
+      {
+        "url": "/document-store.mjs",
+        "inizio": 1473,
+        "fine": 1484,
+        "ms": 11
+      },
+      {
+        "url": "/arrivals.mjs",
+        "inizio": 1473,
+        "fine": 1484,
+        "ms": 11
+      },
+      {
+        "url": "/schedina-catalogs.mjs",
+        "inizio": 1473,
+        "fine": 1485,
+        "ms": 12
+      },
+      {
+        "url": "/visual-review.mjs",
+        "inizio": 1473,
+        "fine": 1487,
+        "ms": 14
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1473,
+        "fine": 1486,
+        "ms": 13
+      },
+      {
+        "url": "/geo/geo-italia.mjs",
+        "inizio": 1473,
+        "fine": 1492,
+        "ms": 19
+      },
+      {
+        "url": "/schedina-ricezione.mjs",
+        "inizio": 1473,
+        "fine": 1491,
+        "ms": 18
+      },
+      {
+        "url": "/document-ocr.mjs",
+        "inizio": 1479,
+        "fine": 1492,
+        "ms": 13
+      },
+      {
+        "url": "/checkin-gruppo.mjs",
+        "inizio": 1479,
+        "fine": 1493,
+        "ms": 14
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 1479,
+        "fine": 1497,
+        "ms": 18
+      },
+      {
+        "url": "/ui/calendario.mjs",
+        "inizio": 1479,
+        "fine": 1541,
+        "ms": 62
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1479,
+        "fine": 1497,
+        "ms": 18
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 1481,
+        "fine": 1496,
+        "ms": 15
+      },
+      {
+        "url": "/portale-ricezione.mjs",
+        "inizio": 1487,
+        "fine": 1497,
+        "ms": 9
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 1489,
+        "fine": 1504,
+        "ms": 16
+      },
+      {
+        "url": "/geo/once.mjs",
+        "inizio": 1492,
+        "fine": 1500,
+        "ms": 8
+      },
+      {
+        "url": "/geo/transport.mjs",
+        "inizio": 1493,
+        "fine": 1504,
+        "ms": 12
+      },
+      {
+        "url": "/contatti-ospite.mjs",
+        "inizio": 1497,
+        "fine": 1502,
+        "ms": 5
+      },
+      {
+        "url": "/geo/nazioni.mjs",
+        "inizio": 1505,
+        "fine": 1507,
+        "ms": 2
+      },
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1580,
+        "fine": 1687,
+        "ms": 107
+      }
+    ]
+  }
+]

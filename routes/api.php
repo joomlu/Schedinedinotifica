@@ -35,3 +35,8 @@ Route::post('/access/v1/checkin', [\App\Http\Controllers\AccessImportazioneContr
 // Stesse credenziali e stesse revoche dell'importazione; nessun dato degli ospiti.
 Route::post('/access/v1/profilo', [\App\Http\Controllers\AccessImportazioneController::class, 'profiloAccess'])
     ->middleware(\App\Http\Middleware\AutenticaAccess::class);
+
+Route::prefix('access/v1/sessione')->withoutMiddleware('throttle:api')->middleware([\App\Http\Middleware\AutenticaAccessPortale::class, 'throttle:600,1'])->group(function () {
+    Route::post('/scambia', [\App\Http\Controllers\AccessPortaleController::class, 'scambia']);
+    Route::post('/verifica', [\App\Http\Controllers\AccessPortaleController::class, 'verifica']);
+});

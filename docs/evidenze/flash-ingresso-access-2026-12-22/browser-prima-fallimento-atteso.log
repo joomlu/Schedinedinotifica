@@ -1,0 +1,20 @@
+(node:1172) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: La pagina non deve essere oscurata durante il caricamento
+
+1 !== 0
+
+    at file:///Users/jorgeluccitelli/.codex/worktrees/access-schedine-20261220/tanggo-access/tests/ui-schedina-integrazione.mjs:19:659 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.14.0

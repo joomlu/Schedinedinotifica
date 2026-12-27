@@ -1,0 +1,50 @@
+{
+  "data": "2026-12-20",
+  "stato": "candidato parallelo collaudato, non pubblicato",
+  "repository": {
+    "schedine": {
+      "base": "8fb01d85bf27a77221125d9a4e262e98fdd36492",
+      "ramo": "codex/access-integrazione-parallela",
+      "sorgenti": {
+        "app/Http/Controllers/AccessPortaleController.php": "6c77abd0debee53ca9ed9a0160f07c1fceadbeb2bb3fb580936d55fa2c2eb840",
+        "app/Http/Controllers/Superadmin/AccessModuloController.php": "9691729091fafd98ea211b98398f30c2ad13da5af779c4788f83f953a1c12a59",
+        "app/Http/Middleware/AutenticaAccess.php": "9049a36ea7eee863717d6ec8338d553f3e4609a70ec8a0f71607097c6dfb69a8",
+        "app/Http/Middleware/AutenticaAccessPortale.php": "642a4bbd0f7809365a76c8a8a9d9f00bd97aca56eef13315456a0d7867945632",
+        "app/Providers/EventServiceProvider.php": "6edf96e464b37cbadd28dca43fe51159665e8030fa05178e07389a4fb3451639",
+        "app/Services/AccessModulo.php": "3c0f14e50cd55926d5967c5a83bb98d94c27e48e3d2cc56c69960f2e9f0ad026",
+        "app/Services/AccessSessioni.php": "d0d9db708259814d8f40debc79b9b9a1913ded8943e5abb3d7120e6c47f63529",
+        "config/access.php": "7a04f6d123aec9a8b2e4b88d45ac61ca694f57016c11f393af484ea73497806c",
+        "database/migrations/2026_12_20_120000_create_access_abilitazioni_table.php": "63e6585948c28fc7dd652a8c219c334f790b2867be99dbf4a4f2046c7590cdcd",
+        "resources/views/access/index.blade.php": "14760ed16a6f63ec37c9ce2af2d2a765a02d9d56ced744c212b64288b9152486",
+        "resources/views/layouts/sidebar.blade.php": "8c7b862c9baf8f62369ff4332dc459aaa1f6aa16cf604e38e1670ed2c8b1ceda",
+        "resources/views/superadmin/access/index.blade.php": "4dce74bc39477c35867746218f6593081aec3382306a4eec5f3dc239babfa9e3",
+        "routes/api.php": "ad69bd9ee247d16e74eb1f459b18deeb22540457a5d9e12c1dcd1aa4c3084a7c",
+        "routes/web.php": "e9107de891059cb2750fa7b8a7dc770968e6085ee4a102bc613a6758d92a4104",
+        "scripts/development/templates/TestingEnvironment.php": "42ca07df53074eda8c677b89657f6836939570d4d1927aae3826f42da4e98615",
+        "scripts/development/templates/run-isolato.py": "6d6d6394707342847620affae4e980d56a12a369f1b55ad21deeb608daba234f",
+        "tests/Feature/AccessPortaleTest.php": "ba8f705729be5aeb25d71c049108d5e0bc0448b2e46e48e6ed3769914ce67e0f",
+        "tests/Feature/access-portale.playwright.spec.js": "f707e7400a0937bb0c8047013f458039ddca036d1948b2d1ac853480723178b7",
+        "tests/Isolation/access-circuito.js": "f389f7fe79f92e8805255b457f4eaed44c1d3f65a52f17e1aec94cfe8703adf0",
+        "tests/Isolation/access-portale-fixtures.php": "38777bb73ac6afb6d856bb6f344b2ef427df55bd95fb8333bc252519e33d62ba"
+      }
+    },
+    "access": {
+      "base": "9e99a64ede5afbe3fef61f106faf6e23bc4304be",
+      "ramo": "codex/schedine-integrazione-parallela",
+      "sorgenti": {
+        "dist/contesto-ricezione.mjs": "140495474d799e2a9c68dd29976b29284337d5e35eeeea90f315591aa55cda1a",
+        "dist/documento-bozza.mjs": "859d53965b239a35886d092bf618f8ffbdb51ccdaa20ef6a084d0f67d2accc7d",
+        "dist/schedina-ricezione.mjs": "4b3e4d3249262f71c7ad0ec9002b99477f61b0326c9bdc166ac02aa71ed1419b",
+        "selfie/directory-schema.sql": "48be9db664c9650a43cf35e8cd980181dde18ea3841c963aea48789c643ae44e",
+        "selfie/directory.mjs": "d09dd83bd71e1b48d2c317913086663c147bab119bf6527a710102b289d15714",
+        "selfie/multitenant.mjs": "14215180eced6931b636e946e7a3dfc44769c24cddd0d7cf84d24de2c0d4cbd1",
+        "selfie/pilot.mjs": "2e37c6cb9e07af5e1990a89fbd3e7c496c676c2f2430203a450a1eba0f27003d",
+        "selfie/schedina-accesso.mjs": "a989028f1d632dbb2e395c0a6d4339765b9ca48aba10af640306ed0d5532c60f",
+        "selfie/server-multitenant.mjs": "469cb7c81df4e3bbda89a963eecaac004cdcf26b7495f7abd6f7e707b1d26a2a",
+        "selfie/session.mjs": "191aff8bb4ed7d56e4e81c52e084bbaab22948aa24d002e5d0d2e2dd43229b36",
+        "tests/schedina-accesso.test.mjs": "bf43f315a70b1d4f7e0841c9bbe437f187f36bf6fa1082e51f4ff2e741fcddb3",
+        "tests/ui-schedina-integrazione.mjs": "8e231db9094d25761eeee5c372cb2fc805104f63b1a5f7129f2c59a2ff46c6ad"
+      }
+    }
+  }
+}

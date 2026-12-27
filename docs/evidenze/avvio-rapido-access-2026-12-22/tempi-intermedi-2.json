@@ -1,0 +1,269 @@
+[
+  {
+    "prova": 1,
+    "totale_ms": 1635,
+    "interfaccia_ms": 1597,
+    "contesto": [
+      {
+        "ms": 102,
+        "inizio": 1101
+      },
+      {
+        "ms": 120,
+        "inizio": 1204
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1364,
+        "fine": 1468,
+        "ms": 104
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1326,
+        "fine": 1328,
+        "ms": 2
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1204,
+        "fine": 1325,
+        "ms": 120
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1101,
+        "fine": 1203,
+        "ms": 102
+      },
+      {
+        "url": "/geo/select2.full.min.js",
+        "inizio": 453,
+        "fine": 1098,
+        "ms": 645
+      },
+      {
+        "url": "/geo/jquery.min.js",
+        "inizio": 453,
+        "fine": 1040,
+        "ms": 587
+      },
+      {
+        "url": "/ocr/tesseract.min.js",
+        "inizio": 453,
+        "fine": 895,
+        "ms": 442
+      },
+      {
+        "url": "/ui/vendor/flatpickr-it.js",
+        "inizio": 453,
+        "fine": 799,
+        "ms": 346
+      },
+      {
+        "url": "/ui/vendor/flatpickr.min.js",
+        "inizio": 453,
+        "fine": 701,
+        "ms": 249
+      },
+      {
+        "url": "/logo-tanggo-icon.png",
+        "inizio": 453,
+        "fine": 605,
+        "ms": 152
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 453,
+        "fine": 538,
+        "ms": 85
+      },
+      {
+        "url": "/geo/nazioni.mjs",
+        "inizio": 453,
+        "fine": 529,
+        "ms": 77
+      }
+    ]
+  },
+  {
+    "prova": 2,
+    "totale_ms": 1840,
+    "interfaccia_ms": 1831,
+    "contesto": [
+      {
+        "ms": 101,
+        "inizio": 1354
+      },
+      {
+        "ms": 115,
+        "inizio": 1456
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1603,
+        "fine": 1714,
+        "ms": 111
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1571,
+        "fine": 1577,
+        "ms": 6
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1456,
+        "fine": 1571,
+        "ms": 115
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1354,
+        "fine": 1455,
+        "ms": 101
+      },
+      {
+        "url": "/geo/select2.full.min.js",
+        "inizio": 713,
+        "fine": 1352,
+        "ms": 638
+      },
+      {
+        "url": "/geo/jquery.min.js",
+        "inizio": 713,
+        "fine": 1294,
+        "ms": 580
+      },
+      {
+        "url": "/ocr/tesseract.min.js",
+        "inizio": 713,
+        "fine": 1155,
+        "ms": 442
+      },
+      {
+        "url": "/ui/vendor/flatpickr-it.js",
+        "inizio": 713,
+        "fine": 1056,
+        "ms": 343
+      },
+      {
+        "url": "/logo-tanggo-icon.png",
+        "inizio": 713,
+        "fine": 958,
+        "ms": 245
+      },
+      {
+        "url": "/ui/vendor/flatpickr.min.js",
+        "inizio": 713,
+        "fine": 859,
+        "ms": 146
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 713,
+        "fine": 792,
+        "ms": 79
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 713,
+        "fine": 782,
+        "ms": 69
+      }
+    ]
+  },
+  {
+    "prova": 3,
+    "totale_ms": 1961,
+    "interfaccia_ms": 1948,
+    "contesto": [
+      {
+        "ms": 190,
+        "inizio": 1380
+      },
+      {
+        "ms": 108,
+        "inizio": 1571
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1708,
+        "fine": 1825,
+        "ms": 117
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1679,
+        "fine": 1681,
+        "ms": 2
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1571,
+        "fine": 1679,
+        "ms": 108
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1380,
+        "fine": 1570,
+        "ms": 190
+      },
+      {
+        "url": "/geo/jquery.min.js",
+        "inizio": 709,
+        "fine": 1371,
+        "ms": 662
+      },
+      {
+        "url": "/geo/select2.full.min.js",
+        "inizio": 709,
+        "fine": 1272,
+        "ms": 563
+      },
+      {
+        "url": "/ocr/tesseract.min.js",
+        "inizio": 709,
+        "fine": 1175,
+        "ms": 466
+      },
+      {
+        "url": "/ui/vendor/flatpickr-it.js",
+        "inizio": 709,
+        "fine": 1075,
+        "ms": 366
+      },
+      {
+        "url": "/logo-tanggo-icon.png",
+        "inizio": 708,
+        "fine": 975,
+        "ms": 267
+      },
+      {
+        "url": "/ui/vendor/flatpickr.min.js",
+        "inizio": 708,
+        "fine": 864,
+        "ms": 156
+      },
+      {
+        "url": "/geo/once.mjs",
+        "inizio": 708,
+        "fine": 781,
+        "ms": 73
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 708,
+        "fine": 781,
+        "ms": 73
+      }
+    ]
+  }
+]

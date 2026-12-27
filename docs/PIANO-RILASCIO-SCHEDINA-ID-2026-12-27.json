@@ -1,0 +1,60 @@
+{
+  "stato": "CANDIDATO_COLLAUDATO_SCHEMA_PRODUTTIVO_IN_ATTESA_DI_APPROVAZIONE",
+  "fase": 1,
+  "obiettivo": "Pubblicare Schedina con ingresso integrato Tanggo ID e correzioni di dicembre, conservando commercio ID corrente",
+  "basi": {
+    "schedina": "8fb01d85bf27a77221125d9a4e262e98fdd36492",
+    "tanggo_id": "c85b960184ec9bfd206abe429778e56ffc9436c4",
+    "id_online_applicativo": "3e2651caa740f87c1ed614d82329da9b41ecc861"
+  },
+  "migrazione_schedina": "database/migrations/2026_12_20_120000_create_access_abilitazioni_table.php",
+  "nuove_tabelle_schedina": [
+    "access_abilitazioni",
+    "access_abilitazioni_eventi"
+  ],
+  "nuove_tabelle_id": [
+    "identita_schedina"
+  ],
+  "strutture_da_abilitare": [
+    9,
+    10,
+    11,
+    12,
+    94,
+    95,
+    96
+  ],
+  "configurazione_schedina": [
+    "ACCESS_PORTAL_ENABLED",
+    "ACCESS_PORTAL_ORIGIN",
+    "ACCESS_PORTAL_ISSUER",
+    "ACCESS_PORTAL_TOKEN_HASH"
+  ],
+  "configurazione_id": [
+    "TANGGO_SCHEDINA_SSO_ORIGIN",
+    "TANGGO_SCHEDINA_SSO_TOKEN"
+  ],
+  "condizioni": [
+    "Approvazione specifica della migrazione secondo Maestro",
+    "Commit finali e revisione dei delta; conservare i nove HTML online già inclusi",
+    "Preflight aggiornato di runtime, spazio, baseline e servizi",
+    "Checkpoint fresco cifrato e prova di ripristino indipendente; segreti e backup fuori Git",
+    "Qualifica del recupero coordinato codice/configurazioni/cache per le due applicazioni",
+    "Barriera e guardiano indipendente; nessuna nuova scrittura durante la finestra",
+    "Applicare soltanto la migrazione dichiarata; preservare APP_KEY e connessioni precedenti",
+    "Preservare configurazioni Stripe/PayPal, account, password e documenti",
+    "Accettazione privata e poi HTTPS/browser; riapertura solo dopo esiti attesi",
+    "Recupero senza cancellare nuove identità, bozze o dati accettati; nessun migrate:fresh/down o restore cieco"
+  ],
+  "fase_successiva": {
+    "obiettivo": "Registrazione/acquisto Schedina e due licenze annuali collegate",
+    "regola": "Schedina include Tanggo ID; Tanggo ID autonomo non include Schedina",
+    "stato": "DA_IMPLEMENTARE_DOPO_PUBBLICAZIONE_FASE_1",
+    "riuso": [
+      "registrazione e conferma email",
+      "recupero password e attivazione monouso",
+      "carrello e provider esistenti",
+      "registro vendite e notifiche"
+    ]
+  }
+}

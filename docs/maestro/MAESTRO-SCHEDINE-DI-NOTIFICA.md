@@ -1,5 +1,78 @@
 # MAESTRO — SCHEDINE DI NOTIFICA
 
+## Preparazione rilascio integrato Schedina e Tanggo ID — 27 dicembre 2026
+
+**CANDIDATI RICONCILIATI; NON PUBBLICATI.** Mandato di pubblicazione e successivo circuito commerciale ricevuto. Recuperato il candidato federato di dicembre e integrato col Tanggo ID corrente senza perdere recupero password, pagamenti o Cestino; corretto il passaggio dal gateway del nuovo dominio.100PHP/1.184asserzioni,166Node e tre browser per ciascuna UI positivi nel perimetro; circuito congiunto corrente2hotel/2bozze/0duplicati positivo. Sei browser Schedina/sito pubblico e tre browser attraverso gateway ID finali positivi. Schema specifico ancora da approvare: due tabelle Laravel di abilitazione e `identita_schedina` in ID; nessuna mutazione produttiva. [Rapporto e condizioni di pubblicazione](../RILASCIO-INTEGRATO-SCHEDINA-ID-2026-12-27.md). Schedina include ID con due licenze, ID autonomo una; automatismo commerciale da implementare dopo la pubblicazione richiesta. **BASELINE IN AUDIT invariata.**
+
+
+## Tanggo ID — nuova identità e dominio, 23 dicembre 2026
+
+Riferimenti commerciali aggiornati al nome Tanggo ID e al nuovo dominio. Candidato federato locale e produzione applicativa restano distinti. [Perimetro e documentazione](../TANGGO-ID-2026-12-23.md). **BASELINE IN AUDIT invariata.**
+
+## Tanggo Access nel sito SchedinaNotifica — 22 dicembre 2026
+
+**CONTENUTI NELLA DEMO PRIVATA; NON PUBBLICATO.** Aggiunti richiamo Home, sezione documenti in Funzionalità, requisiti/abilitazione in Servizi e interesse Access in Contatti/CRM. Percorso acquisizione → controllo dei dati → soggiorno/componenti → bozza, invito e ritorno al gestionale; modulo opzionale e autonomia dei prodotti conservati. Concetti e HTML precedenti verificati invariati salvo aggiunte/spazi tra tag; catalogo precedente, tariffe, CSS e JavaScript conservati. Schermata autentica con soli dati sintetici, stile prodotto esistente. VM ufficiale: **38 PHP / 745 asserzioni**, build/GEO/23 rifiuti e tre Chromium finali a 1440/768/390 positivi; zero overflow/errori JavaScript nel campione, otto impronte Mac/VM identiche. Demo aggiornata senza riavvio, trasmissioni o modifica produttiva. [Contenuti, prove e limiti](../SITO-INTEGRAZIONE-ACCESS-2026-12-22.md). **BASELINE IN AUDIT invariata.**
+
+## Clessidra Tanggo per l’attesa — 22 dicembre 2026
+
+**SOLA UI, DEMO PRIVATA AGGIORNATA.** Clessidra SVG originale integrata nello stato iniziale: stesso tratto 1,5 arrotondato delle icone, bordeaux #8c1d2c e fondo crema esistenti, sabbia che si svuota/riempie e rotazione ciclica. Marchio Tanggo, testo di stato accessibile, SVG decorativo; animazione disattivata con prefers-reduced-motion. Nessuna nuova libreria, richiesta di rete, durata minima o ritardo artificiale. In caso di errore il messaggio esistente sostituisce anche l’icona. Due file statici del candidato/demo aggiornati senza riavvio, dati o pubblicazione. Chromium a 1440/768/390 positivo su apertura uniforme, menu, calendario, dialoghi e ritorno/revoca; colore e animazione effettivi, movimento ridotto e anteprima verificati; zero errori JavaScript/overflow. Diff positivo. Evidenze e anteprima in `docs/evidenze/clessidra-tanggo-2026-12-22/`. Produzione invariata. **BASELINE IN AUDIT invariata.**
+
+## Riduzione del tempo di apertura Access — 22 dicembre 2026
+
+**DEMO PRIVATA OTTIMIZZATA; NON PUBBLICATO.** Eliminata una rilettura del contesto usando la risposta autorizzata del POST; scaricamenti anticipati, preparazione dei moduli in parallelo e quattro librerie esistenti raccolte in un file riproducibile, senza variazioni di versione/licenze. Tre aperture reali prima/dopo: mediana dal clic all’interfaccia pronta **2.041 → 1.569 ms (−23,1%)**, campione locale senza garanzia produttiva. Apertura uniforme, menu e controlli d’accesso conservati. 122 Node, tre larghezze sintetiche e tre cicli HTTPS positivi; prima selezione automatica e richieste ridotte verificate, zero errori JavaScript/overflow, cinque impronte Mac/VM identiche. Nessun riavvio, dato reale o modifica produttiva. [Misure, intervento e limiti](../RIDUZIONE-TEMPO-APERTURA-ACCESS-2026-12-22.md). **BASELINE IN AUDIT invariata.**
+
+## Apertura uniforme di Access — 22 dicembre 2026
+
+**DEMO PRIVATA AGGIORNATA; NON PUBBLICATO.** Eliminata la comparsa a tempi diversi di ritorno, hotel e campi: stato iniziale dichiarato nell’HTML, poi presentazione unica dopo contesto, moduli, sezione e carattere pronti. Nessun nuovo oscuramento di una pagina già mostrata; intestazione compatta e menu approvati conservati. Chromium con tre risposte rallentate a 1440/768/390: zero interfacce parziali campionate, prima presentazione completa, un solo caricamento; errore sintetico del contesto gestito. 122 Node e tre cicli reali HTTPS positivi, zero errori JavaScript/overflow. Aggiornati soltanto file UI e controllo browser nelle copie parallele/demo, senza riavvio o dati reali. [Prove, perimetro e limiti](../APERTURA-UNIFORME-ACCESS-2026-12-22.md). Produzione invariata. **BASELINE IN AUDIT invariata.**
+
+## Intestazione Access compatta — 22 dicembre 2026
+
+**SOLA DISPOSIZIONE UI, DEMO PRIVATA AGGIORNATA.** Su richiesta del titolare eliminata la riga separata sotto l’intestazione: nome dell’hotel corrente nella barra superiore, quindi Torna a Schedine di Notifica accanto a Esci. Conservati collegamenti, uscita, selettore struttura, menu e controlli sessione. Due soli file statici del candidato parallelo Access aggiornati a caldo, nessun riavvio, dato o modifica produttiva. Chromium a 1440/768/390 positivo: ingresso senza oscuramenti/ricariche aggiuntive, menu, dialoghi, ritorno e revoca; zero overflow/errori JavaScript. Schermate desktop/mobile ispezionate, sintassi e controllo diff positivi. Evidenze in `docs/evidenze/header-access-compatto-2026-12-22/`. Nessuna pubblicazione. **BASELINE IN AUDIT invariata.**
+
+## Flash completo all’ingresso Access — 22 dicembre 2026
+
+**CORRETTO NELLA DEMO PRIVATA; NON PUBBLICATO.** Il modulo documenti oscurava l’intero HTML dopo la prima visualizzazione mentre attendeva la verifica della sessione. Rimossa soltanto l’istruzione di oscuramento iniziale; verifica, rifiuti e revoche invariati. Controllo prima/dopo con risposta sessione sintetica ritardata: prima un oscuramento rilevato, dopo zero e una sola richiesta del documento a 1440/768/390. Menu approvato invariato, sei icone e riga mobile conservate; 122 test Node e tre cicli sulle vere origini HTTPS positivi. Aggiornamento statico senza riavvio o cancellazione dati; produzione e codice originale Schedine invariati. [Causa, prove e limiti](../CORREZIONE-FLASH-INGRESSO-ACCESS-2026-12-22.md). **BASELINE IN AUDIT invariata.**
+
+## Correzioni UI e cicli ripetuti Access — 22 dicembre 2026
+
+**DEMO PRIVATA AGGIORNATA; NON PUBBLICATO.** Sei icone presenti dall’HTML iniziale, preferenza del menu anticipata e rimossa la ricarica automatica del primo contesto. Chiudi nell’intestazione stabile dei dialoghi Access; pulsanti leggibili nella sola pagina d’integrazione e collegamento del login coerente. Torna a Schedine mantiene la sessione; Esci porta al logout/login nativo, sostituendo la precedente destinazione dashboard. 122 test Node positivi, tre larghezze Chromium positive e tre cicli reali HTTPS senza seconda password; revoca 401, zero errori JavaScript/overflow. Corretto anche l’impilamento delle icone mobile rilevato visivamente. Dati e processi della demo conservati; moduli server del candidato verificati separatamente, interfaccia compatibile con il gateway già caricato. Nessuna email/trasmissione, modifica produttiva, migrazione o pubblicazione. [Perimetro, prove e limiti](../CORREZIONI-UI-E-CICLI-ACCESS-2026-12-22.md). **BASELINE IN AUDIT invariata.**
+
+## Demo riattivata, ritorno e uscita Access — 22 dicembre 2026
+
+**ACCESSO DI PROVA RIPRISTINATO E VERIFICATO; NON PUBBLICATO.** Demo del20dicembre scaduta e gateway fermo; VM Running ma SSH non raggiungibile, ripristinata con arresto ordinato e avviatore ufficiale, senza force. Nuova demo locale fino al29/12/2026 01:27 America/Argentina/Tucuman, due hotel e documento fittizi. Collegamento diretto alla pagina integrata dopo il login, account operatore e SuperAdmin verificati.
+
+Access parallelo: Torna a Schedine reso visibile come pulsante; Esci da Access invalida la sessione e torna alla dashboard del gestionale anche dopo revoca; il login Access propone il rientro da Schedine. Accesso/uscita autonomi conservati. **122test Node positivi**, tre browser sintetici a1440/768/390positivi; sulle vere origini HTTPS login, accesso unico, ritorno, uscita Access, logout Schedine e SuperAdmin positivi, vecchia sessione401 e zero errori JavaScript. Demo in VM ufficiale/norete con23rifiuti/build/GEO positivi; solo risorse sintetiche, produzione e checkout originali invariati. [Accesso aggiornato, comandi e prove](../RIPRISTINO-DEMO-E-RITORNO-2026-12-22.md). **BASELINE IN AUDIT invariata.**
+
+
+## Accesso dimostrativo all’integrazione — 20 dicembre 2026
+
+Su richiesta del titolare di vedere prima il funzionamento, demo privata disponibile sul Mac a `https://demo.schedinedinotifica.test:18443/login`, fino al20/12/2026 18:53 America/Argentina/Tucuman. Due hotel/account sintetici e un documento chiaramente fittizio; ingresso unico Schedine→Access e ritorno verificati nel browser sulle vere origini HTTPS, login200/TLS0 e zero errori JavaScript. VM ufficiale/namespace senza rete e risorse proprie, relay e tunnel solo loopback, sottodomini e cookie separati. Controlli identità e23rifiuti/build/GEO positivi. Codice candidato e servizi produttivi invariati; attivazione delle sette strutture resta pendente. [Accesso, account dimostrativi, durata e gestione](../ACCESSO-DEMO-INTEGRAZIONE-2026-12-20.md). **BASELINE IN AUDIT invariata.**
+
+
+## Abilitazione Access a tutte le strutture esistenti — richiesta del 20 dicembre 2026
+
+**MAESTRO AGGIORNATO; ATTIVAZIONE ONLINE PENDENTE.** Il titolare richiede Access per tutti i clienti attuali. Ricognizione produttiva READ ONLY: sette strutture attive, proprietari/operatori validi e servizi non scaduti:9HotelAmalfi,10AffittacamereCasaGori,11Amalfidream,12HOTELGIOIELLA e94/95/96demoTanggo. La richiesta comprende ora Rimini, precedentemente esclusa. Online resta Schedine`8fb01d85`/Access`20261126-documento-invito-bozza`, servizi attivi e checkout pulito; sola tabella `access_importazioni`, nuove abilitazioni assenti.
+
+Integrazione già implementata/collaudata nelle copie parallele, con accesso unico, lavoro verso bozze, autonomia dei prodotti e comandi SuperAdmin. Prima dell’estensione rafforzato il vincolo al proprietario nel trasporto automatico. Qualifica finale:118Node e34PHP/162asserzioni, build/GEO/23rifiuti e circuito2hotel/2check-in/0duplicati con tre browser positivi. Preparata operazione coordinata: due nuove tabelle Schedine di abilitazioni/eventi, tabella identità nella directory Access, configurazioni riservate e abilitazioni dei sette hotel; account/scadenze/pagamenti/documenti preesistenti preservati. Il Maestro impone migrazioni esplicitamente approvate; nessun DDL o rilascio implicito. [Perimetro esatto, gate e attivazione](../ABILITAZIONE-ACCESS-CLIENTI-2026-12-20.md) · [Integrazione collaudata](../INTEGRAZIONE-ACCESS-COLLAUDATA-2026-12-20.md). **BASELINE IN AUDIT invariata.**
+
+
+## Accesso e lavoro integrati Access — candidato parallelo collaudato, 20 dicembre 2026
+
+**IMPLEMENTATO E COLLAUDATO NELLE COPIE PARALLELE; NON ONLINE.** Accesso senza seconda password, identità limitata all’hotel verificato, menu sopra Clienti, ingresso documenti/check-in e ritorno alla bozza. Accesso autonomo di entrambi i prodotti conservato. Disponibilità iniziale per tutte le strutture, comandi del solo SuperAdmin globali/per hotel e registro delle variazioni; nessuna logica commerciale. Revoche, proprietario/servizio e codice monouso verificati; nessuna password o cookie nativo condiviso.
+
+VM ufficiale, candidato e risorse proprie senza rete: **86test PHP/1.030asserzioni positivi**, build/GEO e23rifiuti. Access **118test Node positivi**. Circuito congiunto reale su ricevente HTTP loopback isolato:2hotel/2bozze/2check-in completi, nessun duplicato, revoca locale e logout condiviso positivi; nessun invio enti. Tre Chromium Schedine e tre verifiche Chromium Access a1440/768/390positive; schermate sintetiche ispezionate. Diagnostici intermedi preservati, fixture corrette senza indebolire le guardie. Nuove tabelle delle abilitazioni/eventi soltanto nei DB effimeri, tabella identità soltanto nelle directory Access sintetiche. Copie originali e produzione invariate; nessun commit/push/deploy o dato reale. Runtime di prova chiusi, candidati conservati. [Consuntivo, limiti e ripresa](../INTEGRAZIONE-ACCESS-COLLAUDATA-2026-12-20.md) · [Manuale](../TANGGO-ACCESS-INTEGRATO.md). **BASELINE IN AUDIT invariata.**
+
+
+## Avvio integrazione parallela Access — 20 dicembre 2026
+
+Create copie Git autonome di Schedine e Access sotto le worktree Codex, su rami dedicati dalle basi main correnti, senza `.env` operativi o dati copiati. VM ufficiale avviata con volume cifrato e shell verificata; circa33GiB liberi. Nessuna sincronizzazione quotidiana, test Laravel, modifica applicativa, commit/push o operazione produttiva. Runtime paralleli, accesso unico e UI ancora da implementare. [Perimetro, basi e percorso](../AVVIO-INTEGRAZIONE-PARALLELA-2026-12-20.md). **BASELINE IN AUDIT invariata.**
+
+
+## Circuito commerciale Schedina e Tanggo ID — verifica diretta del 27 dicembre 2026
+
+**PARZIALE.** Tanggo ID è l’ex Access. Verificati main locale/GitHub e HEAD Schedina online `8fb01d85`; Tanggo ID locale/GitHub `c85b9601`, servito applicativo `3e2651ca` con catalogo/orchestrazione byte-identici. Servizi attivi, tre login HTTPS200. Collegamenti documentali effettivi94/95→proprietario61: profilo autenticato HTTP200, identificativi coerenti. Ritrovato candidato federato di dicembre nelle due worktree `access-schedine-20261220`, con modifiche non versionate: controller/sessioni/migration assenti online e dal main corrente; documenti del candidato dichiarano non pubblicato. Nove HTML commerciali Schedina online modificati fuori commit, preservati. Regola commerciale confermata: **Schedina include ID e genera due licenze; ID autonomo non include Schedina e genera una licenza**. Doppio rilascio commerciale non ancora dimostrato/implementato nelle fonti esaminate. [Evidenze, limiti e prosecuzione](../CIRCUITO-COMMERCIALE-TANGO-ID.md). Solo documentazione e verifiche remote osservazionali, nessun nuovo test applicativo, commit/push/deploy, modifica credenziali/schema/dati, email o pagamento. **BASELINE IN AUDIT invariata.**
+
+
 ## Access multiproprietario, lettori e bozze — 26 novembre 2026
 
 **PUBBLICATO ONLINE E VERIFICATO NEL PERIMETRO.** Ricevente API `337ca5aa`, PR67; componente indipendente Access `9b85db8b`, PR1–4, release `20261126-multiutente-v3`. Accessi personali e ruoli superamministratore/amministratore/proprietario/operatore; archivi separati per struttura, lettori assegnati al proprietario oppure fissati a un hotel, postazione browser e scelta destinazione prima dell'acquisizione. Profilo remoto autenticato verifica proprietario e struttura; credenziali API cifrate, revoche e contesti obsoleti gestiti. Identificativi canonici e autorizzazione prima dell'associazione impediscono alias di percorso e associazioni su scelte rifiutate.

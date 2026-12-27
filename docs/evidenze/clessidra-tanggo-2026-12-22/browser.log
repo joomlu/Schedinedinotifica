@@ -1,0 +1,3 @@
+(node:8528) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"browser":3,"larghezze":[1440,768,390],"apertura_uniforme":true,"interfacce_parziali":0,"errore_avvio_gestito":true,"accesso_unico":true,"ritorno":true,"uscita_con_revoca":true,"checkin":true,"errori_js":0,"overflow":0}

@@ -157,4 +157,16 @@ class CommercialContactTest extends TestCase
         $this->get('/contatti')->assertOk()->assertSee('Parliamo della')->assertSee('name="structure_type"', false);
         $this->get('/demo')->assertOk()->assertDontSee('data-demo-form', false)->assertSee('data-product-tour', false)->assertSee('href="/contatti#demo"', false);
     }
+    public function test_interesse_tanggo_access_preselezionato_e_registrato_nel_crm(): void
+    {
+        $this->get('/contatti?interesse=tanggo-access&motivo=demo')->assertOk()
+            ->assertSee('value="tanggo-access" selected', false)
+            ->assertSee('Tanggo ID · Documenti e check-in');
+        $response = $this->postJson('/contatti/richiesta', $this->payload([
+            'interest' => 'tanggo-access',
+        ]))->assertOk()->assertJsonPath('ok', true);
+        $lead = CrmLead::findOrFail($response->json('lead_id'));
+        $this->assertStringContainsString('Interesse richiesto: Tanggo ID · Documenti e check-in [tanggo-access]', $lead->messaggio);
+        $this->assertSame($lead->messaggio, $lead->activities()->sole()->descrizione);
+    }
 }

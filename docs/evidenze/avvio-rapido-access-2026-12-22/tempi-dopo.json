@@ -1,0 +1,269 @@
+[
+  {
+    "prova": 1,
+    "totale_ms": 1595,
+    "interfaccia_ms": 1547,
+    "contesto": [
+      {
+        "ms": 126,
+        "inizio": 1021
+      },
+      {
+        "ms": 129,
+        "inizio": 1147
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1314,
+        "fine": 1419,
+        "ms": 104
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1277,
+        "fine": 1279,
+        "ms": 2
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1147,
+        "fine": 1276,
+        "ms": 129
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1021,
+        "fine": 1146,
+        "ms": 126
+      },
+      {
+        "url": "/ocr/tesseract.min.js",
+        "inizio": 531,
+        "fine": 1017,
+        "ms": 486
+      },
+      {
+        "url": "/logo-tanggo-icon.png",
+        "inizio": 531,
+        "fine": 836,
+        "ms": 306
+      },
+      {
+        "url": "/ui/vendor/reception-vendor.js",
+        "inizio": 530,
+        "fine": 691,
+        "ms": 161
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 531,
+        "fine": 641,
+        "ms": 111
+      },
+      {
+        "url": "/checkin-gruppo.mjs",
+        "inizio": 531,
+        "fine": 641,
+        "ms": 110
+      },
+      {
+        "url": "/document-ocr.mjs",
+        "inizio": 531,
+        "fine": 641,
+        "ms": 110
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 531,
+        "fine": 631,
+        "ms": 100
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 531,
+        "fine": 609,
+        "ms": 78
+      }
+    ]
+  },
+  {
+    "prova": 2,
+    "totale_ms": 1569,
+    "interfaccia_ms": 1562,
+    "contesto": [
+      {
+        "ms": 106,
+        "inizio": 1083
+      },
+      {
+        "ms": 118,
+        "inizio": 1189
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1343,
+        "fine": 1449,
+        "ms": 106
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1307,
+        "fine": 1317,
+        "ms": 10
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1189,
+        "fine": 1307,
+        "ms": 118
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1083,
+        "fine": 1189,
+        "ms": 106
+      },
+      {
+        "url": "/ocr/tesseract.min.js",
+        "inizio": 736,
+        "fine": 1080,
+        "ms": 344
+      },
+      {
+        "url": "/logo-tanggo-icon.png",
+        "inizio": 736,
+        "fine": 979,
+        "ms": 243
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 736,
+        "fine": 917,
+        "ms": 181
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 736,
+        "fine": 917,
+        "ms": 181
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 736,
+        "fine": 916,
+        "ms": 181
+      },
+      {
+        "url": "/document-ocr.mjs",
+        "inizio": 736,
+        "fine": 916,
+        "ms": 181
+      },
+      {
+        "url": "/geo/transport.mjs",
+        "inizio": 736,
+        "fine": 907,
+        "ms": 171
+      },
+      {
+        "url": "/ui/vendor/reception-vendor.js",
+        "inizio": 735,
+        "fine": 872,
+        "ms": 137
+      }
+    ]
+  },
+  {
+    "prova": 3,
+    "totale_ms": 1484,
+    "interfaccia_ms": 1469,
+    "contesto": [
+      {
+        "ms": 192,
+        "inizio": 928
+      },
+      {
+        "ms": 105,
+        "inizio": 1121
+      }
+    ],
+    "risorse": [
+      {
+        "url": "/api/schedina/strutture",
+        "inizio": 1253,
+        "fine": 1357,
+        "ms": 104
+      },
+      {
+        "url": "/reader.mjs",
+        "inizio": 1227,
+        "fine": 1228,
+        "ms": 2
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 1121,
+        "fine": 1226,
+        "ms": 105
+      },
+      {
+        "url": "/api/contesto",
+        "inizio": 928,
+        "fine": 1120,
+        "ms": 192
+      },
+      {
+        "url": "/logo-tanggo-icon.png",
+        "inizio": 691,
+        "fine": 1063,
+        "ms": 372
+      },
+      {
+        "url": "/ocr/tesseract.min.js",
+        "inizio": 691,
+        "fine": 924,
+        "ms": 233
+      },
+      {
+        "url": "/contatti-ospite.mjs",
+        "inizio": 691,
+        "fine": 847,
+        "ms": 155
+      },
+      {
+        "url": "/ui/vendor/reception-vendor.js",
+        "inizio": 691,
+        "fine": 825,
+        "ms": 134
+      },
+      {
+        "url": "/document-duplicate-dialog.mjs",
+        "inizio": 691,
+        "fine": 818,
+        "ms": 126
+      },
+      {
+        "url": "/geo-comuni.mjs",
+        "inizio": 691,
+        "fine": 808,
+        "ms": 117
+      },
+      {
+        "url": "/checkin-gruppo.mjs",
+        "inizio": 691,
+        "fine": 808,
+        "ms": 117
+      },
+      {
+        "url": "/schedina-ricezione.mjs",
+        "inizio": 691,
+        "fine": 808,
+        "ms": 116
+      }
+    ]
+  }
+]
