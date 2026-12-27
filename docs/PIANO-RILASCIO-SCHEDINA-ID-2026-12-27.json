@@ -1,5 +1,5 @@
 {
-  "stato": "CANDIDATO_COLLAUDATO_SCHEMA_PRODUTTIVO_IN_ATTESA_DI_APPROVAZIONE",
+  "stato": "APPROVATO_DAL_TITOLARE_PREPARAZIONE_RILASCIO",
   "fase": 1,
   "obiettivo": "Pubblicare Schedina con ingresso integrato Tanggo ID e correzioni di dicembre, conservando commercio ID corrente",
   "basi": {
@@ -56,5 +56,26 @@
       "carrello e provider esistenti",
       "registro vendite e notifiche"
     ]
+  },
+  "approvazione": {
+    "schema": [
+      "access_abilitazioni",
+      "access_abilitazioni_eventi",
+      "identita_schedina"
+    ],
+    "strutture": [
+      9,
+      10,
+      11,
+      12,
+      94,
+      95,
+      96
+    ],
+    "github": {
+      "joomlu/Schedinedinotifica": "pubblico: codice/test/documentazione autorizzati",
+      "joomlu/tanggo-access": "privato: codice/test/documentazione autorizzati"
+    },
+    "fonte": "Conferma esplicita del titolare nella conversazione del 27 dicembre 2026"
   }
 }
