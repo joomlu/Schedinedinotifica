@@ -2,7 +2,7 @@
 
 ## Perimetro
 
-Candidato locale, non pubblicato. Richiesta del titolare: integrare il manuale completo di SchedinaNotifica nel sito esistente, stessa UI, mantenendo Schermate, con Jo e spiegazioni clic per clic. Nessuna modifica al gestionale o ai dati operativi.
+**Stato corrente: pubblicato e accettato online.** [Consuntivo finale](PUBBLICAZIONE-IMPARA-JO-2026-12-30.md). Le sezioni successive conservano le fasi preparatorie. Richiesta del titolare: integrare il manuale completo di SchedinaNotifica nel sito esistente, stessa UI, mantenendo Schermate, con Jo e spiegazioni clic per clic. Nessuna modifica al gestionale o ai dati operativi.
 
 ## Fonte e contenuto
 
@@ -50,4 +50,4 @@ Allineati selettivamente 15 file della copia Herd con backup in `output/manuale-
 
 Il titolare ha autorizzato esplicitamente Git, pubblicazione e allineamento finale. Baseline sorgente, GitHub e server osservata `d4e09cd24a7d3ac2208300e2c360ef2f9d353cf5`; server pulito, tre servizi attivi e barriera aperta. Si conserva separatamente la documentazione pendente di Rimini e del piano iniziale; non si implementa alcuna funzione fiscale.
 
-Rilascio limitato a codice e risorse del sito, nuova route e documentazione. Nessuna migration, configurazione applicativa o modifica di dati/account/pagamenti. Previsti checkpoint fresco di codice dei soli file interessati, Git e cache route, verifica indipendente di recupero, barriera temporanea di proprietà dell’operazione, guardiano, rigenerazione della sola cache route e ricarica del solo FPM Schedina. Ambiente, altre cache e servizi ID conservati. Collaudo finale con cache route nel laboratorio e accettazione pubblica prima della chiusura del guardiano. Risultato definitivo da registrare dopo la pubblicazione effettiva.
+Rilascio limitato a codice e risorse del sito, nuova route e documentazione. Nessuna migration, configurazione applicativa o modifica di dati/account/pagamenti. Previsti checkpoint fresco di codice dei soli file interessati, Git e cache route, verifica indipendente di recupero, barriera temporanea di proprietà dell’operazione, guardiano, rigenerazione della sola cache route e ricarica del solo FPM Schedina. Ambiente, altre cache e servizi ID conservati. Collaudo finale con cache route nel laboratorio e accettazione pubblica prima della chiusura del guardiano. Pubblicazione conclusa e accettata: si veda il consuntivo finale.

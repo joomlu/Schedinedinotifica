@@ -1,0 +1,34 @@
+{
+  "applicativo": "ff7fba21e8e6460ccd4bea04a8830af70c15aa89",
+  "candidato_qualificato": "c32ee76c0bd2c49548f43a0fa76e532b88dc7264",
+  "pr": 73,
+  "php": {
+    "test": 13,
+    "asserzioni": 969
+  },
+  "browser_isolati": 5,
+  "cache_route_attiva": true,
+  "recuperi_sintetici": 6,
+  "browser_online": [
+    1440,
+    768,
+    390
+  ],
+  "video_0106": {
+    "durata": 10.121354,
+    "riproduzione_avanzata": 0.31403,
+    "errore": null
+  },
+  "video_1404": {
+    "durata": 94.154687,
+    "salto_secondo_passo": 17.433333,
+    "in_pausa": true,
+    "errore": null
+  },
+  "errori_js_online": 0,
+  "richieste_mutanti_online": 0,
+  "stato": "PUBBLICATO_ACCETTATO",
+  "dati_configurazioni_modificati": false,
+  "permessi_asset_pubblici_corretti": "0644 per tre nuovi file",
+  "baseline_generale": "BASELINE IN AUDIT"
+}
