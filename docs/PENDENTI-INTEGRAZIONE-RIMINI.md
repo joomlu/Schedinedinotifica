@@ -1,8 +1,11 @@
 # Attività pendente — integrazione imposta di soggiorno Rimini
 
-**ID:** RIMINI-IDS-001  
-**Stato:** IN ATTESA DELLA DOCUMENTAZIONE OESIS — SVILUPPO NON AVVIATO  
-**Apertura:** 27 dicembre 2026  
+**ID:** RIMINI-IDS-001
+
+**Stato:** IN ATTESA DELLA DOCUMENTAZIONE OESIS — SVILUPPO NON AVVIATO
+
+**Apertura:** 27 dicembre 2026
+
 **Priorità:** alta, da riprendere alla disponibilità della risposta tecnica. Nessuna scadenza inventata.
 
 ## Obiettivo concordato

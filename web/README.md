@@ -1,6 +1,6 @@
 # Sito pubblico Tango Soft Pro
 
-Nove pagine HTML nel medesimo progetto Laravel, servite dal controller pubblico. Fonti canoniche: `web/assets/styles.css` e `web/assets/app.js`; le copie in `public/site-assets` devono restare byte-identiche perché possono essere servite direttamente. Le altre risorse locali sono esposte dal percorso pubblico già esistente.
+Dieci pagine HTML nel medesimo progetto Laravel, servite dal controller pubblico. Fonti canoniche: `web/assets/styles.css` e `web/assets/app.js`; le copie in `public/site-assets` devono restare byte-identiche perché possono essere servite direttamente. Le altre risorse locali sono esposte dal percorso pubblico già esistente.
 
 `catalogo-commerciale.json` è la fonte unica di piani, tariffe e contenuti Max Full. Gli HTML usano segnaposto `{{catalog.…}}`, sostituiti e sottoposti a escaping dal controller; il form legge lo stesso JSON per il riepilogo e invia soltanto codici piano/servizio. Nessun pagamento.
 
@@ -21,3 +21,9 @@ Il manuale generale e la stampa condividono `resources/views/help/partials/navig
 ## Tanggo Access nel sito — 22 dicembre 2026
 
 Aggiunte editoriali in Home, Funzionalità e Servizi: documenti, controllo dell’operatore, invito e passaggio alla bozza. Modulo opzionale su abilitazione; prodotti utilizzabili anche separatamente. La voce `tanggo-access` del catalogo alimenta il selettore Contatti e il CRM tramite la logica già esistente. Nessuna modifica a tariffe, CSS, JavaScript, route o contenuti precedenti. Schermata autentica sintetica in `assets/img/prodotto-tanggo-access.webp`, nel trattamento già previsto per le immagini prodotto. Base editoriale per il futuro sito Access, senza nuovo dominio o pubblicazione. Rapporto: `docs/SITO-INTEGRAZIONE-ACCESS-2026-12-22.md`.
+
+## Manuali video con Jo — 30 dicembre 2026
+
+Nuova pagina `/manuali` integrata nel sito, con voce nel menu e richiamo home. Corso completo fornito da Jo: 215 video, 17 sezioni e 649 spiegazioni temporizzate. Risorse `manuali-jo.css`, `manuali-jo.js` e `jo-search.js` circoscritte alla pagina e duplicate byte per byte in `public/site-assets`. Fonte e rigenerazione in `scripts/manuale/importa-corso-jo.py`; nessun iframe Studio. Ricerca locale IT/ES, link alle lezioni e consultazione senza JavaScript. Nessun chatbot generativo aggiunto. [Rapporto e collaudo](../docs/MANUALE-VIDEO-JO-SITO-2026-12-30.md). Candidato locale, pubblicazione separata.
+
+Rifinitura corrente: nome pubblico «Impara con Jo», hero fotografico del sito e due schede accessibili video/testo. Istruzioni con scorrimento interno, media e testi conservati. Disponibile anche nella copia locale servita da Herd; pubblicazione online separata.

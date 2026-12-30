@@ -62,6 +62,7 @@ Route::get('/', [PublicSiteController::class, 'home'])->name('site.home');
 Route::get('/moduli', fn () => app(PublicSiteController::class)->page('moduli'))->name('site.moduli');
 Route::get('/ampliamenti', fn () => app(PublicSiteController::class)->page('ampliamenti'))->name('site.ampliamenti');
 Route::get('/demo', fn () => app(PublicSiteController::class)->page('demo'))->name('site.demo');
+Route::get('/manuali', fn () => app(PublicSiteController::class)->page('manuali'))->name('site.manuali');
 Route::get('/prezzi', fn () => app(PublicSiteController::class)->page('prezzi'))->name('site.prezzi');
 Route::get('/contatti', fn () => app(PublicSiteController::class)->page('contatti'))->name('site.contatti');
 Route::get('/note-legali', fn () => app(PublicSiteController::class)->page('note-legali'))->name('site.note-legali');
