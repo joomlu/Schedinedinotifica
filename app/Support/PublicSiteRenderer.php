@@ -4,7 +4,7 @@ namespace App\Support;
 
 final class PublicSiteRenderer
 {
-    public const PAGES = ['index' => 'site.home', 'moduli' => 'site.moduli', 'ampliamenti' => 'site.ampliamenti', 'demo' => 'site.demo', 'prezzi' => 'site.prezzi', 'contatti' => 'site.contatti', 'note-legali' => 'site.note-legali', 'privacy' => 'site.privacy', 'cookie' => 'site.cookie'];
+    public const PAGES = ['index' => 'site.home', 'moduli' => 'site.moduli', 'ampliamenti' => 'site.ampliamenti', 'demo' => 'site.demo', 'manuali' => 'site.manuali', 'prezzi' => 'site.prezzi', 'contatti' => 'site.contatti', 'note-legali' => 'site.note-legali', 'privacy' => 'site.privacy', 'cookie' => 'site.cookie'];
 
     public function render(string $html): string
     {
@@ -24,7 +24,7 @@ final class PublicSiteRenderer
         }
         $html = $this->restoreContactInput(str_replace('{{contact.feedback}}', $feedback, $html));
         $html = $this->contactFieldErrors($html);
-        $routes = ['/' => 'site.home', '/moduli' => 'site.moduli', '/ampliamenti' => 'site.ampliamenti', '/demo' => 'site.demo', '/prezzi' => 'site.prezzi', '/contatti' => 'site.contatti', '/contatti/richiesta' => 'site.contatti.store', '/note-legali' => 'site.note-legali', '/privacy' => 'site.privacy', '/cookie' => 'site.cookie', '/login' => 'login'];
+        $routes = ['/' => 'site.home', '/moduli' => 'site.moduli', '/ampliamenti' => 'site.ampliamenti', '/demo' => 'site.demo', '/manuali' => 'site.manuali', '/prezzi' => 'site.prezzi', '/contatti' => 'site.contatti', '/contatti/richiesta' => 'site.contatti.store', '/note-legali' => 'site.note-legali', '/privacy' => 'site.privacy', '/cookie' => 'site.cookie', '/login' => 'login'];
         $html = preg_replace_callback('~\b(href|action)=([\"\'])(/[^\"\']*)\2~i', function (array $m) use ($routes): string {
             preg_match('~^([^?#]*)(.*)$~s', $m[3], $parts);
             $path = $parts[1];
@@ -167,7 +167,7 @@ final class PublicSiteRenderer
     public function version(): string
     {
         $files = array_map(fn (string $page): string => 'web/'.$page.'.html', array_keys(self::PAGES));
-        array_push($files, 'web/assets/app.js', 'web/assets/styles.css', 'web/assets/catalogo-commerciale.json');
+        array_push($files, 'web/assets/app.js', 'web/assets/styles.css', 'web/assets/catalogo-commerciale.json', 'web/assets/manuali-jo.js', 'web/assets/manuali-jo.css', 'web/assets/jo-search.js');
         $context = hash_init('sha256');
         foreach ($files as $file) {
             hash_update($context, $file.':'.hash_file('sha256', base_path($file))."\n");

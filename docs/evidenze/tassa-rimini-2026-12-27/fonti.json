@@ -1,0 +1,126 @@
+{
+  "verifica_utc": "2026-12-27T22:50:55.577681+00:00",
+  "fonti": [
+    {
+      "nome": "guida-2026.pdf",
+      "url": "https://www.comune.rimini.it/system/files/2026-03/GUIDA%20IMPOSTA%20DI%20SOGGIORNO%202026.pdf",
+      "acquisito_utc": "2026-12-27T22:49:09.491346+00:00",
+      "uscita": 28,
+      "errore": "curl: (28) Connection timed out after 75002 milliseconds"
+    },
+    {
+      "nome": "regolamento-2023.pdf",
+      "url": "https://www.comune.rimini.it/sites/default/files/2024-05/Regolamento%20per%20l%27applicazione%20dell%27Imposta%20di%20Soggiorno%20in%20vigore%20dal%2001-02-2023.pdf",
+      "acquisito_utc": "2026-12-27T22:49:09.486812+00:00",
+      "uscita": 28,
+      "errore": "curl: (28) Connection timed out after 75003 milliseconds"
+    },
+    {
+      "nome": "regolamento-cc59-2026.pdf",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d28e65&nome=474957_CIMUNIC-05rn27h294AM.pdf",
+      "acquisito_utc": "2026-12-27T22:47:58.204024+00:00",
+      "uscita": 0,
+      "byte": 194822,
+      "sha256": "a33af426e3d380317ff291cfa15c3d4edc051184ae64139480bb8700a298d885",
+      "pdf_valido": true
+    },
+    {
+      "nome": "delibera-cc59-2026.pdf",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d28e86&nome=474957_CIMUNIC-05rn27h294d.pdf",
+      "acquisito_utc": "2026-12-27T22:48:00.012787+00:00",
+      "uscita": 0,
+      "byte": 926666,
+      "sha256": "3738eaa4e6fba0ac5a98dda01a4f48ccd45ff615a697ab53d874f1220f755917",
+      "pdf_valido": true
+    },
+    {
+      "nome": "delibera-gc426-2026.pdf",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d13b08&nome=473508_DIMUNIC-05rn27h294d.pdf",
+      "acquisito_utc": "2026-12-27T22:48:02.047948+00:00",
+      "uscita": 0,
+      "byte": 464341,
+      "sha256": "6ee68df0a80f26fbd9ae8a914bbbfb54b8214f94e72f83aa506a549f51d93410",
+      "pdf_valido": true
+    },
+    {
+      "nome": "tariffe-2024.pdf",
+      "url": "https://www.comune.rimini.it/sites/default/files/2023-11/Tabella%20tariffe%20ids%20da%2001.01.2024.pdf",
+      "acquisito_utc": "2026-12-27T22:49:15.037062+00:00",
+      "uscita": 28,
+      "errore": "curl: (28) Connection timed out after 75003 milliseconds"
+    },
+    {
+      "nome": "mef-2026-D.csv",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/dati/download_csv_nuova_at.php?anno=2026&tipo=D",
+      "acquisito_utc": "2026-12-27T22:48:07.291292+00:00",
+      "uscita": 0,
+      "byte": 1325615,
+      "sha256": "f516788eecbd284d3a67eb155e5dd8131d375407e0fdbc009d76dee102dab51f",
+      "righe_rimini": 2
+    },
+    {
+      "nome": "mef-2026-R.csv",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/dati/download_csv_nuova_at.php?anno=2026&tipo=R",
+      "acquisito_utc": "2026-12-27T22:48:10.528004+00:00",
+      "uscita": 0,
+      "byte": 620182,
+      "sha256": "c7161412e18b9fd4ffd243119ac205bafd04541223fb6c11ed1e80ef6d0b7ed6",
+      "righe_rimini": 0
+    },
+    {
+      "nome": "mef-2027-D.csv",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/dati/download_csv_nuova_at.php?anno=2027&tipo=D",
+      "acquisito_utc": "2026-12-27T22:48:12.913958+00:00",
+      "uscita": 0,
+      "byte": 75884,
+      "sha256": "af459a6eed6478ca01e5e202c31f135422ce8573dd935c23d320b2ec09ab0164",
+      "righe_rimini": 1
+    },
+    {
+      "nome": "mef-2027-R.csv",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/dati/download_csv_nuova_at.php?anno=2027&tipo=R",
+      "acquisito_utc": "2026-12-27T22:48:14.873793+00:00",
+      "uscita": 0,
+      "byte": 53404,
+      "sha256": "04adc2182f275f10cb56467ff431643dbcb9a4079f75722ee127566536a5215d",
+      "righe_rimini": 1
+    },
+    {
+      "nome": "procedura-mensile-2026.pdf",
+      "acquisito_utc": "2026-12-27T22:49:15.285171+00:00",
+      "uscita": 0,
+      "byte": 651877,
+      "sha256": "c8e9f3b25c0645377796a0594afc237c2b1ffd55ffd908b1eb4d6500d9df6f48",
+      "pdf_valido": true,
+      "pagina_origine": "https://rimini.entrateonline.net/"
+    },
+    {
+      "nome": "guida-portale-2026.pdf",
+      "acquisito_utc": "2026-12-27T22:49:14.977876+00:00",
+      "uscita": 0,
+      "byte": 236707,
+      "sha256": "b16c7dd945e7f7cddb187ce7672ca6edee214bfd891ae51aabf86d643ebb0f3e",
+      "pdf_valido": true,
+      "pagina_origine": "https://rimini.entrateonline.net/"
+    },
+    {
+      "nome": "modello-esenzioni-2026.pdf",
+      "acquisito_utc": "2026-12-27T22:49:14.732893+00:00",
+      "uscita": 0,
+      "byte": 174553,
+      "sha256": "934c05fb255e93066c688bf5f2c283a5477eca29da540a6829999a2274ef22c6",
+      "pdf_valido": true,
+      "pagina_origine": "https://rimini.entrateonline.net/"
+    },
+    {
+      "nome": "invalidita-2026.pdf",
+      "acquisito_utc": "2026-12-27T22:49:14.471500+00:00",
+      "uscita": 0,
+      "byte": 47759,
+      "sha256": "a129b1de32a49f756e3f000572d1b8fb7488fa454d6ff90c516c89f7c34063e2",
+      "pdf_valido": true,
+      "pagina_origine": "https://rimini.entrateonline.net/"
+    }
+  ],
+  "nota": "Tre download dal dominio comunale sono andati in timeout; consultati attraverso ricerca web/screenshot. Non sono attestati come copie locali. Acquisiti sette PDF ufficiali da MEF e portale Soggiorniamo, con hash; CSV generali eliminati dopo estrazione delle sole righe Rimini."
+}
