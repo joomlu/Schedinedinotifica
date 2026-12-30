@@ -19,7 +19,7 @@ for c in lessons:
     assert c['steps'] and all(s['end'] >= s['start'] >= 0 for s in c['steps'])
 # Manteniamo ricerca flessibile IT/ES, sinonimi e refusi già qualificati nel corso.
 search = re.search(r'(const JoSearch = .*?)\nconst data=', source, re.S)[1]
-(root / 'web/assets/jo-search.js').write_text(search)
+(root / 'web/assets/jo-search.js').write_text(search.rstrip()+'\n')
 clean = {'lessons': [{k: c[k] for k in ('id', 'title', 'module', 'goal', 'url', 'steps')} for c in lessons]}
 payload = json.dumps(clean, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
 esc = html.escape

@@ -134,4 +134,3 @@ const JoSearch = (() => {
   return {normalize, terms, queryTerms, indexLesson, search};
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = JoSearch;
-
