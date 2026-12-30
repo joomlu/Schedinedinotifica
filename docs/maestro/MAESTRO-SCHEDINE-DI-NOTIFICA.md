@@ -1,5 +1,10 @@
 # MAESTRO — SCHEDINE DI NOTIFICA
 
+## Impara con Jo — ONLINE E ACCETTATO, 30 dicembre 2026
+
+**PUBBLICATO NEL SITO, GIT E COPIE LOCALI ALLINEATI.** PR73, applicativo `ff7fba21e8e6460ccd4bea04a8830af70c15aa89`: [Impara con Jo](https://schedinedinotifica.tanggo.software/manuali), 215 video, 17 sezioni, 649 spiegazioni, hero condiviso e due schede accessibili video/testo. Candidato esatto qualificato nella VM ufficiale: 13 PHP/969 asserzioni, cache route attiva e 5 browser positivi; 6 recuperi sintetici. Accettazione pubblica a tre larghezze, playback e salto temporale reali, zero errori JS/overflow nel campione. Corretto durante l’accettazione il0644 dei soli tre asset pubblici, inizialmente0600 per umask del rilascio; strumenti e recuperi aggiornati e riconfermati. Checkpoint codice/cache fresco e recupero indipendente verificati; nessuna migration o modifica intenzionale a dati, credenziali, configurazioni, pagamenti o trasmissioni. Barriera aperta, tre servizi attivi, guardiano fermato dopo accettazione. Herd allineato al main, lavoro storico conservato in rami archivio. [Consuntivo e limiti](../PUBBLICAZIONE-IMPARA-JO-2026-12-30.md). Segue allineamento documentale senza variazioni applicative. BASELINE IN AUDIT generale invariata.
+
+
 ## Impara con Jo — rifinitura della pagina locale, 30 dicembre 2026
 
 **DISPONIBILE NEL SITO LOCALE HERD; NON ONLINE.** Nome pubblico «Impara con Jo», hero fotografico condiviso con il sito, due schede video/testo affiancate con spiegazione scorrevole per contenere la lunghezza. Passaggi, tempi e 215 video conservati. VM ufficiale: 13 PHP/969 asserzioni e 5 browser positivi; tastiera, schede, ritorno dal singolo passo al video e quattro larghezze verificati. Herd aggiornato selettivamente con backup, `/manuali` HTTP200; nessun dato o configurazione modificato. [Dettagli e prove](../MANUALE-VIDEO-JO-SITO-2026-12-30.md). BASELINE IN AUDIT invariata.
