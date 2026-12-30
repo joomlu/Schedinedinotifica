@@ -1,0 +1,70 @@
+{
+  "stato": "DATI_DOCUMENTALI_NON_APPLICATI",
+  "comune": "Rimini",
+  "codice_catastale": "H294",
+  "anno_base": 2026,
+  "periodo_applicazione": [
+    "2026-01-01",
+    "2026-12-31"
+  ],
+  "giorni_massimo": 7,
+  "max_age_children": 13,
+  "min_age_adult": 14,
+  "tariffe_persona_notte": {
+    "alberghi_rta": {
+      "1": "1.50",
+      "2": "2.00",
+      "3": "2.50",
+      "3_superior": "2.50",
+      "4": "4.00",
+      "4_superior": "4.00",
+      "5": "5.00"
+    },
+    "villaggi_turistici": {
+      "2": "1.00",
+      "3": "2.00",
+      "4": "3.00"
+    },
+    "campeggi": {
+      "1": "0.40",
+      "2": "0.60",
+      "3": "0.80",
+      "4": "1.00"
+    },
+    "marina_resort": {
+      "1": "0.50",
+      "2": "1.00",
+      "3": "1.50",
+      "4": "2.00"
+    },
+    "case_appartamenti_vacanza": "2.00",
+    "case_ferie_ostelli_affittacamere": "1.00",
+    "bed_breakfast": "2.00",
+    "appartamenti_ammobiliati_uso_turistico": "2.00",
+    "agriturismi": {
+      "1": "0.70",
+      "2": "0.80",
+      "3": "1.50",
+      "4": "2.50",
+      "5": "3.00"
+    }
+  },
+  "portali_convenzionati": {
+    "aliquota_percentuale": "5.00",
+    "tetto_persona_notte": "5.00",
+    "ambito": "Solo locazioni brevi non imprenditoriali ammesse alla convenzione; importi riscossi dal portale separati, evitare doppia riscossione",
+    "nomi_documentati_pagina_comunale": [
+      "Airbnb",
+      "Misterb&b"
+    ]
+  },
+  "novita_2027": {
+    "efficacia_dedotta_da_pubblicazione_mef": "2027-01-01",
+    "condhotel": "tariffe alberghiere secondo classe, aggiunta GC426/2026",
+    "regolamento": "CC59/2026; distinguere catalogo e adempimenti per decorrenza; non applicare anticipatamente",
+    "nota": "Mappatura locale dei codici Soggiorniamo e collaudo esterno non disponibili"
+  },
+  "portale": "https://rimini.entrateonline.net/",
+  "codici_esterni_esenzioni": null,
+  "compatibile_importazione_applicativa": false
+}

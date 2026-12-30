@@ -1,0 +1,28 @@
+{
+  "base_git": "d4e09cd24a7d3ac2208300e2c360ef2f9d353cf5",
+  "ambito": "analisi statica e lettura configurazione produttiva in transazione READ ONLY",
+  "strutture_rimini_attive": 1,
+  "categoria": "Hotel, 3 stelle",
+  "parametri_esistenti": {
+    "tassa_soggiorno": "2.50",
+    "giorni_massimo": "7",
+    "inizio": "2026-01-01 00:00:00",
+    "fine": "2026-12-31 00:00:00",
+    "max_age_children": "13",
+    "min_age_adult": "14"
+  },
+  "sha256_file_fiscali_online_identici_a_locale": {
+    "app/Services/TassaDiSoggiornoService.php": "142fefbdc7d87c7c57d1da8ea7e7d93d5c356ed031d62a51769a50518ab70fa7",
+    "app/Services/TassaConfig/AnalisiDocumentoTassa.php": "77c2a3c44be6e30fcc713e8177122f74da741631e33d1ec623b079a1ea45a82b",
+    "app/Services/TassaConfig/ProfiloTassaRepository.php": "036e88a7255c30a7632ef84fd78df78b7db44c5e572821a028898d10a36d7235",
+    "app/Http/Controllers/TassaReportController.php": "0b62d99c43d2c6f907ec3f7af328bc9e64536336f195e4d8a0d9fbf5adeb61d3",
+    "config/tassa_profili.php": "79de91ae3464b69526c2a1ca43c8a94e2f7322f6f6d344f423c11d75bdc4be6c",
+    "config/tassa_fonti.php": "19e8ae95affff3eb2eb3626ddd98f8f18f76c07cf4d9a5144236c0c08159faa0"
+  },
+  "verdetto_parametri_base": "COERENTI_2026",
+  "verdetto_conformita_completa": "NON_DIMOSTRATA",
+  "codice_modificato": false,
+  "dati_produttivi_modificati": false,
+  "nuovi_test_applicativi_eseguiti": false,
+  "test_rimini_presenti": false
+}
